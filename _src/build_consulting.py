@@ -1,0 +1,327 @@
+#!/usr/bin/env python3
+"""Builds André's consulting pages on andaluma.com.
+
+Dutch lives under /advies/, English under /consulting/.
+Edit the copy in content_nl.py / content_en.py, then run:
+    python3 _src/build_consulting.py
+from the repo root. The generated HTML is committed, so the site stays plain static files.
+"""
+import json, os, sys
+from html import escape
+
+sys.path.insert(0, os.path.dirname(__file__))
+from content_nl import NL
+from content_en import EN
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://andaluma.com"
+EMAIL = "info@andaluma.com"
+LANGS = {"nl": NL, "en": EN}
+
+WORDMARK = ('<span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span>'
+            '<span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span>'
+            '<span class="dot">·</span><span class="seg seg-ma">Ma</span></span>')
+
+
+def url(lang, key):
+    c = LANGS[lang]
+    base = c["base"]
+    return base if key == "home" else f"{base}{c['slugs'][key]}/"
+
+
+def mailto(lang, subject=None):
+    c = LANGS[lang]
+    s = subject or c["mail_subject"]
+    return f"mailto:{EMAIL}?subject={s.replace(' ', '%20')}"
+
+
+def person_ld():
+    return {
+        "@type": "Person", "@id": SITE + "/consulting/#andre",
+        "name": "André van Wijngaarden", "jobTitle": "AI consultant",
+        "description": "The bridge between technology and people: AI for customer service and sales follow-up for small and medium-sized companies.",
+        "knowsLanguage": ["nl", "en", "es"],
+        "worksFor": {"@type": "Organization", "name": "Andaluma OÜ", "url": SITE + "/"},
+        "url": SITE + "/consulting/",
+    }
+
+
+def page(lang, key, title, desc, body, ld=None):
+    c = LANGS[lang]
+    other = "en" if lang == "nl" else "nl"
+    here, there = url(lang, key), url(other, key)
+    nav_items = [("services", c["nav"]["services"], url(lang, "home") + "#" + c["anchor_services"]),
+                 ("cases", c["nav"]["cases"], url(lang, "cases")),
+                 ("about", c["nav"]["about"], url(lang, "about"))]
+    cur = ' aria-current="page"'
+    nav = "".join(
+        f'<li class="hide-m"><a href="{h}"{cur if k == key else ""}>{t}</a></li>'
+        for k, t, h in nav_items)
+    graph = [person_ld()] + (ld or [])
+    ld_json = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{escape(title)}</title>
+<meta name="description" content="{escape(desc)}" />
+<link rel="canonical" href="{SITE}{here}" />
+<link rel="alternate" hreflang="{lang}" href="{SITE}{here}" />
+<link rel="alternate" hreflang="{other}" href="{SITE}{there}" />
+<link rel="alternate" hreflang="x-default" href="{SITE}{url('nl', key)}" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Andaluma" />
+<meta property="og:title" content="{escape(title)}" />
+<meta property="og:description" content="{escape(desc)}" />
+<meta property="og:url" content="{SITE}{here}" />
+<meta property="og:locale" content="{'nl_NL' if lang == 'nl' else 'en_US'}" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/consulting.css" />
+<script type="application/ld+json">
+{ld_json}
+</script>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="{url(lang, 'home')}">{WORDMARK}<span class="brand-sub">{c['brand_sub']}</span></a>
+  <ul class="nav-links">{nav}
+    <li><a class="lang" href="{there}" hreflang="{other}" lang="{other}">{other.upper()}</a></li>
+    <li><a class="btn btn-small" href="{mailto(lang)}">{c['cta_short']}</a></li>
+  </ul>
+</div></header>
+<main>
+{body}
+</main>
+<footer class="site"><div class="wrap">
+  <a class="brand" href="/">{WORDMARK}</a>
+  <ul>
+    <li><a href="{url(lang, 'home')}">{c['footer']['home']}</a></li>
+    <li><a href="{url(lang, 'cases')}">{c['nav']['cases']}</a></li>
+    <li><a href="{url(lang, 'about')}">{c['nav']['about']}</a></li>
+    <li><a href="/">{c['footer']['holding']}</a></li>
+    <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+  </ul>
+</div></footer>
+<div class="mobile-cta"><a class="btn" href="{mailto(lang)}">{c['cta']}</a></div>
+</body>
+</html>
+"""
+
+
+def final_cta(lang):
+    c = LANGS[lang]
+    f = c["final"]
+    return f"""<section class="final"><div class="wrap narrow">
+  <h2>{f['title']}</h2>
+  <p>{f['text']}</p>
+  <a class="btn" href="{mailto(lang)}">{c['cta']} →</a>
+</div></section>"""
+
+
+def pkg_cards(lang):
+    c = LANGS[lang]
+    out = []
+    for i, p in enumerate(c["packages"], 1):
+        feat = " featured" if p["key"] == "setup" else ""
+        out.append(f"""<a class="pkg{feat}" style="--accent:{p['accent']}" href="{url(lang, p['key'])}">
+  <span class="pkg-n">{c['pkg_label']} {i}</span>
+  <h3>{p['name']}</h3>
+  <p>{p['card']}</p>
+  <div class="pkg-meta"><span class="pkg-price">{p['price']}</span><span class="pkg-time">{p['time']}</span></div>
+</a>""")
+    return "\n".join(out)
+
+
+def build_home(lang):
+    c = LANGS[lang]
+    h = c["home"]
+    quotes = "".join(f'<div class="quote">{q}</div>' for q in h["pains"])
+    steps = "".join(f'<div class="step"><div class="step-n">{i}</div><h3>{t}</h3><p>{d}</p></div>'
+                    for i, (t, d) in enumerate(h["steps"], 1))
+    stats = "".join(f'<div class="stat"><div class="stat-big">{a}</div><div class="stat-text">{b}</div></div>'
+                    for a, b in h["stats"])
+    fit = "".join(f'<div><strong>{a}</strong>{b}</div>' for a, b in h["fit"])
+    trust = "".join(f"<span>{t}</span>" for t in h["trust"])
+    about = "".join(f"<p>{p}</p>" for p in h["about"])
+    body = f"""<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">{h['eyebrow']}</p>
+    <h1>{h['h1']}</h1>
+    <p class="lead">{h['lead']}</p>
+    <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a><a class="btn btn-ghost" href="#{c['anchor_services']}">{h['cta2']}</a></div>
+    <p class="cta-note">{h['cta_note']}</p>
+  </div>
+  <aside class="proof-card">
+    <p class="proof-label">{h['proof_label']}</p>
+    <p class="proof-big">{h['proof_big']}</p>
+    <p class="proof-text">{h['proof_text']}</p>
+  </aside>
+</div></section>
+
+<section class="block sand"><div class="wrap">
+  <p class="eyebrow">{h['pains_eyebrow']}</p>
+  <h2>{h['pains_title']}</h2>
+  <div class="grid-4">{quotes}</div>
+  <p class="after-note">{h['pains_after']}</p>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <p class="eyebrow">{h['steps_eyebrow']}</p>
+  <h2>{h['steps_title']}</h2>
+  <div class="grid-3">{steps}</div>
+</div></section>
+
+<section class="block dark"><div class="wrap">
+  <p class="eyebrow">{h['proof_eyebrow']}</p>
+  <h2>{h['proof_title']}</h2>
+  <div class="stats">{stats}</div>
+  <p class="fine">{h['proof_fine']}</p>
+  <p style="margin-top:1.5rem"><a class="link-arrow" href="{url(lang, 'cases')}">{h['proof_link']} →</a></p>
+</div></section>
+
+<section class="block" id="{c['anchor_services']}"><div class="wrap">
+  <p class="eyebrow">{h['pkg_eyebrow']}</p>
+  <h2>{h['pkg_title']}</h2>
+  <p class="lead" style="margin-bottom:2rem">{h['pkg_lead']}</p>
+  <div class="grid-4">{pkg_cards(lang)}</div>
+  <div class="fit">{fit}</div>
+  <p class="pricing-note">{h['pricing_note']}</p>
+</div></section>
+
+<section class="block sand"><div class="wrap">
+  <div class="about-row">
+    <div class="monogram">A</div>
+    <div>
+      <p class="eyebrow">{h['about_eyebrow']}</p>
+      <h2>{h['about_title']}</h2>
+      {about}
+      <a class="link-arrow" href="{url(lang, 'about')}">{h['about_link']} →</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="trust">{trust}</div>
+</div></section>
+{final_cta(lang)}"""
+    ld = [{
+        "@type": "ProfessionalService", "name": c["service_name"], "url": SITE + url(lang, "home"),
+        "description": h["lead"], "founder": {"@id": SITE + "/consulting/#andre"},
+        "parentOrganization": {"@type": "Organization", "name": "Andaluma OÜ"},
+        "areaServed": ["NL", "BE", "Worldwide (remote)"], "priceRange": "EUR 240 - EUR 4,800",
+        "email": EMAIL, "availableLanguage": ["nl", "en", "es"],
+    }]
+    return page(lang, "home", h["title"], h["desc"], body, ld)
+
+
+def build_package(lang, p):
+    c = LANGS[lang]
+    L = c["labels"]
+    quotes = "".join(f'<div class="quote">{q}</div>' for q in p["quotes"])
+    items = "".join(f"<li>{i}</li>" for i in p["includes"])
+    tl = "".join(f"<li><div><strong>{a}</strong><span>{b}</span></div></li>" for a, b in p["how"])
+    faqs = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in p["faq"])
+    extra = "".join(f'<div class="callout">{x}</div>' for x in p.get("notes", []))
+    body = f"""<section class="pkg-hero"><div class="wrap">
+  <div>
+    <p class="crumbs"><a href="{url(lang, 'home')}">{c['footer']['home']}</a> / <a href="{url(lang, 'home')}#{c['anchor_services']}">{c['nav']['services']}</a></p>
+    <h1>{p['h1']}</h1>
+    <p class="lead">{p['lead']}</p>
+  </div>
+  <aside class="facts" style="--accent:{p['accent']}">
+    <dl>
+      <dt>{L['price']}</dt><dd class="price">{p['price']}</dd>
+      <dt>{L['time']}</dt><dd>{p['time_long']}</dd>
+      <dt>{L['where']}</dt><dd>{L['where_v']}</dd>
+      <dt>{L['langs']}</dt><dd>{L['langs_v']}</dd>
+    </dl>
+    <a class="btn" href="{mailto(lang, p['name'])}">{c['cta']} →</a>
+    <small>{L['vat']}</small>
+  </aside>
+</div></section>
+
+<section class="block sand"><div class="wrap">
+  <p class="eyebrow">{L['for']}</p>
+  <h2>{p['for_title']}</h2>
+  <div class="grid-3">{quotes}</div>
+</div></section>
+
+<section class="block"><div class="wrap two-col">
+  <div><h2>{L['get']}</h2><ul class="checks">{items}</ul></div>
+  <div><h2>{L['how']}</h2><ol class="timeline">{tl}</ol></div>
+</div></section>
+
+<section class="block sand"><div class="wrap narrow">
+  <p class="eyebrow">{L['outcome']}</p>
+  <p class="outcome">{p['outcome']}</p>
+  {extra}
+</div></section>
+
+<section class="block"><div class="wrap narrow faq">
+  <h2>{L['faq']}</h2>
+  {faqs}
+</div></section>
+{final_cta(lang)}"""
+    price_num = p["price_from"]
+    ld = [
+        {"@type": "Service", "name": p["name"], "description": p["desc"], "serviceType": p["name"],
+         "provider": {"@id": SITE + "/consulting/#andre"}, "areaServed": ["NL", "BE", "Worldwide (remote)"],
+         "offers": {"@type": "Offer", "priceCurrency": "EUR", "price": str(price_num),
+                    "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR",
+                                           "minPrice": price_num, "maxPrice": p["price_to"],
+                                           "valueAddedTaxIncluded": False}}},
+        {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": c["service_name"], "item": SITE + url(lang, "home")},
+            {"@type": "ListItem", "position": 2, "name": p["name"], "item": SITE + url(lang, p["key"])}]},
+    ]
+    return page(lang, p["key"], p["title"], p["desc"], body, ld)
+
+
+def build_prose(lang, key):
+    c = LANGS[lang]
+    d = c[key]
+    body = f"""<section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
+  <p class="eyebrow">{d['eyebrow']}</p>
+  <h1>{d['h1']}</h1>
+  <p class="lead">{d['lead']}</p>
+</div></section>
+<section class="block" style="padding-top:2rem"><div class="wrap narrow prose">
+{d['html']}
+</div></section>
+{final_cta(lang)}"""
+    return page(lang, key, d["title"], d["desc"], body)
+
+
+def write(path, html):
+    full = os.path.join(ROOT, path.lstrip("/"), "index.html")
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w") as f:
+        f.write(html)
+    return path
+
+
+def main():
+    written = []
+    for lang, c in LANGS.items():
+        written.append(write(url(lang, "home"), build_home(lang)))
+        for p in c["packages"]:
+            written.append(write(url(lang, p["key"]), build_package(lang, p)))
+        for key in ("about", "cases"):
+            written.append(write(url(lang, key), build_prose(lang, key)))
+    urls = ["/"] + written
+    sm = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in urls)
+    with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
+        f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}\n</urlset>\n')
+    with open(os.path.join(ROOT, "robots.txt"), "w") as f:
+        f.write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    print("\n".join(written))
+
+
+if __name__ == "__main__":
+    main()

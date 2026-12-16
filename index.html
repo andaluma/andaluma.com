@@ -9,7 +9,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Andaluma" />
 <meta property="og:title" content="Andaluma · A Family Full of (Ad)ventures" />
-<meta property="og:description" content="A family full of (ad)ventures. Travel, lifestyle and real estate, built for a life without borders." />
+<meta property="og:description" content="Andaluma is the family holding of André and Daniella: AI and business development, editorial design, books and a few quieter ventures." />
 <meta property="og:url" content="https://andaluma.com/" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image" content="https://andaluma.com/og-andaluma.png" />
@@ -18,8 +18,10 @@
 <meta property="og:image:alt" content="Andaluma. A family full of (ad)ventures." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Andaluma · A Family Full of (Ad)ventures" />
-<meta name="twitter:description" content="A family full of (ad)ventures. Travel, lifestyle and real estate, built for a life without borders." />
+<meta name="twitter:description" content="Andaluma is the family holding of André and Daniella: AI and business development, editorial design, books and a few quieter ventures." />
 <meta name="twitter:image" content="https://andaluma.com/og-andaluma.png" />
+<meta name="description" content="Andaluma is the family holding of André and Daniella: AI and business development, editorial design, books and a few quieter ventures." />
+<link rel="canonical" href="https://andaluma.com/" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -128,6 +130,28 @@ nav { position:fixed; top:0; left:0; right:0; z-index:100; padding:1.1rem 4rem; 
 .peek-title { display:block; font-family:'Playfair Display',serif; font-size:0.98rem; font-weight:700; line-height:1.25; }
 .peek-arrow { margin-left:auto; color:var(--muted); transition:transform 0.2s; }
 .peek:hover .peek-arrow { transform:translate(3px,-3px); color:var(--berry); }
+.ventures-intro { max-width:62ch; color:var(--muted); font-size:0.98rem; margin:-1.5rem 0 2.5rem; }
+.group-head { display:flex; align-items:baseline; gap:1rem; flex-wrap:wrap; margin:0 0 1.25rem; }
+.group-title { font-family:'Playfair Display',serif; font-size:1.3rem; font-weight:700; }
+.group-note { font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); }
+.main-grid { grid-template-columns:repeat(3,1fr); }
+.owner-badge { font-size:0.6rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; padding:0.22rem 0.55rem; border-radius:20px; border:1px solid rgba(255,255,255,0.45); color:#fff; }
+.together { margin:1.5rem 0 4rem; background:var(--sand); border:1.5px solid var(--border); border-radius:6px; padding:1.75rem 2.25rem; display:grid; grid-template-columns:auto 1fr auto; gap:1.5rem; align-items:center; }
+.together-label { font-family:'Playfair Display',serif; font-style:italic; font-size:1.25rem; color:var(--berry); white-space:nowrap; }
+.together-text { font-size:0.92rem; color:var(--dark); line-height:1.7; }
+.together-link { font-size:0.75rem; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; color:var(--coral); text-decoration:none; white-space:nowrap; }
+.together-link:hover { text-decoration:underline; }
+.quiet-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+.quiet-card { --accent:var(--muted); background:#fff; border:1.5px solid var(--border); border-top:4px solid var(--accent); border-radius:6px; padding:1.35rem 1.5rem; text-decoration:none; color:var(--dark); display:flex; flex-direction:column; gap:0.45rem; transition:transform 0.2s, box-shadow 0.2s; }
+.quiet-card:hover { transform:translateY(-2px); box-shadow:0 10px 30px rgba(26,18,8,0.1); }
+.quiet-meta { display:flex; justify-content:space-between; gap:0.5rem; font-size:0.6rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; }
+.quiet-status { color:var(--muted); } .quiet-status.side { color:var(--forest); }
+.quiet-owner { color:var(--accent); }
+.quiet-name { font-family:'Playfair Display',serif; font-size:1.15rem; font-weight:700; line-height:1.25; }
+.quiet-desc { font-size:0.84rem; color:var(--muted); line-height:1.65; }
+.quiet-url { margin-top:auto; padding-top:0.5rem; font-size:0.7rem; font-weight:500; color:var(--muted); }
+@media(max-width:1100px){ .main-grid{grid-template-columns:1fr 1fr;} .quiet-grid{grid-template-columns:1fr 1fr;} }
+@media(max-width:960px){ .section-header{flex-direction:column;gap:0.4rem;} .main-grid,.quiet-grid{grid-template-columns:1fr;} .together{grid-template-columns:1fr; gap:0.75rem; padding:1.5rem;} .ventures-intro{margin-top:-1rem;} }
 footer { background:var(--sand); border-top:1.5px solid var(--border); padding:3rem 4rem; display:flex; align-items:center; justify-content:space-between; gap:2rem; }
 .footer-wordmark { display:flex; align-items:center; text-decoration:none; }
 .footer-wordmark .seg { font-family:'Playfair Display',serif; font-size:1.05rem; font-weight:700; text-transform:uppercase; }
@@ -156,7 +180,8 @@ footer { background:var(--sand); border-top:1.5px solid var(--border); padding:3
     <span class="seg seg-an">An</span><span class="dot">·</span><span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span><span class="dot">·</span><span class="seg seg-ma">Ma</span>
   </a>
   <ul class="nav-links">
-    <li><a href="#ventures">Ventures</a></li>
+    <li><a href="#ventures">What we do</a></li>
+    <li><a href="/consulting/">Consulting</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="mailto:info@andaluma.com" class="nav-contact" id="contact-btn" onclick="handleContact(event)">Get in touch</a></li>
   </ul>
@@ -166,8 +191,8 @@ footer { background:var(--sand); border-top:1.5px solid var(--border); padding:3
   <div class="hero-left">
     <p class="hero-eyebrow">Family holding · Andaluma</p>
     <h1 class="hero-title">A family<br>full of<br><span class="accent">(ad)ventures</span></h1>
-    <p class="hero-tagline">Travel, lifestyle &amp; real estate,<br><strong>built for a life without borders.</strong></p>
-    <p class="hero-desc">André &amp; Daniella and their two children move through the world as a unit, investing, building and creating across continents, with intention at the centre of everything.</p>
+    <p class="hero-tagline">Business, design &amp; stories,<br><strong>built for a life without borders.</strong></p>
+    <p class="hero-desc">Andaluma is our family holding: one company that runs and invoices the businesses André &amp; Daniella build, while we move through the world with our two kids.</p>
     <a href="#ventures" class="hero-cta">Explore our ventures →</a>
   </div>
   <div class="hero-right">
@@ -180,9 +205,9 @@ footer { background:var(--sand); border-top:1.5px solid var(--border); padding:3
       </div>
       <p class="logo-wordmark">Andaluma</p>
       <div class="category-pills">
-        <span class="category-pill pill-travel">Travel</span>
-        <span class="category-pill pill-life">Lifestyle</span>
-        <span class="category-pill pill-re">Real Estate</span>
+        <span class="category-pill pill-re">Consulting</span>
+        <span class="category-pill pill-travel">Design</span>
+        <span class="category-pill pill-life">Books</span>
       </div>
       <a href="https://unamaleta.daniellaley.com/?utm_source=andaluma" class="peek" target="_blank">
         <img src="/una-maleta.webp" width="420" height="661" alt="" />
@@ -206,7 +231,7 @@ footer { background:var(--sand); border-top:1.5px solid var(--border); padding:3
     <div class="about-photo-content">
       <p class="about-eyebrow">Who we are</p>
       <p class="about-text-overlay"><strong>André &amp; Daniella</strong> are a location-independent family and serial entrepreneurs who have built and invested across Peru, the UAE and beyond.</p>
-      <p class="about-sub-overlay">Andaluma is their shared umbrella: a family of ventures rooted in real estate, lifestyle and intentional living.</p>
+      <p class="about-sub-overlay">Andaluma is the company behind it all. André works on AI, customer contact and business development. Daniella runs her editorial design practice and writes books.</p>
       <a href="https://www.instagram.com/vivebonitofamily/" target="_blank" class="ig-card">
         <div class="ig-icon">
           <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -234,97 +259,98 @@ footer { background:var(--sand); border-top:1.5px solid var(--border); padding:3
 
 <section class="ventures" id="ventures">
   <div class="section-header">
-    <h2 class="section-title">Our ventures</h2>
-    <span class="section-note">Active &amp; upcoming</span>
+    <h2 class="section-title">What we do</h2>
+    <span class="section-note">One holding · two founders</span>
   </div>
-  <div class="ventures-grid">
+  <p class="ventures-intro">Andaluma OÜ is our family holding. It runs and invoices everything below. Some of it is our daily work, some of it runs quietly in the background, and one is just for fun.</p>
 
-<a href="https://invest.andaluma.com" class="venture-card c-teal" target="_blank">
+  <div class="group-head"><h3 class="group-title">Our daily work</h3><span class="group-note">Where our weeks go</span></div>
+  <div class="ventures-grid main-grid">
+
+<a href="/consulting/" class="venture-card c-teal">
       <div class="card-top">
-        <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a15.3 15.3 0 014 9 15.3 15.3 0 01-4 9 15.3 15.3 0 01-4-9 15.3 15.3 0 014-9z"/></svg></div>
-        <div class="card-badges"><div class="venture-langs"><span class="lang-badge">EN</span></div></div>
+        <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h8M3 12h2M19 12h2"/><circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="12" r="2.5"/><path d="M6.5 9.5V6M17.5 9.5V6M6.5 14.5V18M17.5 14.5V18"/></svg></div>
+        <div class="card-badges"><span class="owner-badge">André</span><div class="venture-langs"><span class="lang-badge">NL</span><span class="lang-badge">EN</span><span class="lang-badge">ES</span></div></div>
       </div>
-      <p class="venture-subtitle">Investment guidance · By country</p>
-      <h3 class="venture-name">André's Investment Guidance</h3>
-      <p class="venture-desc">Country-by-country investment guidance for location-independent investors. Legal, tax and technical setup, jurisdiction by jurisdiction.</p>
-      <div class="venture-url">invest.andaluma.com <span class="card-arrow">↗</span></div>
+      <p class="venture-subtitle">AI · Customer contact · Business development</p>
+      <h3 class="venture-name">André van Wijngaarden</h3>
+      <p class="venture-desc">The bridge between technology and people. André helps small and medium-sized companies answer customers faster and follow up on every lead, with AI that sounds like their own team.</p>
+      <div class="venture-url">andaluma.com/consulting <span class="card-arrow">→</span></div>
     </a>
 
 <a href="https://daniellaley.com" class="venture-card c-coral" target="_blank">
       <div class="card-top">
         <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12"/></svg></div>
-        <div class="card-badges"><div class="venture-langs"><span class="lang-badge">EN</span></div></div>
+        <div class="card-badges"><span class="owner-badge">Daniella</span><div class="venture-langs"><span class="lang-badge">EN</span></div></div>
       </div>
       <p class="venture-subtitle">Graphic &amp; editorial design</p>
       <h3 class="venture-name">Daniella Ley Suazo</h3>
-      <p class="venture-desc">Daniella's own design practice: journals, planners, guided workbooks and stationery, thought through end to end. Physical products people actually keep.</p>
+      <p class="venture-desc">Daniella's design practice: journals, planners, guided workbooks and stationery, thought through end to end. Physical products people actually keep.</p>
       <div class="venture-url">daniellaley.com <span class="card-arrow">↗</span></div>
     </a>
 
 <a href="https://unamaleta.daniellaley.com/?utm_source=andaluma" class="venture-card c-plum" target="_blank">
       <div class="card-top">
         <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M4 12h16"/></svg></div>
-        <div class="card-badges"><span class="soon-badge">New</span><div class="venture-langs"><span class="lang-badge">ES</span><span class="lang-badge">EN</span></div></div>
+        <div class="card-badges"><span class="owner-badge">Daniella</span><div class="venture-langs"><span class="lang-badge">ES</span><span class="lang-badge">EN</span></div></div>
       </div>
-      <p class="venture-subtitle">Children's book · Christmas</p>
+      <p class="venture-subtitle">New · Children's book · Christmas</p>
       <h3 class="venture-name">Una maleta llena de diciembre</h3>
       <p class="venture-desc">Daniella's illustrated book of twelve Peruvian Christmas stories to read together, one night at a time. Printed in Peru or digital, anywhere in the world.</p>
       <div class="venture-url">unamaleta.daniellaley.com <span class="card-arrow">↗</span></div>
     </a>
 
-<a href="https://scouting.andaluma.com" class="venture-card c-berry" target="_blank">
-      <div class="card-top">
-        <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.35-4.35"/></svg></div>
-        <div class="card-badges"><div class="venture-langs"><span class="lang-badge">EN</span></div></div>
-      </div>
-      <p class="venture-subtitle">Reactivation plans · Talent sourcing</p>
-      <h3 class="venture-name">Andaluma Scouting</h3>
-      <p class="venture-desc">Helping towns facing depopulation build a reactivation plan, then finding and vetting who fills what's missing: builders, successors, operators, specialists.</p>
-      <div class="venture-url">scouting.andaluma.com <span class="card-arrow">↗</span></div>
+  </div>
+
+  <div class="together">
+    <p class="together-label">Better together</p>
+    <p class="together-text">Some projects need both of us. André on the customer, sales and AI side, Daniella on editorial design: guides, catalogues, workbooks, brand books. One conversation, one invoice.</p>
+    <a href="mailto:info@andaluma.com?subject=A%20project%20for%20both%20of%20you" class="together-link">Tell us about it →</a>
+  </div>
+
+  <div class="group-head"><h3 class="group-title">Running quietly &amp; side projects</h3><span class="group-note">Live, just not daily work</span></div>
+  <div class="quiet-grid">
+
+<a href="https://vaetestament.nl" class="quiet-card" style="--accent:var(--navy)" target="_blank">
+      <span class="quiet-meta"><span class="quiet-status">Running quietly</span><span class="quiet-owner">André</span></span>
+      <h4 class="quiet-name">VAE Testament</h4>
+      <p class="quiet-desc">Helping Dutch property owners get a will in place for their UAE real estate.</p>
+      <span class="quiet-url">vaetestament.nl ↗</span>
     </a>
 
-<a href="https://vaetestament.nl" class="venture-card c-navy" target="_blank">
-      <div class="card-top">
-        <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
-        <div class="card-badges"><div class="venture-langs"><span class="lang-badge">NL</span><span class="lang-badge">EN</span></div></div>
-      </div>
-      <p class="venture-subtitle">Will guidance · UAE real estate</p>
-      <h3 class="venture-name">VAE Testament</h3>
-      <p class="venture-desc">Helping Dutch property owners get a will in place for their UAE real estate. Simple guidance, peace of mind.</p>
-      <div class="venture-url">vaetestament.nl <span class="card-arrow">↗</span></div>
+<a href="https://vivebonitoacademy.com" class="quiet-card" style="--accent:var(--coral)" target="_blank">
+      <span class="quiet-meta"><span class="quiet-status">Running quietly</span><span class="quiet-owner">Daniella</span></span>
+      <h4 class="quiet-name">ViveBonito Academy</h4>
+      <p class="quiet-desc">Online courses for Spanish-speaking designers who want to launch stationery and paper product brands.</p>
+      <span class="quiet-url">vivebonitoacademy.com ↗</span>
     </a>
 
-<a href="https://vivebonitoblog.com" class="venture-card c-amber" target="_blank">
-      <div class="card-top">
-        <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
-        <div class="card-badges"><div class="venture-langs"><span class="lang-badge">ES</span></div></div>
-      </div>
-      <p class="venture-subtitle">Lifestyle &amp; design content</p>
-      <h3 class="venture-name">ViveBonito Blog</h3>
-      <p class="venture-desc">Daniella's editorial brand: architecture, interior design and the art of living beautifully, for the Spanish-speaking world. Home on Instagram, Pinterest and blog.</p>
-      <div class="venture-url">vivebonitoblog.com <span class="card-arrow">↗</span></div>
+<a href="https://vivebonitoblog.com" class="quiet-card" style="--accent:var(--amber)" target="_blank">
+      <span class="quiet-meta"><span class="quiet-status">Running quietly</span><span class="quiet-owner">Daniella</span></span>
+      <h4 class="quiet-name">ViveBonito Blog</h4>
+      <p class="quiet-desc">Architecture, interiors and the art of living beautifully, in Spanish.</p>
+      <span class="quiet-url">vivebonitoblog.com ↗</span>
     </a>
 
-<a href="https://vivebonitoglamping.site" class="venture-card c-forest" target="_blank">
-      <div class="card-top">
-        <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg></div>
-        <div class="card-badges"><div class="venture-langs"><span class="lang-badge">ES</span><span class="lang-badge">EN</span></div></div>
-      </div>
-      <p class="venture-subtitle">Glamping products · Peru</p>
-      <h3 class="venture-name">ViveBonito Glamping</h3>
-      <p class="venture-desc">Curated glamping setups and tent design for the Peruvian market, bringing architectural thinking and natural materials to the outdoor living space.</p>
-      <div class="venture-url">vivebonitoglamping.site <span class="card-arrow">↗</span></div>
+<a href="https://invest.andaluma.com" class="quiet-card" style="--accent:var(--teal)" target="_blank">
+      <span class="quiet-meta"><span class="quiet-status">Running quietly</span><span class="quiet-owner">André</span></span>
+      <h4 class="quiet-name">Investment introductions</h4>
+      <p class="quiet-desc">For friends, family and the odd investor who needs help with a portfolio. André puts you in touch with the right people.</p>
+      <span class="quiet-url">invest.andaluma.com ↗</span>
     </a>
 
-<a href="https://vivebonitoacademy.com" class="venture-card c-coral" target="_blank">
-      <div class="card-top">
-        <div class="venture-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg></div>
-        <div class="card-badges"><div class="venture-langs"><span class="lang-badge">ES</span></div></div>
-      </div>
-      <p class="venture-subtitle">Creative education · Paper products</p>
-      <h3 class="venture-name">ViveBonito Academy</h3>
-      <p class="venture-desc">Daniella's online academy for Spanish-speaking designers and entrepreneurs, teaching how to imagine, design and launch stationery and paper product brands with soul.</p>
-      <div class="venture-url">vivebonitoacademy.com <span class="card-arrow">↗</span></div>
+<a href="https://scouting.andaluma.com" class="quiet-card" style="--accent:var(--berry)" target="_blank">
+      <span class="quiet-meta"><span class="quiet-status">Running quietly</span><span class="quiet-owner">André</span></span>
+      <h4 class="quiet-name">Andaluma Scouting</h4>
+      <p class="quiet-desc">Reactivation plans for towns facing depopulation, and finding the people who fill what's missing.</p>
+      <span class="quiet-url">scouting.andaluma.com ↗</span>
+    </a>
+
+<a href="https://vivebonitoglamping.site" class="quiet-card" style="--accent:var(--forest)" target="_blank">
+      <span class="quiet-meta"><span class="quiet-status side">Side project</span><span class="quiet-owner">Family</span></span>
+      <h4 class="quiet-name">ViveBonito Glamping</h4>
+      <p class="quiet-desc">Glamping setups and tent design in Peru. A fun project we pick up when we feel like it.</p>
+      <span class="quiet-url">vivebonitoglamping.site ↗</span>
     </a>
 
   </div>
@@ -335,10 +361,10 @@ footer { background:var(--sand); border-top:1.5px solid var(--border); padding:3
     <span class="seg seg-an">An</span><span class="dot">·</span><span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span><span class="dot">·</span><span class="seg seg-ma">Ma</span>
   </a>
   <ul class="footer-links">
-    <li><a href="#ventures">Ventures</a></li>
+    <li><a href="#ventures">What we do</a></li>
+    <li><a href="/consulting/">André · Consulting</a></li>
+    <li><a href="https://daniellaley.com" target="_blank">Daniella Ley Suazo</a></li>
     <li><a href="https://www.instagram.com/vivebonitofamily/" target="_blank">@vivebonitofamily</a></li>
-    <li><a href="https://vivebonitoblog.com" target="_blank">ViveBonito</a></li>
-    <li><a href="https://vivebonitoacademy.com" target="_blank">ViveBonito Academy</a></li>
     <li><a href="https://vaetestament.nl" target="_blank">VAE Testament</a></li>
     <li><a href="https://unamaleta.daniellaley.com/?utm_source=andaluma" target="_blank">Una maleta llena de diciembre</a></li>
   </ul>
