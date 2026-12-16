@@ -191,7 +191,8 @@ NL = {
         "eyebrow": "Over mij",
         "h1": "Ik zit tussen technologie en mensen in.",
         "lead": "Veel AI is slim op papier, maar voelt koud voor klanten. Of het wordt zo uitgelegd dat niemand in het team het snapt. Daar kom ik binnen.",
-        "html": """<p>Ik ben André van Wijngaarden. Ik help mkb-bedrijven met AI voor klantenservice en lead-opvolging. Vaak zijn dat teams die heel goed zijn in hun vak, maar niet zo technisch.</p>
+        "html": """<figure class="side-photo"><img src="/img/andre-island.jpg" width="566" height="710" alt="André op een heuvel boven de zee" loading="lazy" /><figcaption>Ergens onderweg, met de familie.</figcaption></figure>
+<p>Ik ben André van Wijngaarden. Ik help mkb-bedrijven met AI voor klantenservice en lead-opvolging. Vaak zijn dat teams die heel goed zijn in hun vak, maar niet zo technisch.</p>
 <p>Ik kijk waar klanten wachten en waar leads afkoelen. Ik zet AI op die antwoorden voorbereidt en herinnert wie opgevolgd moet worden. Ik koppel het aan de tools die je al gebruikt, en ik train je team in gewone taal tot het soepel loopt. Korte projecten van een paar maanden, in halve dagen, zodat het om je bedrijf heen past.</p>
 <h2>Waarom de horeca ertoe doet</h2>
 <p>Mijn achtergrond is de horeca. Elk team waarmee ik werkte, trainde ik in service die uitstekend is, maar warm en ontspannen. Nooit stijf. Zo groeide de omzet.</p>

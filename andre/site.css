@@ -206,3 +206,8 @@ footer.site a:hover { color:var(--coral); }
   .brand-sub { display:none; }
   .hi img { width:60px; height:60px; }
 }
+.side-photo { float:right; width:260px; margin:0.4rem 0 1.5rem 2rem; }
+.side-photo img { width:100%; height:auto; border-radius:8px; display:block; box-shadow:0 10px 30px rgba(26,18,8,0.12); }
+.side-photo figcaption { font-size:0.78rem; color:var(--muted); margin-top:0.5rem; font-style:italic; }
+@media(max-width:700px){ .side-photo { float:none; width:100%; max-width:340px; margin:0 auto 1.5rem; } }
+.pkg-hero .wrap.narrow { display:block; }
