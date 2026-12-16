@@ -20,7 +20,7 @@ SITE = "https://andrevanwijngaarden.com"
 EMAIL = "andre@andaluma.com"
 # Paste the booking page link here (Google Calendar appointment schedule, Cal.com, ...).
 # While empty, every "book a call" button opens an email instead.
-BOOKING_URL = ""
+BOOKING_URL = "https://calendar.app.google/gJpJjEDVz61Afmy78"
 LANGS = {"nl": NL, "en": EN}
 
 WORDMARK = ('<span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span>'
