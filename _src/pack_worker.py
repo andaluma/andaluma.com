@@ -48,6 +48,12 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     let p = decodeURIComponent(url.pathname);
+    const MOVED = {
+      "/diensten/klantcontact-audit/": "/diensten/ai-klantenservice-opzetten/",
+      "/en/services/customer-response-audit/": "/en/services/ai-customer-service-setup/",
+    };
+    const m = MOVED[p] || MOVED[p + "/"];
+    if (m) return Response.redirect(url.origin + m, 301);
     if (FILES[p]) return serve(p);
     if (p.endsWith("/") && FILES[p + "index.html"]) return serve(p + "index.html");
     if (!p.endsWith("/") && FILES[p + "/index.html"]) {

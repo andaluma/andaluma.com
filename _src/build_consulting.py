@@ -149,12 +149,9 @@ def build_home(lang):
     c = LANGS[lang]
     h = c["home"]
     quotes = "".join(f'<div class="quote">{q}</div>' for q in h["pains"])
-    steps = "".join(f'<div class="step"><div class="step-n">{i}</div><h3>{t}</h3><p>{d}</p></div>'
-                    for i, (t, d) in enumerate(h["steps"], 1))
     stats = "".join(f'<div class="stat"><div class="stat-big">{a}</div><div class="stat-text">{b}</div></div>'
                     for a, b in h["stats"])
-    fit = "".join(f'<div><strong>{a}</strong>{b}</div>' for a, b in h["fit"])
-    trust = "".join(f"<span>{t}</span>" for t in h["trust"])
+    control = "".join(f'<div class="ctrl"><h3>{a}</h3><p>{b}</p></div>' for a, b in h["control"])
     about = "".join(f"<p>{p}</p>" for p in h["about"])
     anda = "".join(f"<p>{p}</p>" for p in h["anda_text"])
     body = f"""<section class="hero"><div class="wrap">
@@ -164,6 +161,7 @@ def build_home(lang):
     <p class="lead">{h['lead']}</p>
     <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a><a class="btn btn-ghost" href="#{c['anchor_services']}">{h['cta2']}</a></div>
     <p class="cta-note">{h['cta_note']}</p>
+    <p class="cta-small">{h['cta_small']}</p>
   </div>
   <aside class="proof-card">
     <p class="proof-label">{h['proof_label']}</p>
@@ -172,33 +170,45 @@ def build_home(lang):
   </aside>
 </div></section>
 
-<section class="block sand"><div class="wrap">
-  <p class="eyebrow">{h['pains_eyebrow']}</p>
-  <h2>{h['pains_title']}</h2>
-  <div class="grid-4">{quotes}</div>
-  <p class="after-note">{h['pains_after']}</p>
-</div></section>
-
-<section class="block"><div class="wrap">
-  <p class="eyebrow">{h['steps_eyebrow']}</p>
-  <h2>{h['steps_title']}</h2>
-  <div class="grid-3">{steps}</div>
-</div></section>
-
 <section class="block dark"><div class="wrap">
   <p class="eyebrow">{h['proof_eyebrow']}</p>
   <h2>{h['proof_title']}</h2>
   <div class="stats">{stats}</div>
-  <p class="fine">{h['proof_fine']}</p>
-  <p style="margin-top:1.5rem"><a class="link-arrow" href="{url(lang, 'cases')}">{h['proof_link']} →</a></p>
+  <p class="fine">{h['proof_fine']} <a class="link-arrow" href="{url(lang, 'cases')}">{h['proof_link']} →</a></p>
+</div></section>
+
+<section class="block sand"><div class="wrap">
+  <p class="eyebrow">{h['pains_eyebrow']}</p>
+  <h2>{h['pains_title']}</h2>
+  <div class="grid-3">{quotes}</div>
+  <p class="after-note">{h['pains_after']}</p>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <p class="eyebrow">{h['voice_eyebrow']}</p>
+  <h2>{h['voice_title']}</h2>
+  <p class="lead" style="margin-bottom:2rem">{h['voice_lead']}</p>
+  <div class="voice">
+    <div class="msg msg-q"><span class="msg-label">{h['voice_q_label']}</span><p>{h['voice_q']}</p></div>
+    <div class="voice-pair">
+      <div class="msg msg-bad"><span class="msg-label">{h['voice_bad_label']}</span><p>{h['voice_bad']}</p></div>
+      <div class="msg msg-good"><span class="msg-label">{h['voice_good_label']}</span><p>{h['voice_good']}</p></div>
+    </div>
+    <span class="voice-tag">{h['voice_tag']}</span>
+  </div>
+</div></section>
+
+<section class="block sand"><div class="wrap">
+  <p class="eyebrow">{h['control_eyebrow']}</p>
+  <h2>{h['control_title']}</h2>
+  <div class="grid-4 ctrls">{control}</div>
 </div></section>
 
 <section class="block" id="{c['anchor_services']}"><div class="wrap">
   <p class="eyebrow">{h['pkg_eyebrow']}</p>
   <h2>{h['pkg_title']}</h2>
   <p class="lead" style="margin-bottom:2rem">{h['pkg_lead']}</p>
-  <div class="grid-4">{pkg_cards(lang)}</div>
-  <div class="fit">{fit}</div>
+  <div class="grid-3">{pkg_cards(lang)}</div>
   <p class="pricing-note">{h['pricing_note']}</p>
 </div></section>
 
@@ -222,10 +232,6 @@ def build_home(lang):
     {anda}
     <a class="link-arrow" href="https://andaluma.com">{h['anda_link']} →</a>
   </div>
-</div></section>
-
-<section class="block sand"><div class="wrap">
-  <div class="trust">{trust}</div>
 </div></section>
 {final_cta(lang)}"""
     ld = [{
