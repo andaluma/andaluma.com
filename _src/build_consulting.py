@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Builds andrevanwijngaarden.com (André's own site, part of Andaluma) into the andre/ folder.
 
-Dutch lives at /, English under /en/. Deploy: cd andre && npx wrangler deploy.
+Dutch lives at /, English under /en/.
+After editing: python3 _src/build_consulting.py && python3 _src/pack_worker.py,
+then deploy from andre/ with: npx wrangler@4 deploy (Worker 'andrevanwijngaarden').
 Edit the copy in content_nl.py / content_en.py, then run:
     python3 _src/build_consulting.py
 from the repo root. The generated HTML is committed, so the site stays plain static files.
