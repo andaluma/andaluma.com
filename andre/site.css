@@ -192,7 +192,7 @@ footer.site a:hover { color:var(--coral); }
 .portrait { width:240px; height:240px; border-radius:50%; object-fit:cover; border:5px solid #fff; box-shadow:0 10px 30px rgba(26,18,8,0.15); }
 .anda { display:grid; grid-template-columns:auto 1fr; gap:3rem; align-items:center; }
 .anda p { max-width:62ch; margin-bottom:1rem; }
-.anda-mark { display:grid; grid-template-columns:auto auto; gap:0.45rem; width:fit-content; }
+.anda-mark { display:grid; grid-template-columns:64px 64px; gap:0.45rem; width:fit-content; }
 .anda-mark .cell { width:64px; height:64px; border-radius:5px; display:flex; align-items:center; justify-content:center; font-family:'Playfair Display',serif; font-size:1.5rem; font-weight:900; color:#fff; }
 .cell-an{background:var(--berry);} .cell-da{background:var(--teal);} .cell-lu{background:var(--amber);} .cell-ma{background:var(--coral);}
 .foot-brand { max-width:44ch; }
@@ -215,3 +215,6 @@ footer.site a:hover { color:var(--coral); }
   .mobile-cta { transform:translateY(110%); transition:transform 0.25s ease; }
   .mobile-cta.show { transform:none; }
 }
+.pkg.featured .pkg-n { color:#F4A58C; font-weight:600; }
+.anda-names { grid-column:1 / -1; margin-top:0.5rem; font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); text-align:center; }
+@media(max-width:960px){ .anda-mark { grid-template-columns:48px 48px; } }

@@ -215,7 +215,7 @@ def build_home(lang):
 </div></section>
 
 <section class="block"><div class="wrap anda">
-  <div class="anda-mark"><span class="cell cell-an">An</span><span class="cell cell-da">Da</span><span class="cell cell-lu">Lu</span><span class="cell cell-ma">Ma</span></div>
+  <div class="anda-mark"><span class="cell cell-an">An</span><span class="cell cell-da">Da</span><span class="cell cell-lu">Lu</span><span class="cell cell-ma">Ma</span><span class="anda-names">{h['anda_names']}</span></div>
   <div>
     <p class="eyebrow">{h['anda_eyebrow']}</p>
     <h2>{h['anda_title']}</h2>
