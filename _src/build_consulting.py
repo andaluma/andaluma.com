@@ -18,6 +18,9 @@ from content_en import EN
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "andre")
 SITE = "https://andrevanwijngaarden.com"
 EMAIL = "andre@andaluma.com"
+# Paste the booking page link here (Google Calendar appointment schedule, Cal.com, ...).
+# While empty, every "book a call" button opens an email instead.
+BOOKING_URL = ""
 LANGS = {"nl": NL, "en": EN}
 
 WORDMARK = ('<span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span>'
@@ -32,6 +35,8 @@ def url(lang, key):
 
 
 def mailto(lang, subject=None):
+    if BOOKING_URL:
+        return BOOKING_URL
     c = LANGS[lang]
     s = subject or c["mail_subject"]
     return f"mailto:{EMAIL}?subject={s.replace(' ', '%20')}"
