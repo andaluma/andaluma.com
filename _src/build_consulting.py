@@ -14,6 +14,9 @@ from html import escape
 sys.path.insert(0, os.path.dirname(__file__))
 from content_nl import NL
 from content_en import EN
+from articles_nl import ARTICLES_NL
+
+ARTICLES = {"nl": ARTICLES_NL}
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "andre")
 SITE = "https://andrevanwijngaarden.com"
@@ -53,13 +56,20 @@ def person_ld():
     }
 
 
-def page(lang, key, title, desc, body, ld=None):
+def page(lang, key, title, desc, body, ld=None, here=None, there=None):
+    """here/there override the URLs; there=None with here set means: no translation yet."""
     c = LANGS[lang]
     other = "en" if lang == "nl" else "nl"
-    here, there = url(lang, key), url(other, key)
+    has_alt = here is None
+    if here is None:
+        here, there = url(lang, key), url(other, key)
+    else:
+        there = there or url(other, "home")
     nav_items = [("services", c["nav"]["services"], url(lang, "home") + "#" + c["anchor_services"]),
                  ("cases", c["nav"]["cases"], url(lang, "cases")),
                  ("about", c["nav"]["about"], url(lang, "about"))]
+    if "articles" in c["slugs"]:
+        nav_items.insert(2, ("articles", c["nav"]["articles"], url(lang, "articles")))
     cur = ' aria-current="page"'
     nav = "".join(
         f'<li class="hide-m"><a href="{h}"{cur if k == key else ""}>{t}</a></li>'
@@ -75,8 +85,8 @@ def page(lang, key, title, desc, body, ld=None):
 <meta name="description" content="{escape(desc)}" />
 <link rel="canonical" href="{SITE}{here}" />
 <link rel="alternate" hreflang="{lang}" href="{SITE}{here}" />
-<link rel="alternate" hreflang="{other}" href="{SITE}{there}" />
-<link rel="alternate" hreflang="x-default" href="{SITE}{url('nl', key)}" />
+{f'<link rel="alternate" hreflang="{other}" href="{SITE}{there}" />' if has_alt else ""}
+<link rel="alternate" hreflang="x-default" href="{SITE}{url('nl', key) if has_alt else here}" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Andaluma" />
 <meta property="og:title" content="{escape(title)}" />
@@ -109,6 +119,7 @@ def page(lang, key, title, desc, body, ld=None):
   <ul>
     <li><a href="{url(lang, 'home')}">{c['footer']['home']}</a></li>
     <li><a href="{url(lang, 'cases')}">{c['nav']['cases']}</a></li>
+    {f'<li><a href="{url(lang, "articles")}">{c["nav"]["articles"]}</a></li>' if "articles" in c["slugs"] else ""}
     <li><a href="{url(lang, 'about')}">{c['nav']['about']}</a></li>
     <li><a href="https://andaluma.com">{c['footer']['holding']}</a></li>
     <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
@@ -324,6 +335,72 @@ def build_prose(lang, key):
     return page(lang, key, d["title"], d["desc"], body)
 
 
+def article_url(lang, a):
+    return f"{url(lang, 'articles')}{a['slug']}/"
+
+
+def build_article_index(lang):
+    c = LANGS[lang]
+    A = c["articles_page"]
+    cards = "".join(f"""<a class="art-card" href="{article_url(lang, a)}">
+  <span class="art-date">{a['date_label']} · {a['minutes']} min</span>
+  <h2>{a['h1']}</h2>
+  <p>{a['teaser']}</p>
+  <span class="link-arrow">{A['read']} →</span>
+</a>""" for a in ARTICLES[lang])
+    body = f"""<section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
+  <p class="eyebrow">{A['eyebrow']}</p>
+  <h1>{A['h1']}</h1>
+  <p class="lead">{A['lead']}</p>
+</div></section>
+<section class="block" style="padding-top:2rem"><div class="wrap narrow art-list">
+{cards}
+</div></section>
+{final_cta(lang)}"""
+    return page(lang, "articles", A["title"], A["desc"], body, here=url(lang, "articles"))
+
+
+def build_article(lang, a):
+    c = LANGS[lang]
+    A = c["articles_page"]
+    pk = next(p for p in c["packages"] if p["key"] == a["cta_pkg"])
+    related = [r for r in ARTICLES[lang] if r["slug"] != a["slug"]][:2]
+    rel = "".join(f'<li><a href="{article_url(lang, r)}">{r["h1"]}</a></li>' for r in related)
+    body = f"""<article>
+<section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
+  <p class="crumbs"><a href="{url(lang, 'home')}">{c['footer']['home']}</a> / <a href="{url(lang, 'articles')}">{c['nav']['articles']}</a></p>
+  <h1>{a['h1']}</h1>
+  <p class="art-meta"><img src="/img/andre.jpg" width="36" height="36" alt="" />André van Wijngaarden · {a['date_label']} · {a['minutes']} min</p>
+  <div class="short-answer"><span>{A['short']}</span>{a['short']}</div>
+</div></section>
+<section class="block" style="padding-top:1.5rem"><div class="wrap narrow prose">
+{a['html']}
+<aside class="cta-box">
+  <p class="eyebrow">{A['cta_eyebrow']}</p>
+  <h3>{a['cta_title']}</h3>
+  <p>{a['cta_text']}</p>
+  <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a><a class="btn btn-ghost" href="{url(lang, pk['key'])}">{pk['name']} · {pk['price']}</a></div>
+</aside>
+<aside class="author-box">
+  <img src="/img/andre.jpg" width="88" height="88" alt="André van Wijngaarden" loading="lazy" />
+  <div><strong>André van Wijngaarden</strong><p>{A['author']}</p><a class="link-arrow" href="{url(lang, 'about')}">{c['nav']['about']} →</a></div>
+</aside>
+{f'<div class="related"><h3>{A["related"]}</h3><ul>{rel}</ul></div>' if rel else ''}
+</div></section>
+</article>
+{final_cta(lang)}"""
+    here = article_url(lang, a)
+    ld = [{"@type": "Article", "headline": a["h1"], "description": a["desc"], "inLanguage": lang,
+           "datePublished": a["date"], "dateModified": a["date"], "author": {"@id": SITE + "/#andre"},
+           "image": SITE + "/img/andre.jpg", "mainEntityOfPage": SITE + here,
+           "publisher": {"@type": "Organization", "name": "Andaluma OÜ", "url": "https://andaluma.com/"}},
+          {"@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + url(lang, "home")},
+              {"@type": "ListItem", "position": 2, "name": c["nav"]["articles"], "item": SITE + url(lang, "articles")},
+              {"@type": "ListItem", "position": 3, "name": a["h1"], "item": SITE + here}]}]
+    return page(lang, "article", a["title"], a["desc"], body, ld, here=here)
+
+
 def write(path, html):
     full = os.path.join(ROOT, path.lstrip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -340,6 +417,10 @@ def main():
             written.append(write(url(lang, p["key"]), build_package(lang, p)))
         for key in ("about", "cases"):
             written.append(write(url(lang, key), build_prose(lang, key)))
+        if lang in ARTICLES:
+            written.append(write(url(lang, "articles"), build_article_index(lang)))
+            for a in ARTICLES[lang]:
+                written.append(write(article_url(lang, a), build_article(lang, a)))
     urls = written
     sm = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in urls)
     with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
