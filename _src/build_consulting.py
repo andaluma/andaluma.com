@@ -110,6 +110,7 @@ def page(lang, key, title, desc, body, ld=None):
   </ul>
 </div></footer>
 <div class="mobile-cta"><a class="btn" href="{mailto(lang)}">{c['cta']}</a></div>
+<script>(function(){{var b=document.querySelector('.mobile-cta');function f(){{b.classList.toggle('show',scrollY>Math.min(600,innerHeight*0.8));}}addEventListener('scroll',f,{{passive:true}});f();}})();</script>
 </body>
 </html>
 """
