@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Builds André's consulting pages on andaluma.com.
+"""Builds andrevanwijngaarden.com (André's own site, part of Andaluma) into the andre/ folder.
 
-Dutch lives under /advies/, English under /consulting/.
+Dutch lives at /, English under /en/. Deploy: cd andre && npx wrangler deploy.
 Edit the copy in content_nl.py / content_en.py, then run:
     python3 _src/build_consulting.py
 from the repo root. The generated HTML is committed, so the site stays plain static files.
@@ -13,9 +13,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from content_nl import NL
 from content_en import EN
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://andaluma.com"
-EMAIL = "info@andaluma.com"
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "andre")
+SITE = "https://andrevanwijngaarden.com"
+EMAIL = "andre@andaluma.com"
 LANGS = {"nl": NL, "en": EN}
 
 WORDMARK = ('<span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span>'
@@ -37,12 +37,12 @@ def mailto(lang, subject=None):
 
 def person_ld():
     return {
-        "@type": "Person", "@id": SITE + "/consulting/#andre",
+        "@type": "Person", "@id": SITE + "/#andre",
         "name": "André van Wijngaarden", "jobTitle": "AI consultant",
         "description": "The bridge between technology and people: AI for customer service and sales follow-up for small and medium-sized companies.",
         "knowsLanguage": ["nl", "en", "es"],
         "worksFor": {"@type": "Organization", "name": "Andaluma OÜ", "url": SITE + "/"},
-        "url": SITE + "/consulting/",
+        "url": SITE + "/", "image": SITE + "/img/andre.jpg",
     }
 
 
@@ -75,19 +75,20 @@ def page(lang, key, title, desc, body, ld=None):
 <meta property="og:title" content="{escape(title)}" />
 <meta property="og:description" content="{escape(desc)}" />
 <meta property="og:url" content="{SITE}{here}" />
+<meta property="og:image" content="{SITE}/img/andre.jpg" />
 <meta property="og:locale" content="{'nl_NL' if lang == 'nl' else 'en_US'}" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/assets/consulting.css" />
+<link rel="stylesheet" href="/site.css" />
 <script type="application/ld+json">
 {ld_json}
 </script>
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="{url(lang, 'home')}">{WORDMARK}<span class="brand-sub">{c['brand_sub']}</span></a>
+  <a class="brand" href="{url(lang, 'home')}"><span class="me-name">André van Wijngaarden</span><span class="brand-sub">{c['brand_sub']} {WORDMARK}</span></a>
   <ul class="nav-links">{nav}
     <li><a class="lang" href="{there}" hreflang="{other}" lang="{other}">{other.upper()}</a></li>
     <li><a class="btn btn-small" href="{mailto(lang)}">{c['cta_short']}</a></li>
@@ -97,12 +98,12 @@ def page(lang, key, title, desc, body, ld=None):
 {body}
 </main>
 <footer class="site"><div class="wrap">
-  <a class="brand" href="/">{WORDMARK}</a>
+  <div class="foot-brand"><a class="brand" href="https://andaluma.com">{WORDMARK}</a><p>{c['footer']['part']}</p></div>
   <ul>
     <li><a href="{url(lang, 'home')}">{c['footer']['home']}</a></li>
     <li><a href="{url(lang, 'cases')}">{c['nav']['cases']}</a></li>
     <li><a href="{url(lang, 'about')}">{c['nav']['about']}</a></li>
-    <li><a href="/">{c['footer']['holding']}</a></li>
+    <li><a href="https://andaluma.com">{c['footer']['holding']}</a></li>
     <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
   </ul>
 </div></footer>
@@ -147,9 +148,10 @@ def build_home(lang):
     fit = "".join(f'<div><strong>{a}</strong>{b}</div>' for a, b in h["fit"])
     trust = "".join(f"<span>{t}</span>" for t in h["trust"])
     about = "".join(f"<p>{p}</p>" for p in h["about"])
+    anda = "".join(f"<p>{p}</p>" for p in h["anda_text"])
     body = f"""<section class="hero"><div class="wrap">
   <div>
-    <p class="eyebrow">{h['eyebrow']}</p>
+    <div class="hi"><img src="/img/andre.jpg" width="72" height="72" alt="André van Wijngaarden" /><div><p class="hi-1">{h['hi']}</p><p class="hi-2">{h['hi_sub']}</p></div></div>
     <h1>{h['h1']}</h1>
     <p class="lead">{h['lead']}</p>
     <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a><a class="btn btn-ghost" href="#{c['anchor_services']}">{h['cta2']}</a></div>
@@ -194,7 +196,7 @@ def build_home(lang):
 
 <section class="block sand"><div class="wrap">
   <div class="about-row">
-    <div class="monogram">A</div>
+    <img class="portrait" src="/img/andre.jpg" width="240" height="240" alt="André van Wijngaarden" loading="lazy" />
     <div>
       <p class="eyebrow">{h['about_eyebrow']}</p>
       <h2>{h['about_title']}</h2>
@@ -204,14 +206,24 @@ def build_home(lang):
   </div>
 </div></section>
 
-<section class="block"><div class="wrap">
+<section class="block"><div class="wrap anda">
+  <div class="anda-mark"><span class="cell cell-an">An</span><span class="cell cell-da">Da</span><span class="cell cell-lu">Lu</span><span class="cell cell-ma">Ma</span></div>
+  <div>
+    <p class="eyebrow">{h['anda_eyebrow']}</p>
+    <h2>{h['anda_title']}</h2>
+    {anda}
+    <a class="link-arrow" href="https://andaluma.com">{h['anda_link']} →</a>
+  </div>
+</div></section>
+
+<section class="block sand"><div class="wrap">
   <div class="trust">{trust}</div>
 </div></section>
 {final_cta(lang)}"""
     ld = [{
         "@type": "ProfessionalService", "name": c["service_name"], "url": SITE + url(lang, "home"),
-        "description": h["lead"], "founder": {"@id": SITE + "/consulting/#andre"},
-        "parentOrganization": {"@type": "Organization", "name": "Andaluma OÜ"},
+        "description": h["lead"], "founder": {"@id": SITE + "/#andre"},
+        "parentOrganization": {"@type": "Organization", "name": "Andaluma OÜ", "url": "https://andaluma.com/"},
         "areaServed": ["NL", "BE", "Worldwide (remote)"], "priceRange": "EUR 240 - EUR 4,800",
         "email": EMAIL, "availableLanguage": ["nl", "en", "es"],
     }]
@@ -269,7 +281,7 @@ def build_package(lang, p):
     price_num = p["price_from"]
     ld = [
         {"@type": "Service", "name": p["name"], "description": p["desc"], "serviceType": p["name"],
-         "provider": {"@id": SITE + "/consulting/#andre"}, "areaServed": ["NL", "BE", "Worldwide (remote)"],
+         "provider": {"@id": SITE + "/#andre"}, "areaServed": ["NL", "BE", "Worldwide (remote)"],
          "offers": {"@type": "Offer", "priceCurrency": "EUR", "price": str(price_num),
                     "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR",
                                            "minPrice": price_num, "maxPrice": p["price_to"],
@@ -314,7 +326,7 @@ def main():
             written.append(write(url(lang, p["key"]), build_package(lang, p)))
         for key in ("about", "cases"):
             written.append(write(url(lang, key), build_prose(lang, key)))
-    urls = ["/"] + written
+    urls = written
     sm = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in urls)
     with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}\n</urlset>\n')

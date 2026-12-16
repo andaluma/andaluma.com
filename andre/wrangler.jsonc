@@ -1,0 +1,10 @@
+{
+  "name": "andrevanwijngaarden",
+  "compatibility_date": "2026-05-18",
+  "assets": {
+    "directory": "./"
+  },
+  "routes": [
+    { "pattern": "andrevanwijngaarden.com", "custom_domain": true }
+  ]
+}

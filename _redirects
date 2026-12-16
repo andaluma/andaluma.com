@@ -1,0 +1,4 @@
+/consulting https://andrevanwijngaarden.com/en/ 301
+/consulting/* https://andrevanwijngaarden.com/en/ 301
+/advies https://andrevanwijngaarden.com/ 301
+/advies/* https://andrevanwijngaarden.com/ 301

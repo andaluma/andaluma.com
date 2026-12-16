@@ -10,17 +10,17 @@ FAQ_DEV = ("Are you a developer?",
            "No, and that's the point. I come from service and sales. I set up AI with existing tools and translate it to how your team works. If you really need a developer, I'll tell you.")
 
 EN = {
-    "base": "/consulting/",
-    "slugs": {"quickscan": "ai-quick-scan", "audit": "customer-response-audit", "setup": "ai-customer-service-setup",
-              "training": "ai-team-training", "about": "about", "cases": "cases"},
-    "brand_sub": "André · AI &amp; customer contact",
+    "base": "/en/",
+    "slugs": {"quickscan": "services/ai-quick-scan", "audit": "services/customer-response-audit", "setup": "services/ai-customer-service-setup",
+              "training": "services/ai-team-training", "about": "about", "cases": "cases"},
+    "brand_sub": "part of",
     "service_name": "André van Wijngaarden · AI for customer service and lead follow-up",
     "nav": {"services": "Services", "cases": "Cases", "about": "About"},
     "anchor_services": "services",
     "cta": "Book a free intro call",
     "cta_short": "Free intro call",
     "mail_subject": "Intro call",
-    "footer": {"home": "AI &amp; customer contact", "holding": "Andaluma family holding"},
+    "footer": {"home": "Home", "holding": "Andaluma family holding", "part": "André van Wijngaarden is part of Andaluma OÜ, the family holding of André &amp; Daniella."},
     "pkg_label": "Service",
     "final": {"title": "What are your customers waiting for?",
               "text": "Tell me in a 30-minute intro call. Always free, and you're not committing to anything."},
@@ -33,7 +33,8 @@ EN = {
     "home": {
         "title": "AI for customer service and lead follow-up | André van Wijngaarden",
         "desc": "I help small and medium-sized companies answer customers faster and follow up on every lead, with AI that sounds like your team. Book a free intro call.",
-        "eyebrow": "André van Wijngaarden · AI &amp; customer contact",
+        "hi": "Hi, I'm André.", "hi_sub": "AI &amp; customer contact · part of Andaluma",
+        "eyebrow": "",
         "h1": "The bridge between technology <em>and people.</em>",
         "lead": "I help small and medium-sized companies answer customers faster and follow up on every lead. With AI that sounds like your own team, and a team that knows how to use it.",
         "cta2": "See the services",
@@ -73,6 +74,11 @@ EN = {
         "about": ["I come from hospitality. There I trained teams in service that is excellent but warm and relaxed. Never stiff. That's how we grew sales.",
                   "Later I grew a retail business in Peru to 35 staff, five stores and an online shop. Now I bring that same service mindset to AI. I understand your employees and your customers, and I match them with the right AI approach."],
         "about_link": "More about me",
+        "anda_eyebrow": "Part of Andaluma",
+        "anda_title": "A family business, not an agency",
+        "anda_text": ["Andaluma is the family holding of Daniella and me. One company that carries and invoices our projects, while we travel the world with our two kids.",
+                      "Daniella is a graphic and editorial designer. Need a guide, catalogue or handbook next to the AI work? Then we do it together. One contact, one invoice."],
+        "anda_link": "Visit Andaluma",
         "trust": ["Top Rated on Upwork", "100% Job Success", "English · Dutch · Spanish",
                   "Your team approves everything before it reaches customers", "Fixed prices, not hourly"],
     },
@@ -202,7 +208,7 @@ EN = {
 <p>In half days, remote, never full-time. Short projects at a fixed price. Plain language. And I'm not a programmer. I work with existing tools like Claude, Grok and Cloudflare, and if you really need a developer, I'll say so.</p>
 <p>Native Dutch, fluent in English and Spanish. Top Rated on Upwork, with 100% Job Success.</p>
 <p>Next to the AI work, I enjoy thinking along on the business itself: the offer, the customer journey, partners and new ways to win customers.</p>
-<p>I work from Andaluma, the family holding of Daniella and me. She's a graphic and editorial designer. Sometimes a project needs both of us.</p>""",
+<p>I work from <a href="https://andaluma.com">Andaluma</a>, the family holding of Daniella and me. She's a graphic and editorial designer. Sometimes a project needs both of us.</p>""",
     },
 
     "cases": {

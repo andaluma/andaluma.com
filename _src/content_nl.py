@@ -10,17 +10,17 @@ FAQ_DEV = ("Ben je een programmeur?",
            "Nee, en dat is juist het punt. Ik kom uit de service en de verkoop. Ik zet AI op met bestaande tools en vertaal het naar hoe jouw team werkt. Als er echt een ontwikkelaar nodig is, zeg ik dat eerlijk.")
 
 NL = {
-    "base": "/advies/",
-    "slugs": {"quickscan": "ai-quick-scan", "audit": "klantcontact-audit", "setup": "ai-klantenservice-opzetten",
-              "training": "ai-training-team", "about": "over-mij", "cases": "cases"},
-    "brand_sub": "André · AI &amp; klantcontact",
+    "base": "/",
+    "slugs": {"quickscan": "diensten/ai-quick-scan", "audit": "diensten/klantcontact-audit", "setup": "diensten/ai-klantenservice-opzetten",
+              "training": "diensten/ai-training-team", "about": "over-mij", "cases": "cases"},
+    "brand_sub": "onderdeel van",
     "service_name": "André van Wijngaarden · AI voor klantenservice en lead-opvolging",
     "nav": {"services": "Diensten", "cases": "Cases", "about": "Over mij"},
     "anchor_services": "diensten",
     "cta": "Plan een gratis kennismaking",
     "cta_short": "Gratis kennismaking",
     "mail_subject": "Kennismaking",
-    "footer": {"home": "AI &amp; klantcontact", "holding": "Andaluma familieholding"},
+    "footer": {"home": "Home", "holding": "Andaluma familieholding", "part": "André van Wijngaarden is onderdeel van Andaluma OÜ, de familieholding van André &amp; Daniella."},
     "pkg_label": "Dienst",
     "final": {"title": "Waar wachten jouw klanten op?",
               "text": "Vertel het me in een kennismaking van 30 minuten. Altijd gratis, en je zit nergens aan vast."},
@@ -33,7 +33,8 @@ NL = {
     "home": {
         "title": "AI voor klantenservice en lead-opvolging | André van Wijngaarden",
         "desc": "Ik help mkb-bedrijven klanten sneller te antwoorden en elke lead op te volgen, met AI die klinkt als je team. Plan een gratis kennismaking.",
-        "eyebrow": "André van Wijngaarden · AI &amp; klantcontact",
+        "hi": "Hoi, ik ben André.", "hi_sub": "AI &amp; klantcontact · vanuit Andaluma",
+        "eyebrow": "",
         "h1": "De brug tussen technologie <em>en mensen.</em>",
         "lead": "Ik help mkb-bedrijven om klanten sneller te antwoorden en elke lead op te volgen. Met AI die klinkt als je eigen team, en een team dat er echt mee kan werken.",
         "cta2": "Bekijk de diensten",
@@ -73,6 +74,11 @@ NL = {
         "about": ["Ik kom uit de horeca. Daar leerde ik teams service te geven die uitstekend is, maar warm en ontspannen. Nooit stijf. Zo groeide de omzet.",
                   "Later bouwde ik in Peru een retailbedrijf uit naar 35 mensen, vijf winkels en een webshop. Nu breng ik diezelfde servicehouding naar AI. Ik begrijp je medewerkers en je klanten, en ik koppel ze aan de juiste AI-aanpak."],
         "about_link": "Meer over mij",
+        "anda_eyebrow": "Onderdeel van Andaluma",
+        "anda_title": "Een familiebedrijf, geen bureau",
+        "anda_text": ["Andaluma is de familieholding van Daniella en mij. Eén bedrijf dat onze projecten draagt en factureert, terwijl we met onze twee kinderen de wereld rondreizen.",
+                      "Daniella is grafisch en redactioneel ontwerper. Heb je naast AI ook een gids, catalogus of handboek nodig? Dan doen we het samen. Eén aanspreekpunt, één factuur."],
+        "anda_link": "Bekijk Andaluma",
         "trust": ["Top Rated op Upwork", "100% Job Success", "Nederlands · Engels · Spaans",
                   "Je team keurt alles goed voordat het naar klanten gaat", "Vaste prijzen, geen uurtje-factuurtje"],
     },
@@ -202,7 +208,7 @@ NL = {
 <p>In halve dagen, op afstand, nooit fulltime. Korte projecten met een vaste prijs. Gewone taal. En ik ben geen programmeur. Ik werk met bestaande tools als Claude, Grok en Cloudflare, en als er echt een ontwikkelaar nodig is, zeg ik dat.</p>
 <p>Ik spreek Nederlands als moedertaal, en Engels en Spaans vloeiend. Op Upwork ben ik Top Rated, met 100% Job Success.</p>
 <p>Naast het AI-werk denk ik graag mee over het bedrijf zelf: het aanbod, de klantreis, partners en nieuwe manieren om klanten te winnen.</p>
-<p>Ik werk vanuit Andaluma, de familieholding van Daniella en mij. Zij is grafisch en redactioneel ontwerper. Soms vraagt een project om ons allebei.</p>""",
+<p>Ik werk vanuit <a href="https://andaluma.com">Andaluma</a>, de familieholding van Daniella en mij. Zij is grafisch en redactioneel ontwerper. Soms vraagt een project om ons allebei.</p>""",
     },
 
     "cases": {
