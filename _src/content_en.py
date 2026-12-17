@@ -170,7 +170,7 @@ EN = {
         "title": "About André: the bridge between technology and people",
         "desc": "Hospitality background, people person, not a programmer. I match your team and your customers with the right AI approach.",
         "eyebrow": "About me",
-        "h1": "I sit between technology and people.",
+        "h1": "Technology is my toolbox. People are my trade.",
         "lead": "A lot of AI is clever on paper but feels cold to customers. Or it gets explained in a way nobody on the team understands. That's where I come in.",
         "html": """<figure class="side-photo"><img src="/img/andre-island.jpg" width="566" height="710" alt="André on a hill above the sea" loading="lazy" /><figcaption>Somewhere on the road, with the family.</figcaption></figure>
 <p>I'm André van Wijngaarden. I help small and medium-sized companies with AI for customer service and sales follow-up. Often these are teams that are great at their work, but not very technical.</p>
