@@ -3,6 +3,76 @@
 
 ARTICLES_NL = [
     {
+        "slug": "ai-privacy-klantgegevens",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "Is AI veilig voor je klantgegevens? | André van Wijngaarden",
+        "desc": "Kun je AI gebruiken in je klantenservice zonder risico voor klantgegevens? Drie dingen die je regelt, in gewone taal uitgelegd.",
+        "h1": "Is AI veilig voor je klantgegevens?",
+        "teaser": "Kun je AI gebruiken in je klantenservice zonder risico voor klantgegevens? Drie dingen die je regelt.",
+        "short": "Het kan veilig, als je drie dingen regelt: welke gegevens de AI te zien krijgt, waar die gegevens heen gaan, en wie er op verstuur drukt. Het grootste risico zit meestal niet in de AI, maar in losse gewoontes.",
+        "cta_pkg": "quickscan",
+        "related": ["ai-klantenservice-mkb-waar-begin-je", "ai-agents-voor-bedrijven"],
+        "cta_title": "Wil je weten hoe dit bij jou zit?",
+        "cta_text": "In een AI Quick Scan kijken we ook naar welke gegevens je AI echt nodig heeft, en wat je beter buiten de deur houdt. In gewone taal.",
+        "html": """<p>"Is onze klantdata wel veilig als we dit gaan gebruiken?"</p>
+<p>Goede vraag. Eigenlijk de beste vraag die een ondernemer kan stellen voordat hij met AI begint. En het eerlijke antwoord is: dat hangt af van hoe je het inricht.</p>
+<p>Eerst even dit: ik ben geen jurist. Dit artikel gaat over gezond verstand en praktijk. Twijfel je over je situatie, vraag het dan ook aan iemand die dat wel is.</p>
+
+<h2>Waar het risico echt zit</h2>
+<p>Niet in de techniek zelf, maar in gewoontes. Een medewerker die een klantmail in een gratis AI-account plakt, omdat dat sneller gaat. Een tool die iemand ooit heeft aangezet en waarvan niemand de instellingen kent. AI die zonder controle zelf mails verstuurt.</p>
+<p>Dat zijn de plekken waar het misgaat. Allemaal op te lossen.</p>
+
+<h2>Drie dingen die je regelt</h2>
+<h3>1. Welke gegevens ziet de AI?</h3>
+<p>Zo weinig mogelijk. Om een concept-antwoord te schrijven, heeft AI de vraag van de klant nodig en informatie over je producten. Geen bankgegevens, geen BSN, geen medische informatie. Wat de AI niet ziet, kan ook niet weglekken.</p>
+<h3>2. Waar gaan de gegevens heen?</h3>
+<p>Gebruik zakelijke versies van bekende aanbieders, en lees wat er in de voorwaarden staat. Bij zakelijke versies kun je vaak instellen of afspreken dat je gegevens niet worden gebruikt om hun AI te trainen. Leg vast welke tools je gebruikt en waarvoor. Onder de AVG blijf je zelf verantwoordelijk, dus sluit waar nodig een verwerkersovereenkomst.</p>
+<h3>3. Wie drukt op verstuur?</h3>
+<p>In het begin altijd een mens. De AI schrijft een concept, iemand uit je team leest het en verstuurt het. Zo gaat er niets naar een klant dat niemand heeft gezien. Hoe dat in de praktijk werkt, lees je in <a href="/artikelen/ai-agents-voor-bedrijven/">AI-agents voor bedrijven</a>.</p>
+
+<h2>Wat ik altijd doe</h2>
+<p>Bij elke opzet leg ik in gewone taal uit welke tools er meedraaien, welke gegevens ze zien, en wat er buiten blijft. Dat staat op één pagina, zodat je team het ook snapt. En berichten worden bijgehouden, zodat je altijd kunt terugzien wat er is verstuurd.</p>
+<p>Vaak blijkt het grootste winstpunt niet eens de AI. Het is dat er voor het eerst duidelijke afspraken zijn over wat je team wel en niet in welke tool stopt.</p>
+<p>Weet jij welke AI-tools je medewerkers nu al gebruiken, ook zonder dat je het hebt afgesproken?</p>""",
+    },
+    {
+        "slug": "gastvrijheid-en-ai",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "Gastvrijheid en AI: wat de horeca ons leert over klantenservice | André van Wijngaarden",
+        "desc": "Wat een goede ober en goede AI-klantenservice gemeen hebben. Vier lessen uit de horeca voor snellere, warmere klantcontact.",
+        "h1": "Gastvrijheid en AI: wat de horeca ons leert over klantenservice",
+        "teaser": "Wat een goede ober en goede AI-klantenservice gemeen hebben. Vier lessen uit de horeca.",
+        "short": "Goede klantenservice met AI werkt zoals goede horeca: zie de gast snel, wees warm in plaats van stijf, ken je vaste gasten, en bied een lichte volgende stap. AI helpt je team daarbij, maar de gastvrijheid komt van mensen.",
+        "cta_pkg": "setup",
+        "related": ["klantvragen-automatisch-beantwoorden", "leads-opvolgen-automatiseren", "hoe-snel-reageren-op-klantvraag"],
+        "cta_title": "Klantenservice die voelt als een goede gastheer?",
+        "cta_text": "Ik zet AI op die je team helpt sneller en warmer te reageren, in de toon van je bedrijf. Gekoppeld aan wat je al gebruikt.",
+        "html": """<p>Mijn eerste lessen in klantenservice kreeg ik niet achter een computer. Ik kreeg ze tussen de tafels, met een dienblad in mijn hand.</p>
+<p>Ik heb in de horeca gewerkt, in verschillende landen. Elk team waarmee ik werkte, leerde ik hetzelfde: uitstekende service, maar warm en ontspannen. Nooit stijf. Zo groeide de omzet.</p>
+<p>Later, met een eigen bedrijf, hielden we een Google-score van 4,8 of hoger, uit duizenden reviews. Niet door trucjes. Door die zelfde houding.</p>
+<p>Nu werk ik met AI. En de lessen zijn precies hetzelfde.</p>
+
+<h2>Les 1: zie de gast</h2>
+<p>Een gast die even moet wachten, is geen probleem. Een gast die het gevoel heeft dat niemand hem ziet, wel. Een knikje, "ik kom zo bij u", en hij wacht rustig.</p>
+<p>In klantenservice is dat het eerste antwoord. Niet perfect, wel snel en persoonlijk. Meer daarover in <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">hoe snel moet je reageren op een klantvraag</a>.</p>
+
+<h2>Les 2: warm, niet stijf</h2>
+<p>Niemand komt terug voor een ober die klinkt als een folder. Toch schrijven veel bedrijven, en de meeste standaard-AI, precies zo. "Wij danken u hartelijk voor uw bericht."</p>
+<p>Leer je AI schrijven zoals je beste medewerker. Hoe dat werkt, lees je in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
+
+<h2>Les 3: ken je vaste gasten</h2>
+<p>Een goede ober weet dat meneer van tafel vier altijd bruiswater neemt. Dat voelt als aandacht, en het is ook gewoon goed geheugen.</p>
+<p>AI kan dat geheugen zijn. Wat heeft deze klant eerder gevraagd? Welke offerte loopt er? Je medewerker ziet het meteen en hoeft niet te zoeken. De aandacht blijft van de mens.</p>
+
+<h2>Les 4: een lichte volgende stap</h2>
+<p>"Wilt u nog iets?" voelt als een vraag die je moet afslaan. "De chef heeft een mooie taart vandaag, zal ik er twee lepels bij doen?" voelt als een cadeautje. Makkelijk ja, makkelijk nee.</p>
+<p>Zo werkt opvolging ook. Geen druk, wel een reden en een kleine stap. Zie <a href="/artikelen/leads-opvolgen-automatiseren/">leads opvolgen zonder opdringerig te zijn</a>.</p>
+
+<h2>Wat AI niet kan</h2>
+<p>Gastvrijheid zelf. Die komt van je team. AI haalt het zoekwerk en het typewerk weg, zodat je mensen meer tijd hebben voor waar ze goed in zijn: een klant het gevoel geven dat hij welkom is.</p>
+<p>Wat is het beste dat een ober ooit voor jou deed, en hoe vertaal je dat naar je eigen klantcontact?</p>""",
+    },
+    {
         "slug": "ai-klantenservice-mkb-waar-begin-je",
         "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
         "title": "AI in je klantenservice: waar begin je als mkb? | André van Wijngaarden",
@@ -68,7 +138,8 @@ ARTICLES_NL = [
 <p>Bij een Nederlands thuisbatterijbedrijf zette ik negen agents op, elk met een eigen taak. Live in ongeveer vier weken. De gebruikelijke eerste reactie aan klanten ging van uren naar ongeveer vijf minuten. Het verhaal daarachter lees je in <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">hoe snel moet je reageren op een klantvraag</a>.</p>
 
 <h2>Wat agents niet doen</h2>
-<p>Ze nemen je team niet over. In het begin keurt een mens elk concept goed. Agents leren van die correcties, zodat ze steeds beter in jullie toon schrijven. Meer daarover in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
+<p>Ze nemen je team niet over. In het begin keurt een mens elk concept goed. Agents leren van die correcties, zodat ze steeds beter in de toon van je bedrijf schrijven. Meer daarover in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
+<p>En je klantgegevens? Daarover gaat <a href="/artikelen/ai-privacy-klantgegevens/">is AI veilig voor je klantgegevens</a>.</p>
 <p>Ze zijn ook geen magie. Een agent is zo goed als de taak die je hem geeft en de informatie die hij krijgt. Rommelige afspraken worden met AI niet ineens strak.</p>
 
 <h2>Heb je een programmeur nodig?</h2>
@@ -100,7 +171,7 @@ ARTICLES_NL = [
 
 <h2>Wat je automatiseert, en wat niet</h2>
 <p><strong>Automatiseer de herinnering.</strong> AI houdt bij welke offertes een week openstaan en zet ze op je lijst. Niemand hoeft meer te onthouden wie aan de beurt is.</p>
-<p><strong>Automatiseer het concept.</strong> AI schrijft een voorstel voor het bericht, in jullie toon. Hoe je AI die toon leert, lees je in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
+<p><strong>Automatiseer het concept.</strong> AI schrijft een voorstel voor het bericht, in de toon van je bedrijf. Hoe je AI die toon leert, lees je in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
 <p><strong>Niet automatiseren: de relatie.</strong> Een mens leest het concept, past het aan als het nodig is, en drukt op verstuur. Zeker in het begin.</p>
 
 <h2>Drie regels voor een goede follow-up</h2>
@@ -121,7 +192,7 @@ ARTICLES_NL = [
         "desc": "Je team heeft AI-tools, maar niemand gebruikt ze echt. Zo train je medewerkers die niet technisch zijn: vanuit hun eigen werk, niet vanuit de tool.",
         "h1": "AI-training voor medewerkers die niet technisch zijn",
         "teaser": "Je team heeft AI-tools, maar niemand gebruikt ze echt. Zo train je medewerkers vanuit hun eigen werk.",
-        "short": "Begin bij hun werk, niet bij de tool. Neem echte klantvragen en echte follow-ups, en laat zien hoe AI daarbij helpt. Geef ze een blad met voorbeelden in jullie toon, en kom na twee weken terug.",
+        "short": "Begin bij hun werk, niet bij de tool. Neem echte klantvragen en echte follow-ups, en laat zien hoe AI daarbij helpt. Geef ze een blad met voorbeelden in de toon van je bedrijf, en kom na twee weken terug.",
         "cta_pkg": "training",
         "related": ["ai-klantenservice-mkb-waar-begin-je", "klantvragen-automatisch-beantwoorden"],
         "cta_title": "Heeft je team AI, maar gebruikt niemand het?",
@@ -141,7 +212,7 @@ ARTICLES_NL = [
 <h2>Wat werkt</h2>
 <ul>
 <li><strong>Echte voorbeelden.</strong> Hun eigen berichten, geen verzonnen oefeningen.</li>
-<li><strong>Een blad met voorbeeldvragen in jullie toon.</strong> Zodat niemand met een leeg scherm begint.</li>
+<li><strong>Een blad met voorbeeldvragen in de toon van je bedrijf.</strong> Zodat niemand met een leeg scherm begint.</li>
 <li><strong>De mens houdt de pen.</strong> AI schrijft een concept, de medewerker maakt het af. Dat haalt de angst weg.</li>
 <li><strong>Na twee weken terugkomen.</strong> Wat werkt, wat niet, wat stellen we bij. Hier blijft het hangen.</li>
 </ul>
@@ -169,7 +240,7 @@ ARTICLES_NL = [
 
 <h2>Het eerste antwoord telt meer dan het perfecte antwoord</h2>
 <p>Een klant die een vraag stelt, wil vooral weten dat hij gehoord is. Hoort hij binnen een kwartier "goede vraag, ik zoek het voor je uit en bel je vanmiddag", dan wacht hij rustig. Hoort hij een dag niets, dan kijkt hij intussen verder. Misschien bij je concurrent.</p>
-<p>Dat is de horeca-les die ik overal meeneem. Een gast die even moet wachten, is geen probleem. Een gast die het gevoel heeft dat niemand hem ziet, wel.</p>
+<p>Dat is de horeca-les die ik overal meeneem. Een gast die even moet wachten, is geen probleem. Een gast die het gevoel heeft dat niemand hem ziet, wel. Meer van die lessen in <a href="/artikelen/gastvrijheid-en-ai/">gastvrijheid en AI</a>.</p>
 
 <h2>Wat we veranderden</h2>
 <h3>1. Een simpele afspraak</h3>

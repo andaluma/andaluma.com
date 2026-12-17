@@ -15,8 +15,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from content_nl import NL
 from content_en import EN
 from articles_nl import ARTICLES_NL
+from articles_en import ARTICLES_EN
 
-ARTICLES = {"nl": ARTICLES_NL}
+ARTICLES = {"nl": ARTICLES_NL, "en": ARTICLES_EN}
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "andre")
 SITE = "https://andrevanwijngaarden.com"
@@ -65,11 +66,16 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None):
     """here/there override the URLs; there=None with here set means: no translation yet."""
     c = LANGS[lang]
     other = "en" if lang == "nl" else "nl"
-    has_alt = here is None
+    explicit_pair = here is not None and there is not None
+    has_alt = here is None or explicit_pair
     if here is None:
         here, there = url(lang, key), url(other, key)
+        xdef = url("nl", key)
+    elif explicit_pair:
+        xdef = here if lang == "nl" else there
     else:
-        there = there or url(other, "home")
+        there = url(other, "home")
+        xdef = here
     nav_items = [("services", c["nav"]["services"], url(lang, "home") + "#" + c["anchor_services"]),
                  ("cases", c["nav"]["cases"], url(lang, "cases")),
                  ("about", c["nav"]["about"], url(lang, "about"))]
@@ -91,7 +97,7 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None):
 <link rel="canonical" href="{SITE}{here}" />
 <link rel="alternate" hreflang="{lang}" href="{SITE}{here}" />
 {f'<link rel="alternate" hreflang="{other}" href="{SITE}{there}" />' if has_alt else ""}
-<link rel="alternate" hreflang="x-default" href="{SITE}{url('nl', key) if has_alt else here}" />
+<link rel="alternate" hreflang="x-default" href="{SITE}{xdef}" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Andaluma" />
 <meta property="og:title" content="{escape(title)}" />
@@ -380,6 +386,15 @@ def pkg_articles(lang, p):
 </div></section>"""
 
 
+def translation_url(lang, a):
+    """URL of the same article in the other language, or None."""
+    if lang == "en":
+        nl = next((x for x in ARTICLES["nl"] if x["slug"] == a.get("nl_slug")), None)
+        return article_url("nl", nl) if nl else None
+    en = next((x for x in ARTICLES.get("en", []) if x.get("nl_slug") == a["slug"]), None)
+    return article_url("en", en) if en else None
+
+
 def article_url(lang, a):
     return f"{url(lang, 'articles')}{a['slug']}/"
 
@@ -402,7 +417,9 @@ def build_article_index(lang):
 {cards}
 </div></section>
 {final_cta(lang)}"""
-    return page(lang, "articles", A["title"], A["desc"], body, here=url(lang, "articles"))
+    other = "en" if lang == "nl" else "nl"
+    there = url(other, "articles") if other in ARTICLES else None
+    return page(lang, "articles", A["title"], A["desc"], body, here=url(lang, "articles"), there=there)
 
 
 def build_article(lang, a):
@@ -444,7 +461,7 @@ def build_article(lang, a):
               {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + url(lang, "home")},
               {"@type": "ListItem", "position": 2, "name": c["nav"]["articles"], "item": SITE + url(lang, "articles")},
               {"@type": "ListItem", "position": 3, "name": a["h1"], "item": SITE + here}]}]
-    return page(lang, "article", a["title"], a["desc"], body, ld, here=here)
+    return page(lang, "article", a["title"], a["desc"], body, ld, here=here, there=translation_url(lang, a))
 
 
 def write(path, html):
