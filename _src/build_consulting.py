@@ -167,18 +167,21 @@ def build_home(lang):
     anda = "".join(f"<p>{p}</p>" for p in h["anda_text"])
     body = f"""<section class="hero"><div class="wrap">
   <div>
-    <div class="hi"><img src="/img/andre.jpg" width="72" height="72" alt="André van Wijngaarden" /><div><p class="hi-1">{h['hi']}</p><p class="hi-2">{h['hi_sub']}</p></div></div>
+    <div class="hi"><div><p class="hi-1">{h['hi']}</p><p class="hi-2">{h['hi_sub']}</p></div></div>
     <h1>{h['h1']}</h1>
     <p class="lead">{h['lead']}</p>
     <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a><a class="btn btn-ghost" href="#{c['anchor_services']}">{h['cta2']}</a></div>
     <p class="cta-note">{h['cta_note']}</p>
     <p class="cta-small">{h['cta_small']}</p>
   </div>
-  <aside class="proof-card">
-    <p class="proof-label">{h['proof_label']}</p>
-    <p class="proof-big">{h['proof_big']}</p>
-    <p class="proof-text">{h['proof_text']}</p>
-  </aside>
+  <figure class="hero-photo">
+    <img src="/img/andre-portrait.jpg" width="720" height="900" alt="André van Wijngaarden" fetchpriority="high" />
+    <figcaption class="proof-badge">
+      <span class="proof-label">{h['proof_label']}</span>
+      <span class="proof-big">{h['proof_big']}</span>
+      <span class="proof-text">{h['proof_text']}</span>
+    </figcaption>
+  </figure>
 </div></section>
 
 <section class="block dark"><div class="wrap">

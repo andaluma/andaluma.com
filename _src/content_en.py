@@ -39,9 +39,9 @@ EN = {
         "cta2": "See the services",
         "cta_note": "30 minutes, free. In English, Dutch or Spanish.",
         "cta_small": "Rather start small? <a href=\"/en/services/ai-quick-scan/\">AI Quick Scan, €240 →</a>",
-        "proof_label": "At a Dutch home battery company",
-        "proof_big": "From hours to <em>about 5 minutes</em>",
-        "proof_text": "That's how long customers typically waited for a first reply. Live in about four weeks.",
+        "proof_label": "First reply to customers",
+        "proof_big": "hours <span>→</span> ~5 min",
+        "proof_text": "At a Dutch home battery company, live in about four weeks.",
         "proof_eyebrow": "A real example",
         "proof_title": "What it delivered",
         "stats": [("~5 minutes", "to the first reply, typically. It used to be 4 to 11 hours."),
@@ -170,7 +170,7 @@ EN = {
         "title": "About André: the bridge between technology and people",
         "desc": "Hospitality background, people person, not a programmer. I match your team and your customers with the right AI approach.",
         "eyebrow": "About me",
-        "h1": "Technology is my toolbox. People are my trade.",
+        "h1": "People first, then the technology.",
         "lead": "A lot of AI is clever on paper but feels cold to customers. Or it gets explained in a way nobody on the team understands. That's where I come in.",
         "html": """<figure class="side-photo"><img src="/img/andre-island.jpg" width="566" height="710" alt="André on a hill above the sea" loading="lazy" /><figcaption>Somewhere on the road, with the family.</figcaption></figure>
 <p>I'm André van Wijngaarden. I help small and medium-sized companies with AI for customer service and sales follow-up. Often these are teams that are great at their work, but not very technical.</p>

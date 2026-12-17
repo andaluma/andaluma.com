@@ -50,9 +50,9 @@ NL = {
         "cta2": "Bekijk de diensten",
         "cta_note": "30 minuten, gratis. In het Nederlands, Engels of Spaans.",
         "cta_small": "Liever eerst klein beginnen? <a href=\"/diensten/ai-quick-scan/\">AI Quick Scan, €240 →</a>",
-        "proof_label": "Bij een Nederlands thuisbatterijbedrijf",
-        "proof_big": "Van uren naar <em>ongeveer 5 minuten</em>",
-        "proof_text": "Zo lang wachtten klanten meestal op een eerste antwoord. Live in ongeveer vier weken.",
+        "proof_label": "Eerste antwoord aan klanten",
+        "proof_big": "uren <span>→</span> ±5 min",
+        "proof_text": "Bij een Nederlands thuisbatterijbedrijf, live in ongeveer vier weken.",
         "proof_eyebrow": "Een echt voorbeeld",
         "proof_title": "Wat het opleverde",
         "stats": [("±5 minuten", "tot het eerste antwoord, meestal. Eerst was dat 4 tot 11 uur."),
@@ -181,7 +181,7 @@ NL = {
         "title": "Over André: de brug tussen technologie en mensen",
         "desc": "Horeca-achtergrond, mensenmens, geen programmeur. Ik koppel je team en je klanten aan de juiste AI-aanpak.",
         "eyebrow": "Over mij",
-        "h1": "Techniek is mijn gereedschap. Mensen zijn mijn vak.",
+        "h1": "Eerst de mensen, dan de techniek.",
         "lead": "Veel AI is slim op papier, maar voelt koud voor klanten. Of het wordt zo uitgelegd dat niemand in het team het snapt. Daar kom ik in beeld.",
         "html": """<figure class="side-photo"><img src="/img/andre-island.jpg" width="566" height="710" alt="André op een heuvel boven de zee" loading="lazy" /><figcaption>Ergens onderweg, met de familie.</figcaption></figure>
 <p>Ik ben André van Wijngaarden. Ik help mkb-bedrijven met AI voor klantenservice en lead-opvolging. Vaak zijn dat teams die heel goed zijn in hun vak, maar niet zo technisch.</p>
