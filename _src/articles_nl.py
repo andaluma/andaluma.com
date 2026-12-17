@@ -3,6 +3,155 @@
 
 ARTICLES_NL = [
     {
+        "slug": "ai-klantenservice-mkb-waar-begin-je",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "AI in je klantenservice: waar begin je als mkb? | André van Wijngaarden",
+        "desc": "Iedereen zegt dat je iets met AI moet. Maar waar begin je? Drie kleine eerste stappen voor mkb-bedrijven, zonder groot IT-project.",
+        "h1": "AI in je klantenservice: waar begin je als mkb?",
+        "teaser": "Iedereen zegt dat je iets met AI moet. Drie kleine eerste stappen, zonder groot IT-project.",
+        "short": "Niet bij de tool, maar bij je klanten. Kijk eerst waar ze wachten en waar leads blijven liggen. Begin daar klein, met AI die concepten schrijft en een mens die op verstuur drukt.",
+        "cta_pkg": "quickscan",
+        "related": ["hoe-snel-reageren-op-klantvraag", "ai-agents-voor-bedrijven", "ai-training-medewerkers"],
+        "cta_title": "Wil je weten waar jij moet beginnen?",
+        "cta_text": "In een AI Quick Scan van een halve dag kijken we samen naar je klantcontact. Je krijgt de 3 nuttigste eerste stappen op papier, met wat ze kosten en wat je beter kunt overslaan.",
+        "html": """<p>"Iedereen zegt dat we iets met AI moeten. Maar wat, en waar begin ik?"</p>
+<p>Die vraag hoor ik bijna in elk eerste gesprek. Vaak gevolgd door: "En ik wil geen groot IT-project."</p>
+<p>Goed nieuws. Dat hoeft ook niet.</p>
+
+<h2>Begin niet bij de tool</h2>
+<p>De meeste bedrijven beginnen bij de vraag welke AI ze moeten kopen. ChatGPT? Copilot? Iets in het CRM? Dat is de verkeerde kant op. Je eindigt met een abonnement dat niemand gebruikt.</p>
+<p>Begin bij je klanten. Waar wachten ze? Waar haken ze af? Welke vraag beantwoord je tien keer per week op dezelfde manier? Daar zit je eerste winst.</p>
+
+<h2>Drie kleine eerste stappen</h2>
+<h3>1. Kijk naar je laatste 20 klantvragen</h3>
+<p>Hoe kwamen ze binnen? Hoe lang duurde het eerste antwoord? Welke vragen komen steeds terug? Dit kost een uurtje en vertelt je meer dan elk AI-webinar. In <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">dit artikel over reactietijd</a> lees je waarom dat eerste antwoord zo belangrijk is.</p>
+<h3>2. Kies één taak, niet tien</h3>
+<p>Bijvoorbeeld: een concept-antwoord klaarzetten voor de vragen die steeds terugkomen. Of een herinnering als een offerte een week openstaat. Eén taak die goed werkt, verslaat tien taken die half werken.</p>
+<h3>3. Laat AI schrijven, en een mens versturen</h3>
+<p>In het begin keurt je team elk concept goed. Dat voelt traag, maar het is de snelste manier om vertrouwen op te bouwen. En elke correctie maakt de AI beter. Hoe dat werkt, lees je in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
+
+<h2>Wat je beter kunt laten</h2>
+<p>Een chatbot op je website die doet alsof hij een mens is. Een volledig automatische inbox zonder controle. Een project van een half jaar voordat je iets ziet. Allemaal dingen die ik bedrijven zie proberen, en die zelden blijven hangen.</p>
+<p>Soms is het eerlijke antwoord ook: je hebt nog geen AI nodig. Een betere werkafspraak of een paar goede sjablonen is genoeg. Dat is ook prima.</p>
+
+<h2>Hoe klein kan klein zijn?</h2>
+<p>Ook bij een Nederlands thuisbatterijbedrijf was het geen nieuw systeem. Negen agents met elk een eigen taak, een simpele afspraak over reactietijd, en alles gekoppeld aan wat er al was. Binnen ongeveer vier weken draaide het, en de gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten.</p>
+<p>Welke klantvraag beantwoord jij deze week voor de tiende keer?</p>""",
+    },
+    {
+        "slug": "ai-agents-voor-bedrijven",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "AI-agents voor bedrijven: wat zijn het en wat heb je eraan? | André van Wijngaarden",
+        "desc": "AI-agents in gewone taal uitgelegd: een team van assistenten, elk met één taak. Wat ze wel en niet doen, en hoe je ze in je klantenservice inzet.",
+        "h1": "AI-agents voor bedrijven: wat zijn het en wat heb je eraan?",
+        "teaser": "AI-agents in gewone taal: een team van assistenten, elk met één taak. Wat ze wel en niet doen.",
+        "short": "Een AI-agent is een digitale assistent met één duidelijke taak, zoals de inbox sorteren of een antwoord voorbereiden. Meerdere agents samen vormen een klein team. Je eigen team blijft de baas.",
+        "cta_pkg": "setup",
+        "related": ["klantvragen-automatisch-beantwoorden", "leads-opvolgen-automatiseren"],
+        "cta_title": "Een klein AI-team voor jouw klantcontact?",
+        "cta_text": "Ik zet AI-agents op met duidelijke taken, gekoppeld aan de tools die je al gebruikt. Je team keurt alles goed tot ze het vertrouwen.",
+        "html": """<p>"AI-agents." Het woord valt overal. En de meeste ondernemers knikken beleefd en denken: geen idee wat dat is.</p>
+<p>Ik leg het uit zoals ik het een klant aan de keukentafel zou uitleggen.</p>
+
+<h2>Denk aan een team van assistenten</h2>
+<p>Stel je voor dat je een paar assistenten aanneemt. Ze zijn snel, werken nooit chagrijnig, maar weten in het begin niks van je bedrijf. Dus geef je ze elk één duidelijke taak:</p>
+<ul>
+<li>Eén leest de inbox en zet berichten op de juiste stapel.</li>
+<li>Eén schrijft een concept-antwoord op een klantvraag.</li>
+<li>Eén houdt bij welke offertes al een week openstaan.</li>
+<li>Eén herinnert je eraan wie je vandaag moet bellen.</li>
+</ul>
+<p>Dat zijn AI-agents. Software die een taak uitvoert, met toegang tot de tools die je al gebruikt: je mailbox, je CRM, WhatsApp.</p>
+
+<h2>Waarom niet één slimme AI voor alles?</h2>
+<p>Om dezelfde reden dat je in een restaurant geen kok achter de bar zet. Eén agent met één taak is makkelijker te controleren, makkelijker te verbeteren, en als er iets misgaat, weet je precies waar.</p>
+<p>Bij een Nederlands thuisbatterijbedrijf zette ik negen agents op, elk met een eigen taak. Live in ongeveer vier weken. De gebruikelijke eerste reactie aan klanten ging van uren naar ongeveer vijf minuten. Het verhaal daarachter lees je in <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">hoe snel moet je reageren op een klantvraag</a>.</p>
+
+<h2>Wat agents niet doen</h2>
+<p>Ze nemen je team niet over. In het begin keurt een mens elk concept goed. Agents leren van die correcties, zodat ze steeds beter in jullie toon schrijven. Meer daarover in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
+<p>Ze zijn ook geen magie. Een agent is zo goed als de taak die je hem geeft en de informatie die hij krijgt. Rommelige afspraken worden met AI niet ineens strak.</p>
+
+<h2>Heb je een programmeur nodig?</h2>
+<p>Meestal niet. Ik ben zelf geen programmeur. Ik werk met bestaande tools als Claude, Grok en Cloudflare, en koppel ze aan wat je al hebt. Als er echt een ontwikkelaar nodig is, zeg ik dat eerlijk.</p>
+<p>Als jij één assistent mocht aannemen voor je klantcontact, welke taak zou je hem als eerste geven?</p>""",
+    },
+    {
+        "slug": "leads-opvolgen-automatiseren",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "Leads opvolgen automatiseren zonder opdringerig te zijn | André van Wijngaarden",
+        "desc": "Offertes gaan de deur uit en daarna hoort de klant niets meer. Zo automatiseer je de opvolging, met warme berichten en een mens die verstuurt.",
+        "h1": "Leads opvolgen automatiseren zonder opdringerig te zijn",
+        "teaser": "Offertes gaan de deur uit en daarna hoort de klant niets meer. Zo automatiseer je de opvolging, warm in plaats van opdringerig.",
+        "short": "Automatiseer de herinnering en het concept, niet de relatie. AI zegt wanneer iemand opgevolgd moet worden en schrijft een voorstel. Jij of je team verstuurt het, met een lichte volgende stap in plaats van druk.",
+        "cta_pkg": "setup",
+        "related": ["klantvragen-automatisch-beantwoorden", "hoe-snel-reageren-op-klantvraag"],
+        "cta_title": "Blijven er bij jou offertes liggen?",
+        "cta_text": "Ik zet AI op die je herinnert wie opgevolgd moet worden en een warm concept klaarzet. Gekoppeld aan je mailbox of CRM, met je team aan het stuur.",
+        "html": """<p>De offerte is verstuurd. Netjes, op tijd, met een mooie prijs. En dan... niets.</p>
+<p>De klant reageert niet. Jij wil niet opdringerig zijn. Je collega dacht dat jij zou bellen. Twee weken later is de lead koud.</p>
+<p>Opvolging hangt in veel bedrijven af van wie eraan denkt. En dat is precies het probleem.</p>
+
+<h2>Waarom opvolgen zo vaak misgaat</h2>
+<p>Niet omdat mensen het niet willen. Maar omdat follow-up-mails vaak voelen als zeuren. "Even checken of je mijn offerte hebt ontvangen?" Niemand wordt daar blij van, ook de verzender niet. Dus stel je het uit.</p>
+
+<h2>Wat de horeca me leerde over opvolgen</h2>
+<p>Een goede ober vraagt niet "wilt u nog iets bestellen?" op een toon alsof je moet. Hij zegt: "De chef heeft vandaag een mooie taart, zal ik er twee lepels bij doen?" Een lichte volgende stap. Makkelijk ja te zeggen, makkelijk nee.</p>
+<p>Zo werkt goede opvolging ook. Niet "heb je mijn offerte gezien?", maar een reden om nu te reageren en een kleine stap.</p>
+
+<h2>Wat je automatiseert, en wat niet</h2>
+<p><strong>Automatiseer de herinnering.</strong> AI houdt bij welke offertes een week openstaan en zet ze op je lijst. Niemand hoeft meer te onthouden wie aan de beurt is.</p>
+<p><strong>Automatiseer het concept.</strong> AI schrijft een voorstel voor het bericht, in jullie toon. Hoe je AI die toon leert, lees je in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
+<p><strong>Niet automatiseren: de relatie.</strong> Een mens leest het concept, past het aan als het nodig is, en drukt op verstuur. Zeker in het begin.</p>
+
+<h2>Drie regels voor een goede follow-up</h2>
+<ul>
+<li><strong>Kort.</strong> Drie of vier zinnen. Eén vraag.</li>
+<li><strong>Een echte reden.</strong> Iets nieuws, een vrijgekomen plek in de planning, een antwoord op een twijfel die de klant noemde.</li>
+<li><strong>Geen korting als reflex.</strong> Bij een prijsbezwaar laat je zien wat het oplevert. Korting geven leert klanten vooral om te wachten.</li>
+</ul>
+<p>Een voorbeeld:</p>
+<blockquote>Hoi Peter, je twijfelde vorige week over de planning. Er is in februari een plek vrijgekomen. Zal ik die een paar dagen voor je vasthouden? Groet, Mark</blockquote>
+<p>Opvolgen werkt nog beter als je eerste reactie al snel was. Daarover gaat <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">hoe snel moet je reageren op een klantvraag</a>.</p>
+<p>Hoeveel offertes van de afgelopen maand heb jij nog niet opgevolgd?</p>""",
+    },
+    {
+        "slug": "ai-training-medewerkers",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "AI-training voor medewerkers die niet technisch zijn | André van Wijngaarden",
+        "desc": "Je team heeft AI-tools, maar niemand gebruikt ze echt. Zo train je medewerkers die niet technisch zijn: vanuit hun eigen werk, niet vanuit de tool.",
+        "h1": "AI-training voor medewerkers die niet technisch zijn",
+        "teaser": "Je team heeft AI-tools, maar niemand gebruikt ze echt. Zo train je medewerkers vanuit hun eigen werk.",
+        "short": "Begin bij hun werk, niet bij de tool. Neem echte klantvragen en echte follow-ups, en laat zien hoe AI daarbij helpt. Geef ze een blad met voorbeelden in jullie toon, en kom na twee weken terug.",
+        "cta_pkg": "training",
+        "related": ["ai-klantenservice-mkb-waar-begin-je", "klantvragen-automatisch-beantwoorden"],
+        "cta_title": "Heeft je team AI, maar gebruikt niemand het?",
+        "cta_text": "Een praktische workshop op het echte werk van je team, in het Nederlands, Engels of Spaans. Met een vervolgsessie na twee weken.",
+        "html": """<p>Het bedrijf heeft een abonnement op ChatGPT. Of Copilot zit in Office. Er is zelfs een workshop geweest, met een enthousiaste spreker en veel slides.</p>
+<p>Drie weken later gebruikt bijna niemand het.</p>
+<p>Herkenbaar? Dat ligt zelden aan je mensen.</p>
+
+<h2>Waarom de meeste AI-trainingen niet blijven hangen</h2>
+<p>Ze beginnen bij de tool. "Dit is ChatGPT, zo schrijf je een prompt, kijk eens wat het kan." Interessant, maar je medewerker zit maandagochtend gewoon weer voor een volle inbox. En weet niet hoe dat verhaal daarbij past.</p>
+<p>Daar komt bij: veel goede klantenservicemedewerkers zijn juist goed met mensen, niet met software. Ze zijn bang om iets fout te doen. Of ze voelen het als een motie van wantrouwen: moet een computer nu mijn werk doen?</p>
+
+<h2>Begin bij hun werk</h2>
+<p>Ik kom uit de horeca. Daar train je niemand met een handboek. Je loopt mee, op een drukke avond, en laat zien hoe het moet. Zo pak ik AI-training ook aan.</p>
+<p>We nemen echte klantvragen van vorige week. Een lastige klacht. Een follow-up die al dagen blijft liggen. En dan doen we het samen: hoe helpt AI je om dit sneller en beter te doen?</p>
+
+<h2>Wat werkt</h2>
+<ul>
+<li><strong>Echte voorbeelden.</strong> Hun eigen berichten, geen verzonnen oefeningen.</li>
+<li><strong>Een blad met voorbeeldvragen in jullie toon.</strong> Zodat niemand met een leeg scherm begint.</li>
+<li><strong>De mens houdt de pen.</strong> AI schrijft een concept, de medewerker maakt het af. Dat haalt de angst weg.</li>
+<li><strong>Na twee weken terugkomen.</strong> Wat werkt, wat niet, wat stellen we bij. Hier blijft het hangen.</li>
+</ul>
+
+<h2>Niet alleen voor jonge teams</h2>
+<p>Juist ervaren mensen hebben hier veel aan. Ze weten precies wat een goed antwoord is. AI helpt ze alleen om er sneller te komen. En hun correcties maken de AI beter voor iedereen, zoals je leest in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
+<p>Twijfel je of je team eerst training nodig heeft of een opzet? Lees dan <a href="/artikelen/ai-klantenservice-mkb-waar-begin-je/">waar begin je als mkb</a>.</p>
+<p>Wie in jouw team zou het meest hebben aan een uurtje samen naar de inbox kijken?</p>""",
+    },
+    {
         "slug": "hoe-snel-reageren-op-klantvraag",
         "date": "2026-12-16", "date_label": "16 december 2026", "minutes": 4,
         "title": "Hoe snel moet je reageren op een klantvraag? | André van Wijngaarden",
@@ -11,6 +160,7 @@ ARTICLES_NL = [
         "teaser": "Het eerste antwoord telt meer dan het perfecte antwoord. Zo ging een mkb-bedrijf van uren naar ongeveer 5 minuten.",
         "short": "Binnen een kwartier, tijdens werktijd. Niet met het complete antwoord, maar met een persoonlijk eerste bericht. Het inhoudelijke antwoord mag later komen, als de klant maar weet wanneer.",
         "cta_pkg": "quickscan",
+        "related": ["klantvragen-automatisch-beantwoorden", "leads-opvolgen-automatiseren"],
         "cta_title": "Weet jij hoe snel je echt reageert?",
         "cta_text": "In een AI Quick Scan kijken we samen naar je recente klantberichten en reactietijden. Je krijgt de 3 nuttigste eerste stappen op papier.",
         "html": """<p>Mei 2026. Een Nederlands thuisbatterijbedrijf met een goed team. En toch wachtte een klant die een vraag stelde meestal 4 tot 11 uur op een eerste antwoord.</p>
@@ -25,7 +175,7 @@ ARTICLES_NL = [
 <h3>1. Een simpele afspraak</h3>
 <p>Iedereen die schrijft, krijgt binnen 15 minuten een persoonlijk antwoord. Weet je het antwoord nog niet? Dan eerst een kort bericht dat je ermee bezig bent, en wanneer de klant iets hoort.</p>
 <h3>2. AI die het voorwerk doet</h3>
-<p>Negen AI-agents, elk met een eigen taak. Denk aan de inbox sorteren, een concept-antwoord klaarzetten, of eraan herinneren wie opgevolgd moet worden. Live in ongeveer vier weken.</p>
+<p>Negen AI-agents, elk met een eigen taak. Denk aan de inbox sorteren, een concept-antwoord klaarzetten, of eraan herinneren wie opgevolgd moet worden. Live in ongeveer vier weken. Wat een AI-agent precies is, lees je in <a href="/artikelen/ai-agents-voor-bedrijven/">AI-agents voor bedrijven</a>.</p>
 <h3>3. Een mens drukt op verstuur</h3>
 <p>Waar nodig keurt iemand uit het team het concept goed voordat het naar de klant gaat. Zo hoeft niemand bang te zijn dat de AI iets geks zegt.</p>
 <p>Het resultaat: het aandeel klanten dat laat of geen antwoord kreeg, ging van 44,7% naar 21,3%. Eerlijk is eerlijk, er kwamen in die periode ook minder leads binnen. De grootste verandering zat in de gewoontes van het team, niet in de software.</p>
@@ -43,7 +193,7 @@ ARTICLES_NL = [
 <p><strong>Maak de afspraak.</strong> Een kwartier, tijdens werktijd. Spreek af wie wanneer de inbox in de gaten houdt.</p>
 <p><strong>Zet een eerste antwoord klaar.</strong> Bijvoorbeeld:</p>
 <blockquote>Hoi Sanne, dank je voor je vraag. Ik zoek het voor je uit en laat het je vóór 16.00 uur weten. Groet, Mark</blockquote>
-<p>Kort, persoonlijk, met een tijd. Daarna kun je kijken waar AI het voorwerk kan overnemen.</p>
+<p>Kort, persoonlijk, met een tijd. Daarna kun je kijken waar AI het voorwerk kan overnemen. Twijfel je waar je dan begint? Lees <a href="/artikelen/ai-klantenservice-mkb-waar-begin-je/">AI in je klantenservice: waar begin je als mkb?</a></p>
 <p>Hoe lang wacht een klant bij jou nu op het eerste antwoord? Weet je het echt, of schat je het?</p>""",
     },
     {
@@ -55,6 +205,7 @@ ARTICLES_NL = [
         "teaser": "AI-antwoorden klinken vaak beleefd maar leeg. Zo leer je AI schrijven zoals je eigen team.",
         "short": "Laat AI het concept schrijven, niet het laatste woord. En leer het je eigen toon: elke keer dat je team een concept aanpast, wordt dat een schrijfregel voor de volgende keer.",
         "cta_pkg": "setup",
+        "related": ["ai-agents-voor-bedrijven", "leads-opvolgen-automatiseren"],
         "cta_title": "Wil je AI die klinkt als jouw team?",
         "cta_text": "Ik zet AI op die antwoorden voorbereidt in de toon van je bedrijf, gekoppeld aan de tools die je al gebruikt. Je team keurt alles goed tot ze het vertrouwen.",
         "html": """<p>De eerste concepten waren correct. Prijzen klopten, de planning klopte. En toch zei het team: dit klinkt niet als wij.</p>
@@ -73,6 +224,7 @@ ARTICLES_NL = [
 <li>Beloof nooit meer dan je zeker weet.</li>
 <li>Bij een prijsbezwaar: laat zien wat het oplevert. Geef geen korting.</li>
 </ul>
+<p>Die laatste regel geldt ook voor opvolging. Meer daarover in <a href="/artikelen/leads-opvolgen-automatiseren/">leads opvolgen zonder opdringerig te zijn</a>.</p>
 <p>Die lessen zijn nu de schrijfgids voor elke agent. De AI klinkt niet meer als "het systeem", maar als het bedrijf.</p>
 
 <h2>Het verschil, in één voorbeeld</h2>
@@ -86,6 +238,7 @@ ARTICLES_NL = [
 <p><strong>2. Schrijf 5 regels op.</strong> Je of u? Voornaam of niet? Hoe lang mag een bericht zijn? Wat beloof je nooit?</p>
 <p><strong>3. Laat AI concepten maken, en keur ze zelf goed.</strong> Elke keer dat je iets aanpast, schrijf je op waarom. Dat wordt regel 6, 7, 8.</p>
 <p><strong>4. Lees na twee weken je regels terug.</strong> Je zult zien dat het concept steeds vaker in één keer goed is.</p>
+<p>Wil je dat je team hier zelf mee aan de slag gaat? Lees dan <a href="/artikelen/ai-training-medewerkers/">AI-training voor medewerkers die niet technisch zijn</a>.</p>
 <p>Welke zin in jouw klantmails zou een robot nooit verzinnen?</p>""",
     },
 ]

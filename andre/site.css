@@ -275,3 +275,6 @@ footer.site a:hover { color:var(--coral); }
 .prose .btn { color:#fff; text-decoration:none; }
 .prose .cta-box .btn-ghost { color:#fff; }
 .prose .link-arrow { text-decoration:none; }
+.art-mini .art-card { border-left-width:4px; padding:1.4rem; }
+.art-mini .art-card h2 { font-size:1.15rem; line-height:1.3; }
+.art-mini .art-card p { font-size:0.9rem; }

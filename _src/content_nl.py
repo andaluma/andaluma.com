@@ -39,6 +39,7 @@ NL = {
         "cta_eyebrow": "Wat betekent dit voor jouw bedrijf?",
         "author": "Ik help mkb-bedrijven om klanten sneller te antwoorden en elke lead op te volgen, met AI die klinkt als hun eigen team. Ik kom uit de horeca, niet uit de IT.",
         "related": "Lees ook",
+        "home_title": "Laatste artikelen", "all": "Alle artikelen", "pkg_eyebrow": "Lees meer over dit onderwerp",
     },
     "home": {
         "title": "AI voor klantenservice en lead-opvolging | André van Wijngaarden",

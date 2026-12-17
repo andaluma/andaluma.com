@@ -235,7 +235,8 @@ def build_home(lang):
   </div>
 </div></section>
 
-<section class="block"><div class="wrap anda">
+{latest_articles(lang)}
+<section class="block sand"><div class="wrap anda">
   <div class="anda-mark"><span class="cell cell-an">An</span><span class="cell cell-da">Da</span><span class="cell cell-lu">Lu</span><span class="cell cell-ma">Ma</span><span class="anda-names">{h['anda_names']}</span></div>
   <div>
     <p class="eyebrow">{h['anda_eyebrow']}</p>
@@ -298,6 +299,7 @@ def build_package(lang, p):
   {extra}
 </div></section>
 
+{pkg_articles(lang, p)}
 <section class="block"><div class="wrap narrow faq">
   <h2>{L['faq']}</h2>
   {faqs}
@@ -335,6 +337,41 @@ def build_prose(lang, key):
     return page(lang, key, d["title"], d["desc"], body)
 
 
+def art_cards(lang, arts, cls="grid-3"):
+    A = LANGS[lang]["articles_page"]
+    return f'<div class="{cls} art-mini">' + "".join(f"""<a class="art-card" href="{article_url(lang, a)}">
+  <span class="art-date">{a['minutes']} min</span>
+  <h2>{a['h1']}</h2>
+  <p>{a['teaser']}</p>
+  <span class="link-arrow">{A['read']} →</span>
+</a>""" for a in arts) + "</div>"
+
+
+def latest_articles(lang):
+    if lang not in ARTICLES:
+        return ""
+    A = LANGS[lang]["articles_page"]
+    return f"""<section class="block"><div class="wrap">
+  <p class="eyebrow">{A['eyebrow']}</p>
+  <h2>{A['home_title']}</h2>
+  {art_cards(lang, ARTICLES[lang][:3])}
+  <p style="margin-top:1.5rem"><a class="link-arrow" href="{url(lang, 'articles')}">{A['all']} →</a></p>
+</div></section>"""
+
+
+def pkg_articles(lang, p):
+    if lang not in ARTICLES:
+        return ""
+    arts = [a for a in ARTICLES[lang] if a["cta_pkg"] == p["key"]][:3]
+    if not arts:
+        return ""
+    A = LANGS[lang]["articles_page"]
+    return f"""<section class="block"><div class="wrap">
+  <p class="eyebrow">{A['pkg_eyebrow']}</p>
+  {art_cards(lang, arts, "grid-3" if len(arts) > 2 else "grid-2")}
+</div></section>"""
+
+
 def article_url(lang, a):
     return f"{url(lang, 'articles')}{a['slug']}/"
 
@@ -364,7 +401,8 @@ def build_article(lang, a):
     c = LANGS[lang]
     A = c["articles_page"]
     pk = next(p for p in c["packages"] if p["key"] == a["cta_pkg"])
-    related = [r for r in ARTICLES[lang] if r["slug"] != a["slug"]][:2]
+    by_slug = {r["slug"]: r for r in ARTICLES[lang]}
+    related = [by_slug[s] for s in a.get("related", []) if s in by_slug] or [r for r in ARTICLES[lang] if r["slug"] != a["slug"]][:2]
     rel = "".join(f'<li><a href="{article_url(lang, r)}">{r["h1"]}</a></li>' for r in related)
     body = f"""<article>
 <section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
