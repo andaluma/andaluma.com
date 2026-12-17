@@ -3,6 +3,121 @@
 
 ARTICLES_NL = [
     {
+        "slug": "chatbot-of-ai-assistent",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "Chatbot of AI-assistent voor je team: wat past bij jouw bedrijf? | André van Wijngaarden",
+        "desc": "Een chatbot op je website, of AI die je team helpt antwoorden? Het verschil, wanneer welke past, en wat je beter niet doet.",
+        "h1": "Chatbot of AI-assistent voor je team: wat past bij jouw bedrijf?",
+        "teaser": "Een chatbot op je website, of AI die je team helpt antwoorden? Het verschil, en wanneer welke past.",
+        "short": "Een chatbot praat zelf met je klant. Een AI-assistent helpt je team om sneller en beter te antwoorden. Heb je veel dezelfde simpele vragen, dan kan een chatbot werken. Verkoop je iets dat uitleg en vertrouwen nodig heeft, dan past een assistent voor je team meestal beter.",
+        "cta_pkg": "quickscan",
+        "related": ["wat-kost-ai-klantenservice", "ai-klantenservice-mkb-waar-begin-je"],
+        "cta_title": "Twijfel je wat bij jouw bedrijf past?",
+        "cta_text": "In een AI Quick Scan kijken we naar je echte klantvragen. Je krijgt een eerlijk advies: chatbot, assistent voor je team, of geen van beide.",
+        "html": """<p>"We willen een chatbot op de website."</p>
+<p>Dat hoor ik vaak in een eerste gesprek. Als ik vraag waarom, komt er meestal iets anders uit. "Klanten wachten te lang." "We zijn niet altijd bereikbaar." "Het is te druk in de inbox."</p>
+<p>Dat zijn echte problemen. Maar een chatbot is niet altijd de oplossing.</p>
+
+<h2>Het verschil in één zin</h2>
+<p><strong>Een chatbot</strong> praat zelf met je klant, meestal in een venster op je website. <strong>Een AI-assistent voor je team</strong> werkt achter de schermen: hij leest mee, zet een concept-antwoord klaar en herinnert je wie opgevolgd moet worden. Een mens verstuurt.</p>
+
+<h2>Wanneer een chatbot past</h2>
+<ul>
+<li>Je krijgt veel dezelfde, simpele vragen. Waar is mijn pakket? Wat zijn de openingstijden?</li>
+<li>Het antwoord staat al ergens vast, en er valt weinig te overleggen.</li>
+<li>Een fout antwoord kost niet veel.</li>
+</ul>
+<p>Denk aan een webshop met veel bestellingen. Daar kan standaard chatbotsoftware prima werken, voor een paar tientjes per maand. Wat het precies kost, lees je in <a href="/artikelen/wat-kost-ai-klantenservice/">wat kost AI voor je klantenservice</a>.</p>
+
+<h2>Wanneer niet</h2>
+<ul>
+<li>Je verkoopt iets dat uitleg nodig heeft. Een installatie, een verbouwing, een dienst op maat.</li>
+<li>Klanten vragen naar planning, prijs, twijfels. Elke vraag is net anders.</li>
+<li>Een verkeerde belofte kost je een klant, of erger.</li>
+</ul>
+<p>Dan wil een klant het gevoel dat er iemand meedenkt. Een chatbot die doet alsof hij een mens is, werkt daar averechts. Dat merk je vaak pas als het te laat is.</p>
+
+<h2>De middenweg: AI achter de schermen</h2>
+<p>Voor die tweede groep werkt een assistent voor je team beter. De klant praat met een mens, maar die mens is veel sneller. Bij een Nederlands thuisbatterijbedrijf ging de gebruikelijke eerste reactie zo van uren naar ongeveer vijf minuten. Hoe, lees je in <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">hoe snel moet je reageren op een klantvraag</a>.</p>
+<p>En de bereikbaarheid buiten werktijd? Een eerlijk automatisch bericht met een echte tijd ("je hoort morgen voor 10 uur van ons") doet vaak meer dan een chatbot die rondjes draait.</p>
+
+<h2>Drie vragen om jezelf te stellen</h2>
+<p><strong>1.</strong> Hoeveel van mijn klantvragen zijn echt hetzelfde, elke keer?</p>
+<p><strong>2.</strong> Wat kost het me als er een verkeerd antwoord uitgaat?</p>
+<p><strong>3.</strong> Wil ik dat de klant met een systeem praat, of met mijn team?</p>
+<p>Wat zou jouw beste klant zeggen als hij morgen een chatbot kreeg in plaats van jou?</p>""",
+    },
+    {
+        "slug": "wat-kost-ai-klantenservice",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "Wat kost AI voor je klantenservice? | André van Wijngaarden",
+        "desc": "Van chatbotsoftware voor een paar tientjes per maand tot maatwerk van tienduizenden euro's. Drie routes, met eerlijke prijzen en verborgen kosten.",
+        "h1": "Wat kost AI voor je klantenservice?",
+        "teaser": "Van chatbotsoftware voor een paar tientjes per maand tot maatwerk van tienduizenden euro's. Drie routes, eerlijk naast elkaar.",
+        "short": "Dat hangt af van de route. Standaard chatbotsoftware kost een paar tientjes per maand. Maatwerk laten bouwen kost al snel tienduizenden euro's. Daartussen zit een opzet met bestaande tools en training voor je team: bij mij een vaste prijs van €2.880 tot €4.800.",
+        "cta_pkg": "quickscan",
+        "related": ["chatbot-of-ai-assistent", "ai-klantenservice-mkb-waar-begin-je"],
+        "cta_title": "Wil je weten wat het voor jou kost?",
+        "cta_text": "In een AI Quick Scan van €240 krijg je de 3 nuttigste eerste stappen op papier, met wat ze kosten. Boek je daarna de opzet, dan trek ik de €240 eraf.",
+        "html": """<p>"Wat gaat dit me kosten?"</p>
+<p>Terechte vraag. En het antwoord van de meeste aanbieders is "dat hangt ervan af". Klopt, maar daar heb je weinig aan. Dus hier de drie routes, met bedragen.</p>
+
+<h2>Route 1: standaard software</h2>
+<p>Een chatbot of een slimme inbox die je zelf instelt. Volgens een overzicht van <a href="https://searchlab.nl/kosten/wat-kost-een-ai-chatbot" rel="noopener" target="_blank">Searchlab</a> kost een basis-chatbot ongeveer €29 tot €99 per maand, plus soms een paar honderd euro om op te zetten. Voor WhatsApp of telefoon komen er vaak kanaalkosten bij.</p>
+<p><strong>Past bij:</strong> veel simpele, terugkerende vragen, en iemand in je team die tijd heeft om het zelf in te richten.</p>
+<p><strong>Let op:</strong> software die niemand goed inricht, wordt een abonnement dat niemand gebruikt.</p>
+
+<h2>Route 2: maatwerk laten bouwen</h2>
+<p>Een bureau bouwt iets speciaal voor jou. Searchlab schat dat op €15.000 tot €40.000 eenmalig voor een maatwerk-chatbot in het mkb, plus €200 tot €800 per maand. Een ruwe schatting, maar het geeft de orde van grootte.</p>
+<p><strong>Past bij:</strong> grotere bedrijven met heel specifieke processen en een eigen IT-afdeling.</p>
+
+<h2>Route 3: opzetten met bestaande tools, en je team inwerken</h2>
+<p>Dit is wat ik doe. Ik gebruik bestaande tools, koppel ze aan wat je al hebt, en train je team tot het vanzelf gaat. Met vaste prijzen:</p>
+<ul>
+<li><strong>AI Quick Scan:</strong> €240, een halve dag. Waar helpt AI jou echt?</li>
+<li><strong>De complete opzet:</strong> €2.880 tot €4.800, verspreid over 6 tot 10 weken.</li>
+<li><strong>Alleen training voor je team:</strong> €480 tot €960.</li>
+</ul>
+<p>Alle prijzen exclusief btw. Daarbovenop komen de abonnementen van de tools zelf. Die bespreken we vooraf, zodat je niet voor verrassingen staat.</p>
+
+<h2>De kosten die niemand noemt</h2>
+<p><strong>Tijd van je team.</strong> Elke route kost uren om in te richten en te leren. Reken die mee.</p>
+<p><strong>Een verkeerd antwoord.</strong> Een chatbot die iets belooft dat je niet waar kunt maken, kost je meer dan een abonnement. Lees ook <a href="/artikelen/chatbot-of-ai-assistent/">chatbot of AI-assistent voor je team</a>.</p>
+<p><strong>Niets doen.</strong> Een klant die een dag op antwoord wacht, kijkt intussen verder. Dat staat op geen enkele factuur, maar je merkt het wel.</p>
+<p>Wat kost het jou nu, denk je, als een klant een dag op een antwoord wacht?</p>""",
+    },
+    {
+        "slug": "ai-gebruiken-klant-merkt-niets",
+        "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
+        "title": "Je gebruikt AI al. Waarom merkt je klant er niets van? | André van Wijngaarden",
+        "desc": "70% van het mkb gebruikt AI, maar vooral als los hulpmiddel. Waarom je klant daar niets van merkt, en hoe je AI wel in je klantcontact krijgt.",
+        "h1": "Je gebruikt AI al. Waarom merkt je klant er niets van?",
+        "teaser": "70% van het mkb gebruikt AI, maar vooral als los hulpmiddel. Waarom je klant daar niets van merkt.",
+        "short": "Omdat AI bij de meeste bedrijven in losse handen zit: iemand gebruikt ChatGPT voor een mailtje, iemand anders niet. Je klant merkt pas iets als AI onderdeel wordt van hoe je team klantvragen beantwoordt en opvolgt.",
+        "cta_pkg": "setup",
+        "related": ["ai-klantenservice-mkb-waar-begin-je", "ai-training-medewerkers"],
+        "cta_title": "Wil je dat je klanten het verschil merken?",
+        "cta_text": "Ik zet AI op in je klantcontact, gekoppeld aan je mailbox, CRM of WhatsApp. Met je team aan het stuur, en een meting voor en na.",
+        "html": """<p>Twee onderzoeken uit 2026, en ze zeggen eigenlijk hetzelfde.</p>
+<p>Volgens <a href="https://www.aimetawi.nl/blog/ai-nieuws-week-32-2026-mkb-ai-gebruik-qwen-meta-muse-code" rel="noopener" target="_blank">onderzoek van Exact en Markteffect</a> gebruikt 70% van het Nederlandse mkb AI. Maar vooral als los hulpmiddel, en nog niet in kernwerk zoals offertes en klantcontact.</p>
+<p>En in <a href="https://customerfirst.nl/nieuws/2026/09/kpn-introduceert-ai-voor-zakelijke-klantgesprekken/index.xml" rel="noopener" target="_blank">onderzoek van KPN en Motivaction</a> onder 819 mkb-ondernemers zegt 82% dat ze AI nog niet gestructureerd inzetten. Terwijl 61% stress ervaart omdat klanten verwachten dat ze direct geholpen worden.</p>
+<p>Dus: AI is er wel. Alleen niet waar het telt.</p>
+
+<h2>Hoe dat er in de praktijk uitziet</h2>
+<p>Iemand in je team gebruikt ChatGPT om een lastige mail te herschrijven. Een collega doet het nooit. Er is een abonnement, maar niemand weet wie het echt gebruikt. En de klant die gisteren mailde, wacht nog steeds.</p>
+<p>Herkenbaar? Dat ligt niet aan je mensen. Het ligt eraan dat AI nergens is ingebouwd.</p>
+
+<h2>Wat verandert er als AI in je klantcontact zit?</h2>
+<p>De klantvraag komt binnen. Er staat meteen een concept-antwoord klaar, in de toon van je bedrijf. De offerte die een week openstaat, komt vanzelf op de lijst. Je team leest, past aan als het nodig is, en verstuurt.</p>
+<p>Nu merkt de klant het wel: hij krijgt sneller antwoord, en het klinkt nog steeds als je eigen bedrijf. Bij een Nederlands thuisbatterijbedrijf ging de gebruikelijke eerste reactie zo van uren naar ongeveer vijf minuten.</p>
+
+<h2>Van los naar ingebouwd, in drie stappen</h2>
+<p><strong>1. Kies één plek waar klanten wachten.</strong> De inbox, WhatsApp, of de offertes die blijven liggen. Begin daar. Meer in <a href="/artikelen/ai-klantenservice-mkb-waar-begin-je/">waar begin je als mkb</a>.</p>
+<p><strong>2. Maak afspraken.</strong> Welke tool gebruiken we, waarvoor, en wat stoppen we er niet in. Zie ook <a href="/artikelen/ai-privacy-klantgegevens/">is AI veilig voor je klantgegevens</a>.</p>
+<p><strong>3. Neem je team mee.</strong> Niet met een webinar, maar met hun eigen werk. Lees <a href="/artikelen/ai-training-medewerkers/">AI-training voor medewerkers die niet technisch zijn</a>.</p>
+<p>Waar in jouw bedrijf zit AI nu al, en weet je klant daarvan?</p>""",
+    },
+    {
         "slug": "ai-privacy-klantgegevens",
         "date": "2026-12-17", "date_label": "17 december 2026", "minutes": 4,
         "title": "Is AI veilig voor je klantgegevens? | André van Wijngaarden",
@@ -183,6 +298,7 @@ ARTICLES_NL = [
 <p>Een voorbeeld:</p>
 <blockquote>Hoi Peter, je twijfelde vorige week over de planning. Er is in februari een plek vrijgekomen. Zal ik die een paar dagen voor je vasthouden? Groet, Mark</blockquote>
 <p>Opvolgen werkt nog beter als je eerste reactie al snel was. Daarover gaat <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">hoe snel moet je reageren op een klantvraag</a>.</p>
+<p>Werk je in de installatiebranche? Lees dan ook <a href="/ai-voor-installatiebedrijven/">AI voor installatiebedrijven</a>.</p>
 <p>Hoeveel offertes van de afgelopen maand heb jij nog niet opgevolgd?</p>""",
     },
     {
@@ -265,6 +381,7 @@ ARTICLES_NL = [
 <p><strong>Zet een eerste antwoord klaar.</strong> Bijvoorbeeld:</p>
 <blockquote>Hoi Sanne, dank je voor je vraag. Ik zoek het voor je uit en laat het je vóór 16.00 uur weten. Groet, Mark</blockquote>
 <p>Kort, persoonlijk, met een tijd. Daarna kun je kijken waar AI het voorwerk kan overnemen. Twijfel je waar je dan begint? Lees <a href="/artikelen/ai-klantenservice-mkb-waar-begin-je/">AI in je klantenservice: waar begin je als mkb?</a></p>
+<p>Zit je in de installatiebranche, net als dit bedrijf? Lees dan <a href="/ai-voor-installatiebedrijven/">AI voor installatiebedrijven</a>.</p>
 <p>Hoe lang wacht een klant bij jou nu op het eerste antwoord? Weet je het echt, of schat je het?</p>""",
     },
     {

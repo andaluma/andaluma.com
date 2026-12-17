@@ -300,3 +300,4 @@ footer.site a:hover { color:var(--coral); }
   .proof-badge .proof-text { font-size:0.72rem; }
 }
 @media(max-width:960px){ .proof-badge .proof-text { display:none; } .proof-badge { max-width:none; } }
+.two-col .prose h2:first-child { margin-top:0; }

@@ -1,0 +1,35 @@
+# Sector landing pages (Dutch). One page per industry where the proof fits.
+# Same rules as everywhere: numbers only from the brief's safe list, client anonymous.
+
+SECTORS_NL = [
+    {
+        "key": "sector_install", "slug": "ai-voor-installatiebedrijven",
+        "title": "AI voor installatiebedrijven: sneller antwoord, minder offertes die blijven liggen",
+        "desc": "Voor installateurs van zonnepanelen, warmtepompen, thuisbatterijen en laadpalen. AI die klantvragen voorbereidt en offertes opvolgt, met je team aan het stuur.",
+        "eyebrow": "Voor installatiebedrijven",
+        "h1": "AI voor installatiebedrijven",
+        "lead": "Zonnepanelen, warmtepompen, thuisbatterijen, laadpalen. Je monteurs zijn onderweg, de aanvragen stromen binnen, en de klant wil vandaag antwoord. Ik zet AI op die je team daarbij helpt.",
+        "proof_label": "Bij een Nederlands thuisbatterijbedrijf",
+        "proof_big": "uren → ±5 min",
+        "proof_text": "De gebruikelijke eerste reactie aan klanten. Live in ongeveer vier weken.",
+        "quotes_title": "Herken je dit?",
+        "quotes": ["De aanvragen komen binnen via de website, mail en WhatsApp, en niemand heeft overzicht.",
+                   "Klanten vragen drie offertes op. Wie het eerst reageert, heeft een voorsprong.",
+                   "Onze mensen staan op het dak, niet achter de inbox."],
+        "help_title": "Wat ik voor je opzet",
+        "help": ["Een concept-antwoord voor elke nieuwe aanvraag, binnen minuten, in de toon van je bedrijf. Je team leest het en verstuurt.",
+                 "Een herinnering als een offerte een paar dagen openstaat, met een warm voorstel voor de opvolging.",
+                 "Antwoorden op de vragen die steeds terugkomen: planning, levertijd, wat er bij de prijs zit.",
+                 "Gekoppeld aan wat je al gebruikt: je mailbox, je CRM of offerteprogramma, WhatsApp.",
+                 "Training voor je binnendienst, zodat ze het zelf gebruiken als ik weg ben."],
+        "case_title": "Een echt voorbeeld uit de branche",
+        "case": ["Bij een Nederlands thuisbatterijbedrijf wachtten klanten tussen mei en september meestal 4 tot 11 uur op een eerste antwoord. Ik zette negen AI-agents op, elk met een eigen taak, en we maakten een simpele afspraak: iedereen krijgt binnen 15 minuten een persoonlijk antwoord.",
+                 "In december lag de gebruikelijke eerste reactie rond de 5 minuten. Het aandeel klanten dat laat of geen antwoord kreeg, ging van 44,7% naar 21,3%. Eerlijk is eerlijk: er kwamen in die periode ook minder leads binnen. De grootste verandering zat in hoe het team reageert."],
+        "articles": ["hoe-snel-reageren-op-klantvraag", "leads-opvolgen-automatiseren", "chatbot-of-ai-assistent"],
+        "faq": [("Werkt dit met ons CRM of offerteprogramma?", "Meestal wel. Ik koppel zoveel mogelijk aan wat je al gebruikt. Kan een koppeling niet, dan zeg ik dat vooraf en zoeken we een eenvoudige tussenweg."),
+                ("Kan AI ook de telefoon opnemen?", "Daar zijn gespecialiseerde tools voor. Ik richt me op mail, WhatsApp en webformulieren, en denk mee als telefonie voor jou belangrijk is."),
+                ("Gaat de AI zelf offertes maken of prijzen noemen?", "Nee, niet zonder je team. De AI zet een concept klaar, iemand van je team controleert prijzen en planning en verstuurt."),
+                ("Hoeveel tijd kost het mijn team?", "Weinig. Een paar gesprekken en wat voorbeelden van klantberichten. Ik werk in halve dagen, zodat het om de planning heen past.")],
+        "cta_pkg": "setup",
+    },
+]

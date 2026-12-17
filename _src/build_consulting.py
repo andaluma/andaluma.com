@@ -18,6 +18,8 @@ from articles_nl import ARTICLES_NL
 from articles_en import ARTICLES_EN
 
 ARTICLES = {"nl": ARTICLES_NL, "en": ARTICLES_EN}
+from sector_nl import SECTORS_NL
+SECTORS = {"nl": SECTORS_NL}
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "andre")
 SITE = "https://andrevanwijngaarden.com"
@@ -235,6 +237,7 @@ def build_home(lang):
   <p class="lead" style="margin-bottom:2rem">{h['pkg_lead']}</p>
   <div class="grid-3">{pkg_cards(lang)}</div>
   <p class="pricing-note">{h['pricing_note']}</p>
+  {f'<p class="cta-small" style="margin-top:0.75rem">{h["sector_note"]}</p>' if h.get("sector_note") else ""}
 </div></section>
 
 <section class="block sand"><div class="wrap">
@@ -386,6 +389,61 @@ def pkg_articles(lang, p):
 </div></section>"""
 
 
+def build_sector(lang, s):
+    c = LANGS[lang]
+    A = c["articles_page"]
+    here = f"{c['base']}{s['slug']}/"
+    pk = next(p for p in c["packages"] if p["key"] == s["cta_pkg"])
+    quotes = "".join(f'<div class="quote">{q}</div>' for q in s["quotes"])
+    items = "".join(f"<li>{i}</li>" for i in s["help"])
+    case = "".join(f"<p>{x}</p>" for x in s["case"])
+    by_slug = {a["slug"]: a for a in ARTICLES.get(lang, [])}
+    arts = [by_slug[x] for x in s["articles"] if x in by_slug]
+    faqs = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in s["faq"])
+    body = f"""<section class="pkg-hero"><div class="wrap">
+  <div>
+    <p class="crumbs"><a href="{url(lang, 'home')}">{c['footer']['home']}</a> / {s['eyebrow']}</p>
+    <h1>{s['h1']}</h1>
+    <p class="lead">{s['lead']}</p>
+    <div class="cta-row" style="margin-top:1.75rem"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a></div>
+  </div>
+  <aside class="facts" style="--accent:var(--coral)">
+    <p class="proof-label" style="font-size:0.65rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted)">{s['proof_label']}</p>
+    <p class="price" style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;margin:0.3rem 0">{s['proof_big']}</p>
+    <small>{s['proof_text']}</small>
+  </aside>
+</div></section>
+
+<section class="block sand"><div class="wrap">
+  <h2>{s['quotes_title']}</h2>
+  <div class="grid-3">{quotes}</div>
+</div></section>
+
+<section class="block"><div class="wrap two-col">
+  <div><h2>{s['help_title']}</h2><ul class="checks">{items}</ul>
+    <p style="margin-top:1.5rem"><a class="link-arrow" href="{url(lang, pk['key'])}">{pk['name']} · {pk['price']} →</a></p></div>
+  <div class="prose"><h2>{s['case_title']}</h2>{case}
+    <p><a class="link-arrow" href="{url(lang, 'cases')}">{c['nav']['cases']} →</a></p></div>
+</div></section>
+
+<section class="block sand"><div class="wrap">
+  <p class="eyebrow">{A['pkg_eyebrow']}</p>
+  {art_cards(lang, arts)}
+</div></section>
+
+<section class="block"><div class="wrap narrow faq">
+  <h2>{c['labels']['faq']}</h2>
+  {faqs}
+</div></section>
+{final_cta(lang)}"""
+    ld = [{"@type": "Service", "name": s["h1"], "description": s["desc"], "serviceType": s["h1"],
+           "provider": {"@id": SITE + "/#andre"}, "areaServed": ["NL", "BE"],
+           "audience": {"@type": "BusinessAudience", "name": s["eyebrow"]}},
+          {"@type": "FAQPage", "mainEntity": [
+              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faq"]]}]
+    return page(lang, "sector", s["title"], s["desc"], body, ld, here=here)
+
+
 def translation_url(lang, a):
     """URL of the same article in the other language, or None."""
     if lang == "en":
@@ -480,6 +538,8 @@ def main():
             written.append(write(url(lang, p["key"]), build_package(lang, p)))
         for key in ("about", "cases"):
             written.append(write(url(lang, key), build_prose(lang, key)))
+        for s in SECTORS.get(lang, []):
+            written.append(write(f"{c['base']}{s['slug']}/", build_sector(lang, s)))
         if lang in ARTICLES:
             written.append(write(url(lang, "articles"), build_article_index(lang)))
             for a in ARTICLES[lang]:

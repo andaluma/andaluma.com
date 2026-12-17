@@ -148,7 +148,8 @@ EN = {
          "outcome": "Faster first replies, fewer forgotten leads, and a team that uses the system on its own. At a Dutch home battery company the typical first reply went from hours to about five minutes.",
          "notes": ["Paid in 3 milestones. Part of the fee can be linked to an agreed, measurable result, like first reply time. We discuss that per client.",
                    "Aftercare (optional): 2 half days a month for check-ins, tuning the voice and small changes. €480 a month, cancel monthly, 3 months at most."],
-         "faq": [("What if the AI says something wrong?", "That's why your team approves everything at the start. Every correction becomes a lesson the agents use next time. Only when you trust it does more run on its own."),
+         "faq": [("Is this a chatbot?", "No. A chatbot talks to your customer by itself. What I set up works behind the scenes: the AI prepares replies and reminds you to follow up, and your team sends them. So your customers simply talk to you."),
+                 ("What if the AI says something wrong?", "That's why your team approves everything at the start. Every correction becomes a lesson the agents use next time. Only when you trust it does more run on its own."),
                  FAQ_SOFTWARE, FAQ_DATA, FAQ_DEV,
                  ("Why half days?", "It fits around your work, and leaves time to test between sessions. It also keeps projects short.")]},
 
