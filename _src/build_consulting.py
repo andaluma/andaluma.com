@@ -25,6 +25,11 @@ EMAIL = "andre@andaluma.com"
 # While empty, every "book a call" button opens an email instead.
 BOOKING_URL = "https://calendar.app.google/gJpJjEDVz61Afmy78"
 LANGS = {"nl": NL, "en": EN}
+# Cache-busting: the stylesheet URL changes whenever site.css changes,
+# so browsers never combine new pages with an old cached stylesheet.
+import hashlib
+with open(os.path.join(ROOT, "site.css"), "rb") as _f:
+    CSS_VERSION = hashlib.md5(_f.read()).hexdigest()[:8]
 
 WORDMARK = ('<span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span>'
             '<span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span>'
@@ -98,7 +103,7 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None):
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/site.css" />
+<link rel="stylesheet" href="/site.css?v={CSS_VERSION}" />
 <script type="application/ld+json">
 {ld_json}
 </script>
