@@ -19,6 +19,8 @@ from articles_en import ARTICLES_EN
 
 ARTICLES = {"nl": ARTICLES_NL, "en": ARTICLES_EN}
 from sector_nl import SECTORS_NL
+from praktijk_nl import PRAKTIJK_NL
+PRAKTIJK = {"nl": PRAKTIJK_NL}
 SECTORS = {"nl": SECTORS_NL}
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "andre")
@@ -26,6 +28,7 @@ SITE = "https://andrevanwijngaarden.com"
 EMAIL = "andre@andaluma.com"
 # Paste the booking page link here (Google Calendar appointment schedule, Cal.com, ...).
 # While empty, every "book a call" button opens an email instead.
+LINKEDIN = "https://www.linkedin.com/in/adriaanvanwijngaarden"
 BOOKING_URL = "https://calendar.app.google/gJpJjEDVz61Afmy78"
 LANGS = {"nl": NL, "en": EN}
 # Cache-busting: the stylesheet URL changes whenever site.css changes,
@@ -59,8 +62,9 @@ def person_ld():
         "name": "André van Wijngaarden", "jobTitle": "AI consultant",
         "description": "The bridge between technology and people: AI for customer service and sales follow-up for small and medium-sized companies.",
         "knowsLanguage": ["nl", "en", "es"],
-        "worksFor": {"@type": "Organization", "name": "Andaluma OÜ", "url": SITE + "/"},
+        "worksFor": {"@type": "Organization", "name": "Andaluma OÜ", "url": "https://andaluma.com/"},
         "url": SITE + "/", "image": SITE + "/img/andre.jpg",
+        "sameAs": [LINKEDIN],
     }
 
 
@@ -138,6 +142,7 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None, noindex=F
     {f'<li><a href="{url(lang, "articles")}">{c["nav"]["articles"]}</a></li>' if "articles" in c["slugs"] else ""}
     <li><a href="{url(lang, 'about')}">{c['nav']['about']}</a></li>
     <li><a href="https://andaluma.com">{c['footer']['holding']}</a></li>
+    <li><a href="{LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a></li>
     <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
   </ul>
 </div></footer>
@@ -205,7 +210,7 @@ def build_home(lang):
 <section class="block"><div class="wrap">
   <h2>{h['voice_title']}</h2>
   <p class="lead" style="margin-bottom:2rem">{h['voice_lead']}</p>
-  <div class="voice">
+  {real_case_block(lang, h) if h.get("voice_case") else ""}<div class="voice"{' hidden' if h.get("voice_case") else ''}>
     <div class="msg msg-q"><span class="msg-label">{h['voice_q_label']}</span><p>{h['voice_q']}</p></div>
     <div class="voice-pair">
       <div class="msg msg-bad"><span class="msg-label">{h['voice_bad_label']}</span><p>{h['voice_bad']}</p></div>
@@ -218,6 +223,7 @@ def build_home(lang):
 <section class="block sand"><div class="wrap">
   <h2>{h['control_title']}</h2>
   <div class="grid-4 ctrls">{control}</div>
+  {f'<p class="cta-small" style="margin-top:1.75rem">{h["control_case"]}</p>' if h.get("control_case") else ""}
 </div></section>
 
 <section class="block" id="{c['anchor_services']}"><div class="wrap">
@@ -337,8 +343,76 @@ def build_prose(lang, key):
 <section class="block" style="padding-top:2rem"><div class="wrap narrow prose">
 {d['html']}
 </div></section>
+{case_list(lang) if key == "cases" else ""}
 {final_cta(lang)}"""
     return page(lang, key, d["title"], d["desc"], body)
+
+
+def case_url(lang, cs):
+    return f"{LANGS[lang]['base']}praktijk/{cs['slug']}/"
+
+
+def case_list(lang, exclude=None):
+    cases = [x for x in PRAKTIJK.get(lang, []) if x["slug"] != exclude]
+    if not cases:
+        return ""
+    cards = "".join(f"""<a class="case-card" href="{case_url(lang, x)}">
+  <img src="{x['steps'][0][0]}" alt="" loading="lazy" width="1080" height="1350" />
+  <div><span class="art-date">{x['tag']}</span><h3>{x['h1']}</h3><p>{x['teaser']}</p><span class="link-arrow">Bekijk het voorbeeld →</span></div>
+</a>""" for x in cases)
+    title = "Meer uit de praktijk" if exclude else "Uit de praktijk"
+    return f"""<section class="block sand"><div class="wrap">
+  <h2>{title}</h2>
+  <p class="lead" style="margin-bottom:1.75rem">Echte momenten uit mijn AI-chat, privacy-geblurd. Snel, persoonlijk, en altijd met een mens aan het stuur.</p>
+  <div class="grid-2">{cards}</div>
+</div></section>"""
+
+
+def real_case_block(lang, h):
+    v = h["voice_case"]
+    return f"""<div class="real-case">
+    <img src="{v['img']}" alt="{v['alt']}" loading="lazy" width="1080" height="1350" />
+    <div>
+      <span class="art-date">{v['label']}</span>
+      <p class="real-case-text">{v['text']}</p>
+      <a class="link-arrow" href="{v['link']}">{v['link_text']} →</a>
+    </div>
+  </div>"""
+
+
+def build_case(lang, cs):
+    c = LANGS[lang]
+    steps = "".join(f"""<figure class="case-step">
+  <img src="{img}" alt="{t}" loading="lazy" width="1080" height="1350" />
+  <figcaption><span class="step-n">{i}</span><strong>{t}</strong>{d}</figcaption>
+</figure>""" for i, (img, t, d) in enumerate(cs["steps"], 1))
+    by_slug = {a["slug"]: a for a in ARTICLES.get(lang, [])}
+    arts = [by_slug[x] for x in cs["articles"] if x in by_slug]
+    here = case_url(lang, cs)
+    body = f"""<section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
+  <p class="crumbs"><a href="{url(lang, 'home')}">{c['footer']['home']}</a> / <a href="{url(lang, 'cases')}">{c['nav']['cases']}</a> / Uit de praktijk</p>
+  <p class="eyebrow">Uit de praktijk · {cs['tag']}</p>
+  <h1>{cs['h1']}</h1>
+  <p class="lead">{cs['lead']}</p>
+</div></section>
+<section class="block" style="padding-top:1.5rem"><div class="wrap">
+  <div class="grid-2 case-sit">
+    <div class="case-box"><h3>De situatie</h3><p>{cs['situation']}</p></div>
+    <div class="case-box"><h3>Hoe de werkwijze reageerde</h3><p>{cs['how']}</p></div>
+  </div>
+  <div class="case-steps n{len(cs['steps'])}">{steps}</div>
+  <p class="fine" style="margin-top:1rem">Echte chats. Klantnamen, nummers en interne kenmerken zijn onherkenbaar gemaakt.</p>
+  <div class="callout" style="margin-top:2rem"><strong>Waarom dit in de praktijk werkt:</strong> {cs['why']}</div>
+  <div class="cta-box"><p class="eyebrow">Wat dit laat zien</p><h3>{cs['shows']}</h3>
+    <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a></div></div>
+</div></section>
+{f'<section class="block"><div class="wrap"><h2>Lees meer over dit onderwerp</h2>{art_cards(lang, arts)}</div></section>' if arts else ''}
+{case_list(lang, exclude=cs['slug'])}
+{final_cta(lang)}"""
+    ld = [{"@type": "Article", "headline": cs["h1"].strip('"'), "description": cs["desc"], "inLanguage": lang,
+           "datePublished": cs["date"], "author": {"@id": SITE + "/#andre"},
+           "image": SITE + cs["steps"][0][0], "mainEntityOfPage": SITE + here}]
+    return page(lang, "case", cs["title"], cs["desc"], body, ld, here=here)
 
 
 def art_cards(lang, arts, cls="grid-3"):
@@ -534,6 +608,8 @@ def main():
             written.append(write(url(lang, p["key"]), build_package(lang, p)))
         for key in ("about", "cases"):
             written.append(write(url(lang, key), build_prose(lang, key)))
+        for cs in PRAKTIJK.get(lang, []):
+            written.append(write(case_url(lang, cs), build_case(lang, cs)))
         for s in SECTORS.get(lang, []):
             written.append(write(f"{c['base']}{s['slug']}/", build_sector(lang, s)))
         if lang in ARTICLES:

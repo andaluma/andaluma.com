@@ -45,6 +45,7 @@ ARTICLES_NL = [
 <p><strong>1.</strong> Hoeveel van mijn klantvragen zijn echt hetzelfde, elke keer?</p>
 <p><strong>2.</strong> Wat kost het me als er een verkeerd antwoord uitgaat?</p>
 <p><strong>3.</strong> Wil ik dat de klant met een systeem praat, of met mijn team?</p>
+<p>En als een klant toch vraagt of hij met AI praat? Zie <a href="/praktijk/spreek-ik-met-een-agent/">"Spreek ik met een agent?"</a>, een echt voorbeeld van een zaterdagochtend.</p>
 <p>Wat zou jouw beste klant zeggen als hij morgen een chatbot kreeg in plaats van jou?</p>""",
     },
     {
@@ -419,7 +420,7 @@ ARTICLES_NL = [
 <p><em>Voorbeeld.</em> Een klant schrijft: "We kregen vorige week jullie offerte. Klopt het dat installeren pas in maart kan? Dat is wel laat voor ons."</p>
 <blockquote><strong>Standaard-AI:</strong> Beste klant, hartelijk dank voor uw bericht. Wij begrijpen uw zorgen volledig en streven ernaar al onze klanten zo snel mogelijk van dienst te zijn. Helaas zijn wij gebonden aan onze planning.</blockquote>
 <blockquote><strong>In je eigen stem:</strong> Hoi Sanne, goede vraag. Maart is nu de eerste vrije plek, maar er valt soms iets vrij. Zal ik je op de lijst voor februari zetten? Dan bel ik je zodra er ruimte is. Groet, Mark</blockquote>
-<p>Allebei correct. Maar welke klant boekt?</p>
+<p>Allebei correct. Maar welke klant boekt? Een echt voorbeeld zie je in <a href="/praktijk/kerstpakketje-ambassadeurs/">van kerstpakketje naar warme ambassadeurs</a>.</p>
 
 <h2>Zo begin je zelf</h2>
 <p><strong>1. Verzamel 10 berichten die je goed vindt.</strong> Antwoorden van jezelf of je team waar je trots op bent. Dat is je toon.</p>
