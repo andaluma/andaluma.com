@@ -4,7 +4,7 @@
 SECTORS_NL = [
     {
         "key": "sector_install", "slug": "ai-voor-installatiebedrijven",
-        "title": "AI voor installatiebedrijven: sneller antwoord, minder offertes die blijven liggen",
+        "title": "AI voor installatiebedrijven: sneller antwoord aan klanten",
         "desc": "Voor installateurs van zonnepanelen, warmtepompen, thuisbatterijen en laadpalen. AI die klantvragen voorbereidt en offertes opvolgt, met je team aan het stuur.",
         "eyebrow": "Voor installatiebedrijven",
         "h1": "AI voor installatiebedrijven",

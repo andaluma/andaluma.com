@@ -61,6 +61,7 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     if (p.endsWith("/index.html") && FILES[p]) return serve(p);
+    if (FILES["/404.html"]) return serve("/404.html", 404);
     return Response.redirect(url.origin + "/", 302);
   },
 };

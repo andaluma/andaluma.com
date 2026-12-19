@@ -64,8 +64,11 @@ def person_ld():
     }
 
 
-def page(lang, key, title, desc, body, ld=None, here=None, there=None):
+def page(lang, key, title, desc, body, ld=None, here=None, there=None, noindex=False):
     """here/there override the URLs; there=None with here set means: no translation yet."""
+    suffix = " | André van Wijngaarden"
+    if len(title) > 62 and title.endswith(suffix):
+        title = title[: -len(suffix)]  # Google cuts titles at ~60 characters
     c = LANGS[lang]
     other = "en" if lang == "nl" else "nl"
     explicit_pair = here is not None and there is not None
@@ -95,7 +98,7 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None):
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{escape(title)}</title>
-<meta name="description" content="{escape(desc)}" />
+<meta name="description" content="{escape(desc)}" />{chr(10) + '<meta name="robots" content="noindex" />' if noindex else ""}
 <link rel="canonical" href="{SITE}{here}" />
 <link rel="alternate" hreflang="{lang}" href="{SITE}{here}" />
 {f'<link rel="alternate" hreflang="{other}" href="{SITE}{there}" />' if has_alt else ""}
@@ -427,6 +430,16 @@ def build_sector(lang, s):
     return page(lang, "sector", s["title"], s["desc"], body, ld, here=here)
 
 
+def build_404(lang):
+    c = LANGS[lang]
+    body = f"""<section class="pkg-hero"><div class="wrap narrow">
+  <h1>Deze pagina bestaat niet (meer).</h1>
+  <p class="lead">Misschien is hij verhuisd. Kijk op de <a href="/">homepage</a>, bij de <a href="{url(lang, 'articles')}">artikelen</a>, of <a href="/en/">switch to English</a>.</p>
+  <div class="cta-row" style="margin-top:1.75rem"><a class="btn" href="/">Naar de homepage →</a></div>
+</div></section>"""
+    return page(lang, "404", "Pagina niet gevonden | André van Wijngaarden", "Deze pagina bestaat niet.", body, here="/404.html", noindex=True)
+
+
 def translation_url(lang, a):
     """URL of the same article in the other language, or None."""
     if lang == "en":
@@ -527,8 +540,17 @@ def main():
             written.append(write(url(lang, "articles"), build_article_index(lang)))
             for a in ARTICLES[lang]:
                 written.append(write(article_url(lang, a), build_article(lang, a)))
+    # 404 page (not in the sitemap)
+    with open(os.path.join(ROOT, "404.html"), "w") as f:
+        f.write(build_404("nl"))
+    dates = {}
+    for lg, arts in ARTICLES.items():
+        for a in arts:
+            dates[article_url(lg, a)] = a["date"]
+    import datetime
+    today = datetime.date.today().isoformat()
     urls = written
-    sm = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in urls)
+    sm = "\n".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{dates.get(u, today)}</lastmod></url>" for u in urls)
     with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}\n</urlset>\n')
     with open(os.path.join(ROOT, "robots.txt"), "w") as f:
