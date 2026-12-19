@@ -349,3 +349,31 @@ body:has(.hero-dark) .nav-links a:hover { color:#F4A58C; }
   .hero-bg::after { background:linear-gradient(to top, var(--studio) 0%, var(--studio) 8%, rgba(15,28,47,0) 60%); }
   .hero-dark .wrap { margin-top:-1.5rem; }
 }
+
+/* ---------- Cleaner homepage (v4) ---------- */
+.hero-dark .cta-note { margin-top:1rem; max-width:52ch; line-height:1.6; }
+/* results band: slim, no heading, Andaluma colours */
+.stats-band { background:var(--cream); padding:3rem 0 2.5rem; border-bottom:1.5px solid var(--border); }
+.stats-band .stats { margin:0 0 1.25rem; }
+.stats-band .stat-text { color:var(--muted); }
+.stats-band .stat:nth-child(1) { border-left-color:var(--coral); }
+.stats-band .stat:nth-child(2) { border-left-color:var(--teal); }
+.stats-band .stat:nth-child(3) { border-left-color:var(--berry); }
+.stats-band .fine { color:var(--muted); font-size:0.8rem; }
+/* reply example without the extra box */
+.voice { background:none; padding:0; }
+.voice-tag { top:-1.75rem; right:0; }
+/* about: informal photo, soft corners */
+.portrait-island { width:280px; height:auto; border-radius:14px; box-shadow:0 14px 36px rgba(26,18,8,0.14); display:block; }
+/* readable AN·DA·LU·MA on the dark menu */
+body:has(.hero-dark) .nav .seg-an { color:#E77FA6; }
+body:has(.hero-dark) .nav .seg-da { color:#4CC0CE; }
+body:has(.hero-dark) .nav .seg-lu { color:#EDB955; }
+body:has(.hero-dark) .nav .seg-ma { color:#F58A69; }
+body:has(.hero-dark) .nav .dot { color:rgba(247,242,232,0.4); }
+@media(max-width:960px){
+  .portrait-island { width:200px; }
+  .voice-tag { top:auto; }
+  .stats-band { padding:2.25rem 0 1.75rem; }
+}
+.voice-tag { position:static; display:block; margin:0 0 0.75rem; }

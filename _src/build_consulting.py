@@ -161,7 +161,6 @@ def pkg_cards(lang):
     for i, p in enumerate(c["packages"], 1):
         feat = " featured" if p["key"] == "setup" else ""
         out.append(f"""<a class="pkg{feat}" style="--accent:{p['accent']}" href="{url(lang, p['key'])}">
-  <span class="pkg-n">{c['pkg_label']} {i}</span>
   <h3>{p['name']}</h3>
   <p>{p['card']}</p>
   <div class="pkg-meta"><span class="pkg-price">{p['price']}</span><span class="pkg-time">{p['time']}</span></div>
@@ -184,29 +183,23 @@ def build_home(lang):
     <div class="hi"><div><p class="hi-1">{h['hi']}</p><p class="hi-2">{h['hi_sub']}</p></div></div>
     <h1>{h['h1']}</h1>
     <p class="lead">{h['lead']}</p>
-    <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a><a class="btn btn-ghost" href="#{c['anchor_services']}">{h['cta2']}</a></div>
-    <p class="cta-note">{h['cta_note']}</p>
-    <p class="cta-small">{h['cta_small']}</p>
-    <div class="hero-proof"><span class="hp-big">{h['proof_big']}</span><span class="hp-text"><strong>{h['proof_label']}</strong> {h['proof_text']}</span></div>
+    <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a></div>
+    <p class="cta-note">{h['cta_note']} {h['cta_small']}</p>
   </div></div>
 </section>
 
-<section class="block stats-light"><div class="wrap">
-  <p class="eyebrow">{h['proof_eyebrow']}</p>
-  <h2>{h['proof_title']}</h2>
+<section class="stats-band"><div class="wrap">
   <div class="stats">{stats}</div>
   <p class="fine">{h['proof_fine']} <a class="link-arrow" href="{url(lang, 'cases')}">{h['proof_link']} →</a></p>
 </div></section>
 
 <section class="block sand"><div class="wrap">
-  <p class="eyebrow">{h['pains_eyebrow']}</p>
   <h2>{h['pains_title']}</h2>
   <div class="grid-3">{quotes}</div>
   <p class="after-note">{h['pains_after']}</p>
 </div></section>
 
 <section class="block"><div class="wrap">
-  <p class="eyebrow">{h['voice_eyebrow']}</p>
   <h2>{h['voice_title']}</h2>
   <p class="lead" style="margin-bottom:2rem">{h['voice_lead']}</p>
   <div class="voice">
@@ -220,13 +213,11 @@ def build_home(lang):
 </div></section>
 
 <section class="block sand"><div class="wrap">
-  <p class="eyebrow">{h['control_eyebrow']}</p>
   <h2>{h['control_title']}</h2>
   <div class="grid-4 ctrls">{control}</div>
 </div></section>
 
 <section class="block" id="{c['anchor_services']}"><div class="wrap">
-  <p class="eyebrow">{h['pkg_eyebrow']}</p>
   <h2>{h['pkg_title']}</h2>
   <p class="lead" style="margin-bottom:2rem">{h['pkg_lead']}</p>
   <div class="grid-3">{pkg_cards(lang)}</div>
@@ -236,9 +227,8 @@ def build_home(lang):
 
 <section class="block sand"><div class="wrap">
   <div class="about-row">
-    <img class="portrait" src="/img/andre.jpg" width="240" height="240" alt="André van Wijngaarden" loading="lazy" />
+    <img class="portrait-island" src="/img/andre-island.jpg" width="566" height="710" alt="André van Wijngaarden" loading="lazy" />
     <div>
-      <p class="eyebrow">{h['about_eyebrow']}</p>
       <h2>{h['about_title']}</h2>
       {about}
       <a class="link-arrow" href="{url(lang, 'about')}">{h['about_link']} →</a>
@@ -363,7 +353,6 @@ def latest_articles(lang):
         return ""
     A = LANGS[lang]["articles_page"]
     return f"""<section class="block"><div class="wrap">
-  <p class="eyebrow">{A['eyebrow']}</p>
   <h2>{A['home_title']}</h2>
   {art_cards(lang, ARTICLES[lang][:3])}
   <p style="margin-top:1.5rem"><a class="link-arrow" href="{url(lang, 'articles')}">{A['all']} →</a></p>
