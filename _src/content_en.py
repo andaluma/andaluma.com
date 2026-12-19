@@ -44,7 +44,7 @@ EN = {
     "home": {
         "title": "AI for customer service and lead follow-up | André van Wijngaarden",
         "desc": "I help small and medium-sized companies answer customers faster and follow up on every lead, with AI that sounds like your team. Book a free intro call.",
-        "hi": "Hi, I'm André.", "hi_sub": "AI &amp; customer contact · part of Andaluma",
+        "hi": "Hi, I'm André.", "hi_sub": "Business development &amp; AI · part of Andaluma",
         "h1": "The bridge between technology <em>and people.</em>",
         "lead": "I help small and medium-sized companies answer customers faster and follow up on every lead. With AI that sounds like your own team, and a team that knows how to use it.",
         "cta2": "See the services",
@@ -56,7 +56,7 @@ EN = {
         "proof_eyebrow": "A real example",
         "proof_title": "What it delivered",
         "stats": [("~5 minutes", "to the first reply, typically. It used to be 4 to 11 hours."),
-                  ("Half as often", "that a customer waited too long or got no reply"),
+                  ("15 minutes", "the agreement: everyone gets a personal reply within a quarter of an hour"),
                   ("Live in 4 weeks", "from start to a working system, with the team in charge")],
         "proof_fine": "At a Dutch home battery company, autumn 2026. Fewer leads came in over that period too; the full context is in the cases.",
         "proof_link": "Read the cases",
@@ -68,7 +68,7 @@ EN = {
         "pains_after": "That's what I help with. No big IT project, no jargon. Something that works, and a team that gets it.",
         "voice_eyebrow": "AI in your own voice",
         "voice_title": "Sounds like your best employee. Not like a robot.",
-        "voice_lead": "Standard AI is polite, but empty. I teach the AI to write like your team: every correction becomes a writing rule for next time. At the home battery company that was 75 rules in three days.",
+        "voice_lead": "Standard AI is polite, but empty. I teach the AI to write like your team: every correction becomes a writing rule for next time. Dozens of small corrections become one writing guide for the whole team.",
         "voice_tag": "Example",
         "voice_q_label": "The customer asks",
         "voice_q": "Hi, we got your quote last week. Is it true installation can't happen until March? That's quite late for us.",
@@ -76,6 +76,21 @@ EN = {
         "voice_bad": "Dear customer, thank you for your message. We fully understand your concerns and strive to serve all our customers as quickly as possible. Unfortunately we are bound by our schedule. We thank you for your understanding and patience. Kind regards, the team",
         "voice_good_label": "In your own voice",
         "voice_good": "Hi Sanne, good question. March is the first open slot right now, but things do free up. Shall I put you on the list for February? I'll call you as soon as there's room. Cheers, Mark",
+        "who_title": "Who I do this for",
+        "who": [("Tradespeople &amp; installers", "On a roof or in a meter cupboard all day, too tired for messages at night. Reply fast, and still get your evening back."),
+                ("Founders with growth plans", "Handle more enquiries without extra people in the office, and without giving up personal service."),
+                ("Traditional small businesses", "Modernise calmly, with respect for the craft and the people who do the work every day. No hype, no jobs cut.")],
+        "triple_title": "A triple win",
+        "triple": [("For the customer", "Faster, more personal help, in plain language. Without feeling they're talking to a script."),
+                   ("For the business", "No warm enquiries going cold, stronger follow-up, and healthy margins through clear communication."),
+                   ("For the team", "Less boring searching and typing at the end of the day, and more time for the real conversation with the customer.")],
+        "akkoord_title": "Why always with an approve button?",
+        "akkoord_text": "Many business owners hesitate about AI because they're afraid a system will send something odd to a customer. So I build around one simple rule: the assistant prepares, checks the agreements and puts the draft ready. A person reads along and decides what goes out.",
+        "voice_case": {"img": "/img/praktijk/kerst-1.jpg", "alt": "Real AI chat: a warm draft reply to a customer email",
+                       "label": "Real example · December",
+                       "text": "A regular customer emails back one evening, delighted with a small Christmas parcel: <em>\"we're spreading the word!\"</em> The AI prepares a warm reply in the company's own tone right away, and reminds the team about the promised gift voucher. I read along, and only after my approval does it go out.",
+                       "link": "/praktijk/kerstpakketje-ambassadeurs/", "link_text": "See the full example (in Dutch)"},
+        "control_case": "See it in practice: <a href=\"/praktijk/spreek-ik-met-een-agent/\">a customer asks on a Saturday \"Am I talking to an agent?\" (in Dutch) →</a>",
         "control_eyebrow": "You stay in control",
         "control_title": "Nothing reaches a customer that your team hasn't seen",
         "control": [("Approve first", "At the start, your team approves every draft before it goes out."),
@@ -196,8 +211,14 @@ EN = {
 <li><strong>Samsung New Zealand</strong>Ran operations during a nationwide recall.</li>
 <li><strong>Retail in Peru</strong>Grew a retail business to 35 staff, five stores and an online shop. We used our sales history to forecast demand, so purchasing was right.</li>
 <li><strong>Stationery and gifts</strong>Two businesses that together did over $2M in sales.</li>
-<li><strong>AI agents at a Dutch home battery company</strong>Nine AI agents in about four weeks. The typical first reply went from hours to about five minutes.</li>
+<li><strong>AI agents at a Dutch home battery company</strong>A small team of AI agents, live in about four weeks. The typical first reply went from hours to about five minutes.</li>
 </ul>
+<h2>How I think</h2>
+<p><strong>Never discount what you can explain.</strong> A discount shrinks your margin without building trust. Better to take five minutes to compare two offers side by side in plain language.</p>
+<p><strong>One clear sentence upfront prevents ten frustrated emails afterwards.</strong> I never promise more than something really does.</p>
+<p><strong>Leave out what the customer doesn't need to know yet.</strong> Three to five good questions say more than twenty.</p>
+<p><strong>Good advice makes the first step lighter, not heavier.</strong> That's why I always start small.</p>
+<p>Setting up tools and writing prompts gets easier every year. What won't get easy: walking into a business, understanding why customers hesitate, protecting the margin, and helping a real team work calmer and smarter. That's the part I enjoy most.</p>
 <h2>How I work</h2>
 <p>In half days, remote, never full-time. Short projects at a fixed price. Plain language. And I'm not a programmer. I work with existing tools like Claude, Grok and Cloudflare, and if you really need a developer, I'll say so.</p>
 <p>Native Dutch, fluent in English and Spanish.</p>
@@ -215,14 +236,14 @@ EN = {
 <span class="case-tag">Dutch home battery company · 2026</span>
 <h2>From hours to about five minutes</h2>
 <h3>The problem</h3>
-<p>Customers waited hours for a first reply. From May to September 2026 the monthly median first reply was between 231 and 677 minutes. 44.7% of enquiries got a slow reply or none.</p>
+<p>Customers waited hours for a first reply. From May to September 2026 the monthly median first reply was between 231 and 677 minutes.</p>
 <h3>What I did</h3>
-<p>I split the work over 9 AI agents, each with its own job, with approval steps. Live in about four weeks, from 21 October to 18 November 2026. We also added a rule: everyone who writes in gets a personal answer within 15 minutes. If needed, first a short note that we're on it.</p>
+<p>I set up a small team of AI agents, each with its own job, with approval steps. Live in about four weeks, from 21 October to 18 November 2026. We also added a rule: everyone who writes in gets a personal answer within 15 minutes. If needed, first a short note that we're on it.</p>
 <h3>The result</h3>
 <div class="stats">
-<div class="stat"><div class="stat-big">~5 min</div><div class="stat-text">median first reply in December (5.4 minutes so far)</div></div>
-<div class="stat"><div class="stat-big">21.3%</div><div class="stat-text">slow or no reply, down from 44.7%</div></div>
-<div class="stat"><div class="stat-big">762</div><div class="stat-text">customer and supplier messages logged in just over three weeks</div></div>
+<div class="stat"><div class="stat-big">~5 min</div><div class="stat-text">median first reply in December</div></div>
+<div class="stat"><div class="stat-big">15 min</div><div class="stat-text">the agreement: everyone gets a personal reply within a quarter of an hour</div></div>
+<div class="stat"><div class="stat-big">4 weeks</div><div class="stat-text">from start to live, with approval first</div></div>
 </div>
 <p><em>To be fair:</em> fewer leads came in over the same period. What changed most is how the team responds. Not that sales went up.</p>
 </article>
@@ -236,9 +257,9 @@ EN = {
 <p>A learning loop. Every approval, edit or rejection becomes a written lesson, and all agents read those lessons before writing the next draft. Plus a few clear rules. For example: never over-promise, and answer a price objection with value instead of a discount.</p>
 <h3>The result</h3>
 <div class="stats">
-<div class="stat"><div class="stat-big">75 lessons</div><div class="stat-text">on tone and style, logged in 3 days (14 to 16 December 2026)</div></div>
+<div class="stat"><div class="stat-big">1 writing guide</div><div class="stat-text">from dozens of small corrections by the team, read by every agent</div></div>
 </div>
-<p>Those lessons are now the writing guide for every agent. A bit more direct, a bit more Dutch.</p>
+<p>A bit more direct, a bit more Dutch.</p>
 </article>""",
     },
 }

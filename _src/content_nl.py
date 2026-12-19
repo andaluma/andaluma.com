@@ -44,7 +44,7 @@ NL = {
     "home": {
         "title": "AI voor klantenservice en lead-opvolging | André van Wijngaarden",
         "desc": "Ik help mkb-bedrijven klanten sneller te antwoorden en elke lead op te volgen, met AI die klinkt als je team. Plan een gratis kennismaking.",
-        "hi": "Hoi, ik ben André.", "hi_sub": "AI &amp; klantcontact · vanuit Andaluma",
+        "hi": "Hoi, ik ben André.", "hi_sub": "Business development &amp; AI · vanuit Andaluma",
         "h1": "De brug tussen technologie <em>en mensen.</em>",
         "lead": "Ik help mkb-bedrijven om klanten sneller te antwoorden en elke lead op te volgen. Met AI die klinkt als je eigen team, en een team dat er echt mee kan werken.",
         "cta2": "Bekijk de diensten",
@@ -56,7 +56,7 @@ NL = {
         "proof_eyebrow": "Een echt voorbeeld",
         "proof_title": "Wat het opleverde",
         "stats": [("±5 minuten", "tot het eerste antwoord, meestal. Eerst was dat 4 tot 11 uur."),
-                  ("Half zo vaak", "dat een klant te lang of geen antwoord kreeg"),
+                  ("15 minuten", "de afspraak: iedereen krijgt binnen een kwartier een persoonlijk antwoord"),
                   ("Live in 4 weken", "van de start tot een werkend systeem, met het team aan het stuur")],
         "proof_fine": "Bij een Nederlands thuisbatterijbedrijf, najaar 2026. In die periode kwamen er ook minder leads binnen; de volledige context staat bij de cases.",
         "proof_link": "Lees de cases",
@@ -68,7 +68,7 @@ NL = {
         "pains_after": "Daar help ik mee. Geen chatbot die doet alsof hij een mens is, geen groot IT-project. Wel minder werkdruk, en klanten die via mail, WhatsApp of je website snel een echt antwoord krijgen.",
         "voice_eyebrow": "AI in je eigen stem",
         "voice_title": "Klinkt als je beste medewerker. Niet als een robot.",
-        "voice_lead": "Standaard-AI is beleefd, maar leeg. Ik leer de AI schrijven zoals jouw team: elke correctie wordt een schrijfregel voor de volgende keer. Bij het thuisbatterijbedrijf waren dat er 75 in drie dagen.",
+        "voice_lead": "Standaard-AI is beleefd, maar leeg. Ik leer de AI schrijven zoals jouw team: elke correctie wordt een schrijfregel voor de volgende keer. Zo worden tientallen kleine correcties één schrijfgids voor het hele team.",
         "voice_tag": "Voorbeeld",
         "voice_q_label": "De klant vraagt",
         "voice_q": "Hoi, we kregen vorige week jullie offerte. Klopt het dat installeren pas in maart kan? Dat is wel laat voor ons.",
@@ -81,6 +81,16 @@ NL = {
                        "text": "Een vaste klant mailt 's avonds blij terug over een kerstpakketje: <em>\"we zijn actieve reclamemakers hoor!\"</em> De AI zet direct een warm antwoord klaar in de toon van het bedrijf, en herinnert het team aan de beloofde cadeaubon. Ik lees mee, en pas na mijn akkoord gaat het weg.",
                        "link": "/praktijk/kerstpakketje-ambassadeurs/", "link_text": "Bekijk het hele voorbeeld"},
         "control_case": "Zie het in de praktijk: <a href=\"/praktijk/spreek-ik-met-een-agent/\">een klant vraagt op zaterdag \"Spreek ik met een agent?\" →</a>",
+        "who_title": "Voor wie ik dit doe",
+        "who": [("Vakmensen &amp; installateurs", "Overdag op het dak of in de meterkast, 's avonds geen puf meer voor berichten. Snel reageren, en toch je avond terug."),
+                ("Oprichters met groeiplannen", "Meer aanvragen opvangen zonder extra mensen op kantoor, en zonder in te leveren op persoonlijke service."),
+                ("Traditioneel mkb", "Nuchter moderniseren, met respect voor het vakmanschap en de mensen die het werk elke dag doen. Geen hype, geen banen weg.")],
+        "triple_title": "Drie keer winst",
+        "triple": [("Voor de klant", "Sneller en persoonlijker geholpen, in gewone mensentaal. Zonder het gevoel met een standaard script te praten."),
+                   ("Voor het bedrijf", "Geen warme aanvragen die blijven liggen, sterkere opvolging, en gezonde marges door heldere communicatie."),
+                   ("Voor het team", "Minder saai uitzoek- en typewerk aan het eind van de dag, en meer tijd voor het echte gesprek met de klant.")],
+        "akkoord_title": "Waarom altijd met een akkoordknop?",
+        "akkoord_text": "Veel ondernemers twijfelen over AI omdat ze bang zijn dat een systeem iets geks stuurt naar een klant. Daarom bouw ik rond een simpele regel: de assistent bereidt voor, checkt de afspraken en legt het voorstel klaar. Een mens leest mee en beslist wat er de deur uit gaat.",
         "control_eyebrow": "Jij houdt de controle",
         "control_title": "Er gaat niets naar klanten dat je team niet heeft gezien",
         "control": [("Eerst goedkeuren", "In het begin keurt je team elk concept goed voordat het verstuurd wordt."),
@@ -202,8 +212,14 @@ NL = {
 <li><strong>Samsung Nieuw-Zeeland</strong>De operatie geregeld tijdens een landelijke terugroepactie.</li>
 <li><strong>Retail in Peru</strong>Een retailbedrijf uitgebouwd naar 35 mensen, vijf winkels en een webshop. Met de verkoopgeschiedenis voorspelden we de vraag, zodat de inkoop klopte.</li>
 <li><strong>Papierwaren en cadeaus</strong>Twee bedrijven die samen meer dan $2 miljoen omzet draaiden.</li>
-<li><strong>AI-agents bij een Nederlands thuisbatterijbedrijf</strong>Negen AI-agents in ongeveer vier weken. De gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten.</li>
+<li><strong>AI-agents bij een Nederlands thuisbatterijbedrijf</strong>Een klein team van AI-agents, live in ongeveer vier weken. De gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten.</li>
 </ul>
+<h2>Hoe ik denk</h2>
+<p><strong>Nooit korting op wat je kunt uitleggen.</strong> Een korting verkleint je marge zonder vertrouwen op te bouwen. Neem liever vijf minuten om twee offertes in gewone taal naast elkaar te leggen.</p>
+<p><strong>Eén duidelijke zin vooraf voorkomt tien gefrustreerde mails achteraf.</strong> Ik beloof nooit meer dan iets echt doet.</p>
+<p><strong>Laat weg wat de klant nog niet hoeft te weten.</strong> Drie tot vijf goede vragen zeggen meer dan twintig.</p>
+<p><strong>Goed advies maakt de eerste stap lichter, niet zwaarder.</strong> Daarom begin ik altijd klein.</p>
+<p>Tools instellen en prompts schrijven wordt elk jaar makkelijker. Wat niet makkelijk wordt: een bedrijf binnenlopen, snappen waarom klanten twijfelen, de marge bewaken, en een echt team helpen rustiger en slimmer te werken. Dat is het deel dat ik het leukst vind.</p>
 <h2>Hoe ik werk</h2>
 <p>In halve dagen, op afstand, nooit fulltime. Korte projecten met een vaste prijs. Gewone taal. En ik ben geen programmeur. Ik werk met bestaande tools als Claude, Grok en Cloudflare, en als er echt een ontwikkelaar nodig is, zeg ik dat.</p>
 <p>Ik spreek Nederlands als moedertaal, en Engels en Spaans vloeiend.</p>
@@ -221,14 +237,14 @@ NL = {
 <span class="case-tag">Nederlands thuisbatterijbedrijf · 2026</span>
 <h2>Van uren naar ongeveer vijf minuten</h2>
 <h3>Het probleem</h3>
-<p>Klanten wachtten uren op een eerste antwoord. Tussen mei en september 2026 lag de mediane eerste reactie per maand tussen 231 en 677 minuten. 44,7% van de aanvragen kreeg een trage of geen reactie.</p>
+<p>Klanten wachtten uren op een eerste antwoord. Tussen mei en september 2026 lag de mediane eerste reactie per maand tussen 231 en 677 minuten.</p>
 <h3>Wat ik deed</h3>
-<p>Ik verdeelde het werk over 9 AI-agents met elk een eigen taak, met goedkeuring vooraf. Live in ongeveer vier weken, van 21 oktober tot 18 november 2026. Ook kwam er een afspraak bij: iedereen die schrijft, krijgt binnen 15 minuten een persoonlijk antwoord. Desnoods eerst een kort berichtje dat we ermee bezig zijn.</p>
+<p>Ik zette een klein team van AI-agents op, elk met een eigen taak, met goedkeuring vooraf. Live in ongeveer vier weken, van 21 oktober tot 18 november 2026. Ook kwam er een afspraak bij: iedereen die schrijft, krijgt binnen 15 minuten een persoonlijk antwoord. Desnoods eerst een kort berichtje dat we ermee bezig zijn.</p>
 <h3>Het resultaat</h3>
 <div class="stats">
-<div class="stat"><div class="stat-big">±5 min</div><div class="stat-text">mediane eerste reactie in december (5,4 minuten tot nu toe)</div></div>
-<div class="stat"><div class="stat-big">21,3%</div><div class="stat-text">trage of geen reactie, was 44,7%</div></div>
-<div class="stat"><div class="stat-big">762</div><div class="stat-text">berichten aan klanten en leveranciers gelogd in ruim drie weken</div></div>
+<div class="stat"><div class="stat-big">±5 min</div><div class="stat-text">mediane eerste reactie in december</div></div>
+<div class="stat"><div class="stat-big">15 min</div><div class="stat-text">de afspraak: iedereen krijgt binnen een kwartier een persoonlijk antwoord</div></div>
+<div class="stat"><div class="stat-big">4 weken</div><div class="stat-text">van start tot live, met goedkeuring vooraf</div></div>
 </div>
 <p><em>Eerlijk is eerlijk:</em> in dezelfde periode kwamen er ook minder leads binnen. Wat vooral veranderde, is hoe het team reageert. Niet dat de verkoop omhoog ging.</p>
 </article>
@@ -242,9 +258,9 @@ NL = {
 <p>Een lerende lus. Elke goedkeuring, aanpassing of afwijzing wordt een geschreven les, en alle agents lezen die lessen voordat ze het volgende concept schrijven. Met een paar duidelijke regels erbij. Bijvoorbeeld: nooit te veel beloven, en bij een prijsbezwaar de waarde laten zien in plaats van korting te geven.</p>
 <h3>Het resultaat</h3>
 <div class="stats">
-<div class="stat"><div class="stat-big">75 lessen</div><div class="stat-text">over toon en stijl, gelogd in 3 dagen (14 tot 16 december 2026)</div></div>
+<div class="stat"><div class="stat-big">1 schrijfgids</div><div class="stat-text">uit tientallen kleine correcties van het team, gelezen door elke agent</div></div>
 </div>
-<p>Die lessen zijn nu de schrijfgids voor elke agent. Wat meer recht door zee, wat Nederlandser.</p>
+<p>Wat meer recht door zee, wat Nederlandser. Een echt voorbeeld zie je in <a href="/praktijk/kerstpakketje-ambassadeurs/">van kerstpakketje naar warme ambassadeurs</a>.</p>
 </article>""",
     },
 }

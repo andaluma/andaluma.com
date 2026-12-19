@@ -221,7 +221,7 @@ ARTICLES_NL = [
 <p>Soms is het eerlijke antwoord ook: je hebt nog geen AI nodig. Een betere werkafspraak of een paar goede sjablonen is genoeg. Dat is ook prima.</p>
 
 <h2>Hoe klein kan klein zijn?</h2>
-<p>Ook bij een Nederlands thuisbatterijbedrijf was het geen nieuw systeem. Negen agents met elk een eigen taak, een simpele afspraak over reactietijd, en alles gekoppeld aan wat er al was. Binnen ongeveer vier weken draaide het, en de gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten.</p>
+<p>Ook bij een Nederlands thuisbatterijbedrijf was het geen nieuw systeem. Een klein team van AI-agents met elk een eigen taak, een simpele afspraak over reactietijd, en alles gekoppeld aan wat er al was. Binnen ongeveer vier weken draaide het, en de gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten.</p>
 <p>Welke klantvraag beantwoord jij deze week voor de tiende keer?</p>""",
     },
     {
@@ -251,7 +251,7 @@ ARTICLES_NL = [
 
 <h2>Waarom niet één slimme AI voor alles?</h2>
 <p>Om dezelfde reden dat je in een restaurant geen kok achter de bar zet. Eén agent met één taak is makkelijker te controleren, makkelijker te verbeteren, en als er iets misgaat, weet je precies waar.</p>
-<p>Bij een Nederlands thuisbatterijbedrijf zette ik negen agents op, elk met een eigen taak. Live in ongeveer vier weken. De gebruikelijke eerste reactie aan klanten ging van uren naar ongeveer vijf minuten. Het verhaal daarachter lees je in <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">hoe snel moet je reageren op een klantvraag</a>.</p>
+<p>Bij een Nederlands thuisbatterijbedrijf zette ik een klein team van AI-agents op, elk met een eigen taak. Live in ongeveer vier weken. De gebruikelijke eerste reactie aan klanten ging van uren naar ongeveer vijf minuten. Het verhaal daarachter lees je in <a href="/artikelen/hoe-snel-reageren-op-klantvraag/">hoe snel moet je reageren op een klantvraag</a>.</p>
 
 <h2>Wat agents niet doen</h2>
 <p>Ze nemen je team niet over. In het begin keurt een mens elk concept goed. Agents leren van die correcties, zodat ze steeds beter in de toon van je bedrijf schrijven. Meer daarover in <a href="/artikelen/klantvragen-automatisch-beantwoorden/">klantvragen beantwoorden zonder robottaal</a>.</p>
@@ -363,10 +363,10 @@ ARTICLES_NL = [
 <h3>1. Een simpele afspraak</h3>
 <p>Iedereen die schrijft, krijgt binnen 15 minuten een persoonlijk antwoord. Weet je het antwoord nog niet? Dan eerst een kort bericht dat je ermee bezig bent, en wanneer de klant iets hoort.</p>
 <h3>2. AI die het voorwerk doet</h3>
-<p>Negen AI-agents, elk met een eigen taak. Denk aan de inbox sorteren, een concept-antwoord klaarzetten, of eraan herinneren wie opgevolgd moet worden. Live in ongeveer vier weken. Wat een AI-agent precies is, lees je in <a href="/artikelen/ai-agents-voor-bedrijven/">AI-agents voor bedrijven</a>.</p>
+<p>Een klein team van AI-agents, elk met een eigen taak. Denk aan de inbox sorteren, een concept-antwoord klaarzetten, of eraan herinneren wie opgevolgd moet worden. Live in ongeveer vier weken. Wat een AI-agent precies is, lees je in <a href="/artikelen/ai-agents-voor-bedrijven/">AI-agents voor bedrijven</a>.</p>
 <h3>3. Een mens drukt op verstuur</h3>
 <p>Waar nodig keurt iemand uit het team het concept goed voordat het naar de klant gaat. Zo hoeft niemand bang te zijn dat de AI iets geks zegt.</p>
-<p>Het resultaat: het aandeel klanten dat laat of geen antwoord kreeg, ging van 44,7% naar 21,3%. Eerlijk is eerlijk, er kwamen in die periode ook minder leads binnen. De grootste verandering zat in de gewoontes van het team, niet in de software.</p>
+<p>Het resultaat: de gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten. Eerlijk is eerlijk, er kwamen in die periode ook minder leads binnen. De grootste verandering zat in de gewoontes van het team, niet in de software.</p>
 
 <h2>Hoe snel is snel genoeg?</h2>
 <p>Mijn vuistregels voor een mkb-bedrijf:</p>
@@ -407,7 +407,7 @@ ARTICLES_NL = [
 
 <h2>Wat ik deed: een lerende lus</h2>
 <p>Bij een Nederlands thuisbatterijbedrijf bouwden we iets simpels. Elke keer dat iemand uit het team een concept goedkeurt, aanpast of afwijst, wordt dat een geschreven les. Alle AI-agents lezen die lessen voordat ze het volgende concept schrijven.</p>
-<p>In drie dagen, van 14 tot 16 december 2026, waren dat er 75. Een paar voorbeelden van het soort regels dat erin staat:</p>
+<p>Binnen een paar weken werden tientallen kleine correcties één gedeelde schrijfgids. Een paar voorbeelden van het soort regels dat erin staat:</p>
 <ul>
 <li>Iets directer. Iets Nederlandser. We zijn niet in Amerika.</li>
 <li>Beloof nooit meer dan je zeker weet.</li>

@@ -59,7 +59,7 @@ def mailto(lang, subject=None):
 def person_ld():
     return {
         "@type": "Person", "@id": SITE + "/#andre",
-        "name": "André van Wijngaarden", "jobTitle": "AI consultant",
+        "name": "André van Wijngaarden", "jobTitle": "Business developer & AI consultant",
         "description": "The bridge between technology and people: AI for customer service and sales follow-up for small and medium-sized companies.",
         "knowsLanguage": ["nl", "en", "es"],
         "worksFor": {"@type": "Organization", "name": "Andaluma OÜ", "url": "https://andaluma.com/"},
@@ -202,8 +202,8 @@ def build_home(lang):
 </div></section>
 
 <section class="block sand"><div class="wrap">
-  <h2>{h['pains_title']}</h2>
-  <div class="grid-3">{quotes}</div>
+  <h2>{h['who_title']}</h2>
+  <div class="grid-3 who">{"".join(f'<div class="who-card"><h3>{a}</h3><p>{b}</p></div>' for a, b in h['who'])}</div>
   <p class="after-note">{h['pains_after']}</p>
 </div></section>
 
@@ -221,8 +221,9 @@ def build_home(lang):
 </div></section>
 
 <section class="block sand"><div class="wrap">
-  <h2>{h['control_title']}</h2>
-  <div class="grid-4 ctrls">{control}</div>
+  <h2>{h['triple_title']}</h2>
+  <div class="grid-3 triple">{"".join(f'<div class="tw"><span class="tw-n">{i}</span><h3>{a}</h3><p>{b}</p></div>' for i, (a, b) in enumerate(h['triple'], 1))}</div>
+  <div class="akkoord"><p><strong>{h['akkoord_title']}</strong> {h['akkoord_text']}</p></div>
   {f'<p class="cta-small" style="margin-top:1.75rem">{h["control_case"]}</p>' if h.get("control_case") else ""}
 </div></section>
 
