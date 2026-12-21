@@ -55,11 +55,11 @@ ARTICLES_NL = [
         "desc": "Van chatbotsoftware voor een paar tientjes per maand tot maatwerk van tienduizenden euro's. Drie routes, met eerlijke prijzen en verborgen kosten.",
         "h1": "Wat kost AI voor je klantenservice?",
         "teaser": "Van chatbotsoftware voor een paar tientjes per maand tot maatwerk van tienduizenden euro's. Drie routes, eerlijk naast elkaar.",
-        "short": "Dat hangt af van de route. Standaard chatbotsoftware kost een paar tientjes per maand. Maatwerk laten bouwen kost al snel tienduizenden euro's. Daartussen zit een opzet met bestaande tools en training voor je team: bij mij een vaste prijs van €2.880 tot €4.800.",
+        "short": "Dat hangt af van de route. Standaard chatbotsoftware kost een paar tientjes per maand. Maatwerk laten bouwen kost al snel tienduizenden euro's. Daartussen zit een opzet met bestaande tools en training voor je team: bij mij een vaste projectprijs, met een pilot van twee weken vanaf €1.950.",
         "cta_pkg": "quickscan",
         "related": ["chatbot-of-ai-assistent", "ai-klantenservice-mkb-waar-begin-je"],
         "cta_title": "Wil je weten wat het voor jou kost?",
-        "cta_text": "In een AI Quick Scan van €240 krijg je de 3 nuttigste eerste stappen op papier, met wat ze kosten. Boek je daarna de opzet, dan trek ik de €240 eraf.",
+        "cta_text": "In een AI Quick Scan van €350 krijg je de 3 nuttigste eerste stappen op papier, met wat ze kosten. Boek je daarna de pilot of de opzet, dan trek ik de €350 eraf.",
         "html": """<p>"Wat gaat dit me kosten?"</p>
 <p>Terechte vraag. En het antwoord van de meeste aanbieders is "dat hangt ervan af". Klopt, maar daar heb je weinig aan. Dus hier de drie routes, met bedragen.</p>
 
@@ -73,11 +73,12 @@ ARTICLES_NL = [
 <p><strong>Past bij:</strong> grotere bedrijven met heel specifieke processen en een eigen IT-afdeling.</p>
 
 <h2>Route 3: opzetten met bestaande tools, en je team inwerken</h2>
-<p>Dit is wat ik doe. Ik gebruik bestaande tools, koppel ze aan wat je al hebt, en train je team tot het vanzelf gaat. Met vaste prijzen:</p>
+<p>Dit is wat ik doe. Ik gebruik bestaande tools, koppel ze aan wat je al hebt, en train je team tot het vanzelf gaat. Met vaste projectprijzen:</p>
 <ul>
-<li><strong>AI Quick Scan:</strong> €240, een halve dag. Waar helpt AI jou echt?</li>
-<li><strong>De complete opzet:</strong> €2.880 tot €4.800, verspreid over 6 tot 10 weken.</li>
-<li><strong>Alleen training voor je team:</strong> €480 tot €960.</li>
+<li><strong>AI Quick Scan:</strong> €350. Eén gesprek en een analyse. Waar helpt AI jou echt?</li>
+<li><strong>Pilot van 2 weken:</strong> €1.950, plus €750 als het afgesproken resultaat er is. Eén kanaal, één assistent.</li>
+<li><strong>De complete opzet:</strong> vanaf €4.950, over 6 tot 10 weken, deels op resultaat.</li>
+<li><strong>Alleen training voor je team:</strong> €950.</li>
 </ul>
 <p>Alle prijzen exclusief btw. Daarbovenop komen de abonnementen van de tools zelf. Die bespreken we vooraf, zodat je niet voor verrassingen staat.</p>
 
@@ -199,7 +200,7 @@ ARTICLES_NL = [
         "cta_pkg": "quickscan",
         "related": ["hoe-snel-reageren-op-klantvraag", "ai-agents-voor-bedrijven", "ai-training-medewerkers"],
         "cta_title": "Wil je weten waar jij moet beginnen?",
-        "cta_text": "In een AI Quick Scan van een halve dag kijken we samen naar je klantcontact. Je krijgt de 3 nuttigste eerste stappen op papier, met wat ze kosten en wat je beter kunt overslaan.",
+        "cta_text": "In een AI Quick Scan van €350 kijken we samen naar je klantcontact. Je krijgt de 3 nuttigste eerste stappen op papier, met wat ze kosten en wat je beter kunt overslaan.",
         "html": """<p>"Iedereen zegt dat we iets met AI moeten. Maar wat, en waar begin ik?"</p>
 <p>Die vraag hoor ik bijna in elk eerste gesprek. Vaak gevolgd door: "En ik wil geen groot IT-project."</p>
 <p>Goed nieuws. Dat hoeft ook niet.</p>

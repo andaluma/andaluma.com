@@ -167,7 +167,7 @@ def pkg_cards(lang):
     c = LANGS[lang]
     out = []
     for i, p in enumerate(c["packages"], 1):
-        feat = " featured" if p["key"] == "setup" else ""
+        feat = " featured" if p["key"] == "pilot" else ""
         out.append(f"""<a class="pkg{feat}" style="--accent:{p['accent']}" href="{url(lang, p['key'])}">
   <h3>{p['name']}</h3>
   <p>{p['card']}</p>
@@ -230,7 +230,7 @@ def build_home(lang):
 <section class="block" id="{c['anchor_services']}"><div class="wrap">
   <h2>{h['pkg_title']}</h2>
   <p class="lead" style="margin-bottom:2rem">{h['pkg_lead']}</p>
-  <div class="grid-3">{pkg_cards(lang)}</div>
+  <div class="grid-4">{pkg_cards(lang)}</div>
   <p class="pricing-note">{h['pricing_note']}</p>
   {f'<p class="cta-small" style="margin-top:0.75rem">{h["sector_note"]}</p>' if h.get("sector_note") else ""}
 </div></section>
@@ -261,7 +261,7 @@ def build_home(lang):
         "@type": "ProfessionalService", "name": c["service_name"], "url": SITE + url(lang, "home"),
         "description": h["lead"], "founder": {"@id": SITE + "/#andre"},
         "parentOrganization": {"@type": "Organization", "name": "Andaluma OÜ", "url": "https://andaluma.com/"},
-        "areaServed": ["NL", "BE", "Worldwide (remote)"], "priceRange": "EUR 240 - EUR 4,800",
+        "areaServed": ["NL", "BE", "Worldwide (remote)"], "priceRange": "EUR 350 - EUR 4,950+",
         "email": EMAIL, "availableLanguage": ["nl", "en", "es"],
     }]
     return page(lang, "home", h["title"], h["desc"], body, ld)

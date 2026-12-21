@@ -29,7 +29,7 @@ SECTORS_NL = [
         "faq": [("Werkt dit met ons CRM of offerteprogramma?", "Meestal wel. Ik koppel zoveel mogelijk aan wat je al gebruikt. Kan een koppeling niet, dan zeg ik dat vooraf en zoeken we een eenvoudige tussenweg."),
                 ("Kan AI ook de telefoon opnemen?", "Daar zijn gespecialiseerde tools voor. Ik richt me op mail, WhatsApp en webformulieren, en denk mee als telefonie voor jou belangrijk is."),
                 ("Gaat de AI zelf offertes maken of prijzen noemen?", "Nee, niet zonder je team. De AI zet een concept klaar, iemand van je team controleert prijzen en planning en verstuurt."),
-                ("Hoeveel tijd kost het mijn team?", "Weinig. Een paar gesprekken en wat voorbeelden van klantberichten. Ik werk in halve dagen, zodat het om de planning heen past.")],
+                ("Hoeveel tijd kost het mijn team?", "Weinig. Een paar gesprekken en wat voorbeelden van klantberichten. Ik werk op mijn eigen planning. Alleen de afspraken met jou en je team staan vast.")],
         "cta_pkg": "setup",
     },
 ]

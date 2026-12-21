@@ -5,13 +5,15 @@ FAQ_SOFTWARE = ("Hebben we nieuwe software nodig?",
 FAQ_DATA = ("Zijn onze klantgegevens veilig?",
             "Ik leg in gewone taal uit waar je gegevens heen gaan en welke tools ermee werken. We kijken samen welke informatie de AI echt nodig heeft, en de rest blijft erbuiten. Je team keurt berichten goed voordat ze naar klanten gaan.")
 FAQ_TIME = ("Hoeveel tijd kost het mijn team?",
-            "Weinig. Een paar gesprekken en wat voorbeelden van klantberichten. Ik plan in halve dagen, zodat het om je werk heen past.")
+            "Weinig. Een paar gesprekken en wat voorbeelden van klantberichten. De vaste momenten plannen we samen. De rest doe ik op mijn eigen planning, zodat jij en je team gewoon door kunnen werken.")
+FAQ_HOURS = ("Hoeveel uur werk je aan mijn project?",
+             "Dat ligt niet vast, en dat hoeft ook niet. Je betaalt een vaste projectprijs, niet voor uren. Ik werk op mijn eigen planning. Vaste momenten zijn alleen de afspraken met jou en je team: de start, korte check-ins, de training en de afronding.")
 FAQ_DEV = ("Ben je een programmeur?",
            "Nee, en dat is juist het punt. Ik kom uit de service en de verkoop. Ik zet AI op met bestaande tools en vertaal het naar hoe jouw team werkt. Als er echt een ontwikkelaar nodig is, zeg ik dat eerlijk.")
 
 NL = {
     "base": "/",
-    "slugs": {"quickscan": "diensten/ai-quick-scan", "audit": "diensten/klantcontact-audit", "setup": "diensten/ai-klantenservice-opzetten",
+    "slugs": {"quickscan": "diensten/ai-quick-scan", "pilot": "diensten/ai-pilot", "audit": "diensten/klantcontact-audit", "setup": "diensten/ai-klantenservice-opzetten",
               "training": "diensten/ai-training-team", "articles": "artikelen", "about": "over-mij", "cases": "cases"},
     "brand_sub": "onderdeel van",
     "service_name": "André van Wijngaarden · AI voor klantenservice en lead-opvolging",
@@ -49,7 +51,7 @@ NL = {
         "lead": "Ik help mkb-bedrijven om klanten sneller te antwoorden en elke lead op te volgen. Met AI die klinkt als je eigen team, en een team dat er echt mee kan werken.",
         "cta2": "Bekijk de diensten",
         "cta_note": "30 minuten, gratis. In het Nederlands, Engels of Spaans.",
-        "cta_small": "Liever eerst klein beginnen? <a href=\"/diensten/ai-quick-scan/\">AI Quick Scan, €240 →</a>",
+        "cta_small": "Liever eerst klein beginnen? <a href=\"/diensten/ai-quick-scan/\">AI Quick Scan, €350 →</a>",
         "proof_label": "Eerste antwoord aan klanten",
         "proof_big": "uren <span>→</span> ±5 min",
         "proof_text": "Bij een Nederlands thuisbatterijbedrijf, live in ongeveer vier weken.",
@@ -99,8 +101,8 @@ NL = {
                     ("Helder over je gegevens", "Ik leg in gewone taal uit waar je klantgegevens heen gaan, en wat de AI wel en niet ziet.")],
         "pkg_eyebrow": "Diensten",
         "pkg_title": "Begin klein, of pak het in één keer aan",
-        "pkg_lead": "Vaste prijzen, in halve dagen, op afstand. Je weet vooraf waar je aan toe bent.",
-        "pricing_note": "Alle prijzen zijn vaste prijzen, exclusief btw. Ik werk in halve dagen, op afstand, in korte projecten. De kennismaking is altijd gratis.",
+        "pkg_lead": "Vaste projectprijzen, op afstand. Je weet vooraf wat het kost en wat je krijgt.",
+        "pricing_note": "Vaste projectprijzen, exclusief btw. Ik werk op mijn eigen planning. Vaste momenten zijn alleen de afspraken met jou en je team: de start, korte check-ins, de training en de afronding. De kennismaking is altijd gratis.",
         "sector_note": "Installatiebedrijf? <a href=\"/ai-voor-installatiebedrijven/\">Zo werkt het voor zonnepanelen, warmtepompen en thuisbatterijen →</a>",
         "about_eyebrow": "Over mij",
         "about_title": "Geen programmeur. Wel een mensenmens.",
@@ -117,31 +119,59 @@ NL = {
     },
 
     "packages": [
-        {"key": "quickscan", "accent": "var(--amber)", "price": "€240", "price_from": 240, "price_to": 240,
-         "time": "1 halve dag", "time_long": "1 halve dag",
+        {"key": "quickscan", "accent": "var(--amber)", "price": "€350", "price_from": 350, "price_to": 350,
+         "time": "1 gesprek + advies", "time_long": "Eén gesprek van 60 minuten, daarna schriftelijk advies",
          "name": "AI Quick Scan voor klantcontact",
-         "card": "Een halve dag om te ontdekken waar AI je klantenservice en opvolging echt helpt.",
-         "title": "AI Quick Scan voor klantcontact | vaste prijs €240",
-         "desc": "In een halve dag weet je waar AI je klantenservice en opvolging echt helpt, en wat je beter kunt laten. Helder advies in gewone taal.",
+         "card": "Eén gesprek en een analyse van je klantberichten. Daarna weet je waar AI je echt helpt.",
+         "title": "AI Quick Scan voor klantcontact | vaste prijs €350",
+         "desc": "Eén gesprek en een analyse van je klantberichten, en je weet waar AI je klantenservice en opvolging echt helpt. Helder advies in gewone taal.",
          "h1": "AI Quick Scan voor klantcontact",
-         "lead": "In een halve dag weet je waar AI je klantenservice en opvolging echt helpt. En wat je beter kunt laten.",
+         "lead": "Eén gesprek en een analyse van je klantberichten. Daarna weet je waar AI je klantenservice en opvolging echt helpt, en wat je beter kunt laten.",
          "for_title": "Voor ondernemers die willen weten waar ze moeten beginnen",
          "quotes": ["Iedereen zegt dat we iets met AI moeten. Maar wat, en waar begin ik?",
                     "Ik ben bang dat het veel kost en dat niemand het gebruikt.",
                     "Ik heb iemand nodig die het in normale taal uitlegt."],
-         "includes": ["Een videosessie van 2 uur. We kijken samen hoe klantvragen en leads nu binnenkomen.",
-                      "Een snelle check van 10 tot 20 recente klantberichten en hoe snel daarop gereageerd is.",
+         "includes": ["Een videogesprek van 60 minuten. We kijken samen hoe klantvragen en leads nu binnenkomen.",
+                      "Een analyse van 10 tot 20 recente klantberichten en hoe snel daarop gereageerd is.",
                       "Een korte samenvatting op papier: de 3 nuttigste eerste stappen, wat ze kosten, en wat je beter kunt overslaan."],
          "how": [("Gratis kennismaking", "30 minuten om te kijken of de scan bij je past."),
-                 ("Videosessie van 2 uur", "Je laat zien hoe het nu gaat. Ik stel vooral vragen."),
-                 ("Samenvatting", "Je krijgt het advies op papier, in gewone taal.")],
-         "outcome": "Een helder antwoord op de vraag ‘waar beginnen we?’. En een eerlijk ja of nee op de vraag of een groter project zin heeft.",
-         "notes": ["Boek je binnen 30 dagen de complete opzet? Dan trek ik de €240 daarvan af."],
+                 ("Videogesprek van 60 minuten", "Je laat zien hoe het nu gaat. Ik stel vooral vragen."),
+                 ("Analyse en advies", "Ik bekijk je berichten op mijn eigen planning en zet het advies op papier, in gewone taal.")],
+         "outcome": "Een helder antwoord op de vraag ‘waar beginnen we?’. En een eerlijk ja of nee op de vraag of een pilot of groter project zin heeft.",
+         "notes": ["Boek je binnen 30 dagen de pilot of de complete opzet? Dan trek ik de €350 daarvan af."],
          "faq": [FAQ_TIME, FAQ_SOFTWARE, FAQ_DATA,
                  ("Wat als de uitkomst is dat AI niets voor ons is?", "Dan hoor je dat ook. Soms is een betere werkafspraak of een simpele sjabloon al genoeg. Dat staat dan gewoon in het advies.")]},
 
-        {"key": "setup", "accent": "var(--coral)", "price": "€2.880–4.800", "price_from": 2880, "price_to": 4800,
-         "time": "6–10 weken", "time_long": "12 tot 20 halve dagen, over 6 tot 10 weken",
+        {"key": "pilot", "accent": "var(--teal)", "price": "€1.950 + €750", "price_from": 1950, "price_to": 2700,
+         "time": "2 weken", "time_long": "2 weken, met vaste afspraakmomenten",
+         "name": "AI-pilot van 2 weken",
+         "card": "Eén kanaal, één assistent, twee weken. De €750 betaal je alleen als het afgesproken resultaat er is.",
+         "title": "AI-pilot van 2 weken voor je klantenservice | deels op resultaat",
+         "desc": "Test AI twee weken op één kanaal, zoals je inbox of WhatsApp, in de toon van je team en met een akkoordknop. Vaste prijs, deels op resultaat.",
+         "h1": "AI-pilot van 2 weken, deels op resultaat",
+         "lead": "Eén kanaal, één assistent, twee weken. Je ziet in je eigen bedrijf wat AI doet, voordat je aan iets groters begint. En een deel van de prijs hangt af van het resultaat.",
+         "for_title": "Voor ondernemers die het eerst willen zien werken",
+         "quotes": ["Ik wil het eerst zien werken voordat ik er echt in investeer.",
+                    "Mijn inbox loopt over, maar een groot IT-project zie ik niet zitten.",
+                    "Als het niets oplevert, wil ik er ook niet de volle prijs voor betalen."],
+         "includes": ["Eerst een nulmeting op één kanaal, je inbox of WhatsApp: hoe snel reageer je nu, en wat blijft er liggen.",
+                      "Vooraf leggen we samen op papier vast wat het doel is. Bijvoorbeeld een kortere eerste reactietijd, of offertes die binnen een paar dagen opgevolgd worden.",
+                      "Een assistent die antwoorden voorbereidt in de toon van je team, met eigen schrijfregels.",
+                      "Een akkoordknop: je team leest mee en beslist wat er verstuurd wordt.",
+                      "Een korte training voor je team, en een eindmeting met een eerlijk advies over de volgende stap."],
+         "how": [("Start", "Een kick-off met jou en je team. We leggen de nulmeting en het doel vast."),
+                 ("Twee weken live", "De assistent draait mee, je team keurt goed. Twee korte check-ins en een training voor je team."),
+                 ("Afronding", "We meten het verschil en bespreken wat je ermee wilt.")],
+         "outcome": "Na twee weken weet je zwart op wit wat AI doet op één kanaal in je eigen bedrijf. Is het afgesproken resultaat er, dan betaal je de resultaatvergoeding. Is het er niet, dan niet.",
+         "notes": ["Vaste prijs €1.950. Wordt het afgesproken resultaat gehaald, dan komt er €750 bij. Het resultaat meten we alleen op wat ik zelf kan beïnvloeden, zoals de eerste reactietijd op het pilotkanaal.",
+                   "Betaling: de helft bij de start, de helft bij de afronding. De resultaatvergoeding 30 dagen na de afronding.",
+                   "Kies je daarna voor de complete opzet? Dan trek ik de €1.950 daarvan af."],
+         "faq": [FAQ_HOURS,
+                 ("Wat als het doel niet gehaald wordt?", "Dan betaal je alleen de vaste prijs, en krijg je een eerlijk advies over wat wel en niet werkte."),
+                 FAQ_SOFTWARE, FAQ_DATA]},
+
+        {"key": "setup", "accent": "var(--coral)", "price": "vanaf €4.950", "price_from": 4950, "price_to": 4950,
+         "time": "6–10 weken", "time_long": "6 tot 10 weken, met vaste afspraakmomenten",
          "name": "AI voor klantenservice en lead-opvolging",
          "card": "De complete opzet: AI-agents die antwoorden voorbereiden en leads opvolgen, en een team dat ermee werkt.",
          "title": "AI klantenservice en lead-opvolging laten opzetten",
@@ -162,15 +192,16 @@ NL = {
                  ("Live, met goedkeuring", "De agents draaien mee. Je team keurt alles goed en corrigeert. Tweede mijlpaal."),
                  ("Overdracht en training", "Je team werkt er zelf mee. We meten het verschil. Derde mijlpaal.")],
          "outcome": "Snellere eerste reacties, minder vergeten leads, en een team dat het systeem zelf gebruikt. Bij een Nederlands thuisbatterijbedrijf ging de gebruikelijke eerste reactie van uren naar ongeveer vijf minuten.",
-         "notes": ["Betaling in 3 mijlpalen. Een deel van de vergoeding kan afhangen van een afgesproken, meetbaar resultaat, zoals de eerste reactietijd. Dat bespreken we per klant.",
-                   "Nazorg (optioneel): 2 halve dagen per maand voor check-ins, de stem bijschaven en kleine aanpassingen. €480 per maand, maandelijks opzegbaar, maximaal 3 maanden."],
+         "notes": ["Vaste projectprijs vanaf €4.950, afhankelijk van het aantal kanalen en koppelingen. Een deel hangt af van een afgesproken, meetbaar resultaat, zoals de eerste reactietijd. Dat leggen we vooraf op papier vast.",
+                   "Betaling in 3 mijlpalen. Deed je eerst de pilot? Dan trek ik de €1.950 ervan af.",
+                   "Nazorg (optioneel): één check-in per maand, de stem bijschaven en kleine aanpassingen. €450 per maand, maandelijks opzegbaar."],
          "faq": [("Is dit een chatbot?", "Nee. Een chatbot praat zelf met je klant. Wat ik opzet, werkt achter de schermen: de AI bereidt antwoorden voor en herinnert je aan opvolging, je team verstuurt. Je klant praat dus gewoon met jullie. Meer over het verschil lees je in het artikel <a href=\"/artikelen/chatbot-of-ai-assistent/\">chatbot of AI-assistent</a>."),
                  ("Wat als de AI iets verkeerds zegt?", "Daarom keurt je team in het begin alles goed. Elke correctie wordt een les die de agents de volgende keer meenemen. Pas als je team het vertrouwt, gaat er meer vanzelf."),
                  FAQ_SOFTWARE, FAQ_DATA, FAQ_DEV,
-                 ("Waarom halve dagen?", "Zo past het om je werk heen, en blijft er tijd om te testen tussen de sessies. Het houdt projecten ook kort.")]},
+                 FAQ_HOURS]},
 
-        {"key": "training", "accent": "var(--berry)", "price": "€480–960", "price_from": 480, "price_to": 960,
-         "time": "2–4 halve dagen", "time_long": "2 tot 4 halve dagen",
+        {"key": "training", "accent": "var(--berry)", "price": "€950", "price_from": 950, "price_to": 950,
+         "time": "workshop + vervolg", "time_long": "Een workshop en een vervolgsessie na 2 weken",
          "name": "AI-training voor je team",
          "card": "Een praktische workshop op het echte werk van je team. Ook voor teams die niet technisch zijn.",
          "title": "AI-training voor je team, praktisch en in gewone taal",
@@ -202,7 +233,7 @@ NL = {
         "lead": "Veel AI is slim op papier, maar voelt koud voor klanten. Of het wordt zo uitgelegd dat niemand in het team het snapt. Daar kom ik in beeld.",
         "html": """<figure class="side-photo"><img src="/img/andre-island.jpg" width="566" height="710" alt="André op een heuvel boven de zee" loading="lazy" /><figcaption>Ergens onderweg, met de familie.</figcaption></figure>
 <p>Ik ben André van Wijngaarden. Ik help mkb-bedrijven met AI voor klantenservice en lead-opvolging. Vaak zijn dat teams die heel goed zijn in hun vak, maar niet zo technisch.</p>
-<p>Ik kijk waar klanten wachten en waar leads afkoelen. Ik zet AI op die antwoorden voorbereidt en herinnert wie opgevolgd moet worden. Ik koppel het aan de tools die je al gebruikt, en ik train je team in gewone taal tot het soepel loopt. Korte projecten van een paar maanden, in halve dagen, zodat het om je bedrijf heen past.</p>
+<p>Ik kijk waar klanten wachten en waar leads afkoelen. Ik zet AI op die antwoorden voorbereidt en herinnert wie opgevolgd moet worden. Ik koppel het aan de tools die je al gebruikt, en ik train je team in gewone taal tot het soepel loopt. Korte projecten met een vaste prijs, die om je bedrijf heen passen.</p>
 <h2>Waarom de horeca ertoe doet</h2>
 <p>Mijn achtergrond is de horeca. Elk team waarmee ik werkte, leerde ik uitstekende service geven: warm en ontspannen, nooit stijf. Zo groeide de omzet.</p>
 <p>Diezelfde houding breng ik nu naar AI. Een goed antwoord is niet alleen correct. Het klinkt als iemand die je wil helpen. Dat geldt voor je team, en dus ook voor de AI die met je team meeschrijft.</p>
@@ -221,7 +252,7 @@ NL = {
 <p><strong>Goed advies maakt de eerste stap lichter, niet zwaarder.</strong> Daarom begin ik altijd klein.</p>
 <p>Tools instellen en prompts schrijven wordt elk jaar makkelijker. Wat niet makkelijk wordt: een bedrijf binnenlopen, snappen waarom klanten twijfelen, de marge bewaken, en een echt team helpen rustiger en slimmer te werken. Dat is het deel dat ik het leukst vind.</p>
 <h2>Hoe ik werk</h2>
-<p>In halve dagen, op afstand, nooit fulltime. Korte projecten met een vaste prijs. Gewone taal. En ik ben geen programmeur. Ik werk met bestaande tools als Claude, Grok en Cloudflare, en als er echt een ontwikkelaar nodig is, zeg ik dat.</p>
+<p>Op afstand, op mijn eigen planning, nooit fulltime. Korte projecten met een vaste prijs, deels op resultaat. Gewone taal. En ik ben geen programmeur. Ik werk met bestaande tools als Claude, Grok en Cloudflare, en als er echt een ontwikkelaar nodig is, zeg ik dat.</p>
 <p>Ik spreek Nederlands als moedertaal, en Engels en Spaans vloeiend.</p>
 <p>Naast het AI-werk denk ik graag mee over het bedrijf zelf: het aanbod, de klantreis, partners en nieuwe manieren om klanten te winnen.</p>
 <p>Ik werk vanuit <a href="https://andaluma.com">Andaluma</a>, de familieholding van Daniella en mij. Zij is grafisch en redactioneel ontwerper. Soms vraagt een project om ons allebei.</p>""",

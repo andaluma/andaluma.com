@@ -5,13 +5,15 @@ FAQ_SOFTWARE = ("Do we need new software?",
 FAQ_DATA = ("Is our customer data safe?",
             "I explain in plain language where your data goes and which tools touch it. We decide together what the AI actually needs, and the rest stays out. Your team approves messages before they reach customers.")
 FAQ_TIME = ("How much time does my team need?",
-            "Not much. A few conversations and some examples of customer messages. I plan in half days, so it fits around your work.")
+            "Not much. A few conversations and some examples of customer messages. We plan the fixed moments together. The rest I do on my own schedule, so you and your team can keep working.")
+FAQ_HOURS = ("How many hours will you work on my project?",
+             "That isn't fixed, and it doesn't need to be. You pay a fixed project price, not for hours. I work on my own schedule. The only fixed moments are the meetings with you and your team: the kick-off, short check-ins, the training and the wrap-up.")
 FAQ_DEV = ("Are you a developer?",
            "No, and that's the point. I come from service and sales. I set up AI with existing tools and translate it to how your team works. If you really need a developer, I'll tell you.")
 
 EN = {
     "base": "/en/",
-    "slugs": {"quickscan": "services/ai-quick-scan", "audit": "services/customer-response-audit", "setup": "services/ai-customer-service-setup",
+    "slugs": {"quickscan": "services/ai-quick-scan", "pilot": "services/ai-pilot", "audit": "services/customer-response-audit", "setup": "services/ai-customer-service-setup",
               "training": "services/ai-team-training", "articles": "articles", "about": "about", "cases": "cases"},
     "brand_sub": "part of",
     "service_name": "André van Wijngaarden · AI for customer service and lead follow-up",
@@ -49,7 +51,7 @@ EN = {
         "lead": "I help small and medium-sized companies answer customers faster and follow up on every lead. With AI that sounds like your own team, and a team that knows how to use it.",
         "cta2": "See the services",
         "cta_note": "30 minutes, free. In English, Dutch or Spanish.",
-        "cta_small": "Rather start small? <a href=\"/en/services/ai-quick-scan/\">AI Quick Scan, €240 →</a>",
+        "cta_small": "Rather start small? <a href=\"/en/services/ai-quick-scan/\">AI Quick Scan, €350 →</a>",
         "proof_label": "First reply to customers",
         "proof_big": "hours <span>→</span> ~5 min",
         "proof_text": "At a Dutch home battery company, live in about four weeks.",
@@ -99,8 +101,8 @@ EN = {
                     ("Clear about your data", "I explain in plain language where your customer data goes, and what the AI does and doesn't see.")],
         "pkg_eyebrow": "Services",
         "pkg_title": "Start small, or do it all at once",
-        "pkg_lead": "Fixed prices, in half days, remote. You know what you're getting before you start.",
-        "pricing_note": "All prices are fixed, excluding VAT. I work in half days, remote, in short projects. The intro call is always free.",
+        "pkg_lead": "Fixed project prices, remote. You know what it costs and what you get before you start.",
+        "pricing_note": "Fixed project prices, excluding VAT. I work on my own schedule. The only fixed moments are the meetings with you and your team: the kick-off, short check-ins, the training and the wrap-up. The intro call is always free.",
         "about_eyebrow": "About me",
         "about_title": "Not a programmer. A people person.",
         "about": ["I come from hospitality. There I trained teams in excellent service: warm and relaxed, never stiff. That's how we grew sales.",
@@ -116,31 +118,59 @@ EN = {
     },
 
     "packages": [
-        {"key": "quickscan", "accent": "var(--amber)", "price": "€240", "price_from": 240, "price_to": 240,
-         "time": "1 half day", "time_long": "1 half day",
+        {"key": "quickscan", "accent": "var(--amber)", "price": "€350", "price_from": 350, "price_to": 350,
+         "time": "1 call + advice", "time_long": "One 60-minute call, then written advice",
          "name": "AI Quick Scan for customer contact",
-         "card": "Half a day to find out where AI really helps your customer service and follow-up.",
-         "title": "AI Quick Scan for customer contact | fixed price €240",
-         "desc": "In half a day you'll know where AI really helps your customer service and follow-up, and what to skip. Clear advice in plain language.",
+         "card": "One call and an analysis of your customer messages. Then you know where AI really helps.",
+         "title": "AI Quick Scan for customer contact | fixed price €350",
+         "desc": "One call and an analysis of your customer messages, and you'll know where AI really helps your customer service and follow-up. Clear advice in plain language.",
          "h1": "AI Quick Scan for customer contact",
-         "lead": "In half a day you'll know where AI really helps your customer service and follow-up. And what to skip.",
+         "lead": "One call and an analysis of your customer messages. Then you'll know where AI really helps your customer service and follow-up, and what to skip.",
          "for_title": "For owners who want to know where to start",
          "quotes": ["Everyone says we should do something with AI. But what, and where do I start?",
                     "I'm afraid it will cost a lot and nobody will use it.",
                     "I need someone who can explain it in normal language."],
-         "includes": ["A 2-hour video session. We look at how customer questions and leads come in today.",
-                      "A quick check of 10 to 20 recent customer messages and how fast they were answered.",
+         "includes": ["A 60-minute video call. We look at how customer questions and leads come in today.",
+                      "An analysis of 10 to 20 recent customer messages and how fast they were answered.",
                       "A short written summary: the 3 most useful first steps, what they cost, and what to skip."],
          "how": [("Free intro call", "30 minutes to see if the scan fits."),
-                 ("2-hour video session", "You show me how it works today. I mostly ask questions."),
-                 ("Summary", "You get the advice in writing, in plain language.")],
-         "outcome": "A clear answer to “where do we start?”. And an honest yes or no on whether a bigger project makes sense.",
-         "notes": ["Book the full set-up within 30 days and the €240 comes off the price."],
+                 ("60-minute video call", "You show me how it works today. I mostly ask questions."),
+                 ("Analysis and advice", "I go through your messages on my own schedule and put the advice in writing, in plain language.")],
+         "outcome": "A clear answer to “where do we start?”. And an honest yes or no on whether a pilot or bigger project makes sense.",
+         "notes": ["Book the pilot or the full set-up within 30 days and the €350 comes off the price."],
          "faq": [FAQ_TIME, FAQ_SOFTWARE, FAQ_DATA,
                  ("What if AI turns out not to be for us?", "Then you'll hear that too. Sometimes a better team agreement or a simple template is enough. If so, that's what the advice says.")]},
 
-        {"key": "setup", "accent": "var(--coral)", "price": "€2,880–4,800", "price_from": 2880, "price_to": 4800,
-         "time": "6–10 weeks", "time_long": "12 to 20 half days, over 6 to 10 weeks",
+        {"key": "pilot", "accent": "var(--teal)", "price": "€1,950 + €750", "price_from": 1950, "price_to": 2700,
+         "time": "2 weeks", "time_long": "2 weeks, with fixed meeting moments",
+         "name": "2-week AI pilot",
+         "card": "One channel, one assistant, two weeks. You only pay the €750 if the agreed result is reached.",
+         "title": "2-week AI pilot for your customer service | partly result-based",
+         "desc": "Test AI for two weeks on one channel, like your inbox or WhatsApp, in your team's voice and with an approve button. Fixed price, partly result-based.",
+         "h1": "A 2-week AI pilot, partly result-based",
+         "lead": "One channel, one assistant, two weeks. You see what AI does in your own business before you start anything bigger. And part of the price depends on the result.",
+         "for_title": "For owners who want to see it work first",
+         "quotes": ["I want to see it work before I really invest in it.",
+                    "My inbox is overflowing, but I don't want a big IT project.",
+                    "If it doesn't deliver, I don't want to pay the full price."],
+         "includes": ["First a baseline on one channel, your inbox or WhatsApp: how fast you reply today, and what gets left behind.",
+                      "Before we start, we put the goal in writing together. For example a shorter first reply time, or quotes followed up within a few days.",
+                      "An assistant that drafts replies in your team's voice, with its own writing rules.",
+                      "An approve button: your team reads along and decides what gets sent.",
+                      "A short training for your team, and a final measurement with honest advice on the next step."],
+         "how": [("Start", "A kick-off with you and your team. We set the baseline and the goal."),
+                 ("Two weeks live", "The assistant runs alongside your team, who approve. Two short check-ins and a training for your team."),
+                 ("Wrap-up", "We measure the difference and talk about what you want to do with it.")],
+         "outcome": "After two weeks you know, in black and white, what AI does on one channel in your own business. If the agreed result is there, you pay the result fee. If not, you don't.",
+         "notes": ["Fixed price €1,950. If the agreed result is reached, €750 is added. We only measure results I can influence myself, like the first reply time on the pilot channel.",
+                   "Payment: half at the start, half at the wrap-up. The result fee 30 days after the wrap-up.",
+                   "Go for the full set-up afterwards? Then the €1,950 comes off the price."],
+         "faq": [FAQ_HOURS,
+                 ("What if the goal isn't reached?", "Then you only pay the fixed price, and you get honest advice on what did and didn't work."),
+                 FAQ_SOFTWARE, FAQ_DATA]},
+
+        {"key": "setup", "accent": "var(--coral)", "price": "from €4,950", "price_from": 4950, "price_to": 4950,
+         "time": "6–10 weeks", "time_long": "6 to 10 weeks, with fixed meeting moments",
          "name": "AI customer service and follow-up set-up",
          "card": "The full set-up: AI agents that draft replies and follow up on leads, and a team that uses them.",
          "title": "AI customer service and lead follow-up, set up for you",
@@ -161,15 +191,16 @@ EN = {
                  ("Live, with approval", "The agents run alongside your team, who approve and correct. Second milestone."),
                  ("Handover and training", "Your team runs it. We measure the difference. Third milestone.")],
          "outcome": "Faster first replies, fewer forgotten leads, and a team that uses the system on its own. At a Dutch home battery company the typical first reply went from hours to about five minutes.",
-         "notes": ["Paid in 3 milestones. Part of the fee can be linked to an agreed, measurable result, like first reply time. We discuss that per client.",
-                   "Aftercare (optional): 2 half days a month for check-ins, tuning the voice and small changes. €480 a month, cancel monthly, 3 months at most."],
+         "notes": ["Fixed project price from €4,950, depending on the number of channels and connections. Part of it depends on an agreed, measurable result, like first reply time. We put that in writing before we start.",
+                   "Paid in 3 milestones. Did the pilot first? Then the €1,950 comes off.",
+                   "Aftercare (optional): one check-in a month, tuning the voice and small changes. €450 a month, cancel monthly."],
          "faq": [("Is this a chatbot?", "No. A chatbot talks to your customer by itself. What I set up works behind the scenes: the AI prepares replies and reminds you to follow up, and your team sends them. So your customers simply talk to you."),
                  ("What if the AI says something wrong?", "That's why your team approves everything at the start. Every correction becomes a lesson the agents use next time. Only when you trust it does more run on its own."),
                  FAQ_SOFTWARE, FAQ_DATA, FAQ_DEV,
-                 ("Why half days?", "It fits around your work, and leaves time to test between sessions. It also keeps projects short.")]},
+                 FAQ_HOURS]},
 
-        {"key": "training", "accent": "var(--berry)", "price": "€480–960", "price_from": 480, "price_to": 960,
-         "time": "2–4 half days", "time_long": "2 to 4 half days",
+        {"key": "training", "accent": "var(--berry)", "price": "€950", "price_from": 950, "price_to": 950,
+         "time": "workshop + follow-up", "time_long": "A workshop and a follow-up session after 2 weeks",
          "name": "AI training for your team",
          "card": "A practical workshop on your team's own work. Also for teams that aren't technical.",
          "title": "AI training for your team, practical and in plain language",
@@ -201,7 +232,7 @@ EN = {
         "lead": "A lot of AI is clever on paper but feels cold to customers. Or it gets explained in a way nobody on the team understands. That's where I come in.",
         "html": """<figure class="side-photo"><img src="/img/andre-island.jpg" width="566" height="710" alt="André on a hill above the sea" loading="lazy" /><figcaption>Somewhere on the road, with the family.</figcaption></figure>
 <p>I'm André van Wijngaarden. I help small and medium-sized companies with AI for customer service and sales follow-up. Often these are teams that are great at their work, but not very technical.</p>
-<p>I look at where customers wait and where leads go cold. I set up AI that drafts replies and reminds people who to follow up with. I connect it to the tools you already use, and I train your team in plain language until it runs smoothly. Short projects of a few months, in half days, so it fits around your business.</p>
+<p>I look at where customers wait and where leads go cold. I set up AI that drafts replies and reminds people who to follow up with. I connect it to the tools you already use, and I train your team in plain language until it runs smoothly. Short projects at a fixed price, that fit around your business.</p>
 <h2>Why hospitality matters</h2>
 <p>My background is hospitality. Every team I worked with, I trained in service that is excellent but warm and relaxed. Never stiff. That's how we grew sales.</p>
 <p>I bring the same attitude to AI. A good reply isn't just correct. It sounds like someone who wants to help. That goes for your team, and so for the AI that writes alongside them.</p>
@@ -220,7 +251,7 @@ EN = {
 <p><strong>Good advice makes the first step lighter, not heavier.</strong> That's why I always start small.</p>
 <p>Setting up tools and writing prompts gets easier every year. What won't get easy: walking into a business, understanding why customers hesitate, protecting the margin, and helping a real team work calmer and smarter. That's the part I enjoy most.</p>
 <h2>How I work</h2>
-<p>In half days, remote, never full-time. Short projects at a fixed price. Plain language. And I'm not a programmer. I work with existing tools like Claude, Grok and Cloudflare, and if you really need a developer, I'll say so.</p>
+<p>Remote, on my own schedule, never full-time. Short projects at a fixed price, partly result-based. Plain language. And I'm not a programmer. I work with existing tools like Claude, Grok and Cloudflare, and if you really need a developer, I'll say so.</p>
 <p>Native Dutch, fluent in English and Spanish.</p>
 <p>Next to the AI work, I enjoy thinking along on the business itself: the offer, the customer journey, partners and new ways to win customers.</p>
 <p>I work from <a href="https://andaluma.com">Andaluma</a>, the family holding of Daniella and me. She's a graphic and editorial designer. Sometimes a project needs both of us.</p>""",
