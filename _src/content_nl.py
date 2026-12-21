@@ -28,7 +28,7 @@ NL = {
               "text": "Vertel het me in een kennismaking van 30 minuten. Altijd gratis, en je zit nergens aan vast."},
     "labels": {"price": "Prijs", "time": "Tijd", "where": "Waar", "where_v": "Op afstand, via video",
                "langs": "Taal", "langs_v": "Nederlands, Engels of Spaans",
-               "vat": "Vaste prijs, exclusief btw. De kennismaking vooraf is altijd gratis.",
+               "vat": "Vaste prijs, exclusief btw. De kennismaking vooraf is altijd gratis. <a href=\"/voorwaarden/\">Voorwaarden</a>.",
                "for": "Voor wie", "get": "Wat je krijgt", "how": "Hoe het gaat", "outcome": "Wat het oplevert",
                "faq": "Veelgestelde vragen"},
 
@@ -102,7 +102,7 @@ NL = {
         "pkg_eyebrow": "Diensten",
         "pkg_title": "Begin klein, of pak het in één keer aan",
         "pkg_lead": "Vaste projectprijzen, op afstand. Je weet vooraf wat het kost en wat je krijgt.",
-        "pricing_note": "Vaste projectprijzen, exclusief btw. Ik werk op mijn eigen planning. Vaste momenten zijn alleen de afspraken met jou en je team: de start, korte check-ins, de training en de afronding. De kennismaking is altijd gratis.",
+        "pricing_note": "Vaste projectprijzen, exclusief btw. Ik werk op mijn eigen planning. Vaste momenten zijn alleen de afspraken met jou en je team: de start, korte check-ins, de training en de afronding. De kennismaking is altijd gratis. <a href=\"/voorwaarden/\">Lees de voorwaarden in gewone taal</a>.",
         "sector_note": "Installatiebedrijf? <a href=\"/ai-voor-installatiebedrijven/\">Zo werkt het voor zonnepanelen, warmtepompen en thuisbatterijen →</a>",
         "about_eyebrow": "Over mij",
         "about_title": "Geen programmeur. Wel een mensenmens.",

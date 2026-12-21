@@ -14,6 +14,11 @@ from html import escape
 sys.path.insert(0, os.path.dirname(__file__))
 from content_nl import NL
 from content_en import EN
+from terms import TERMS_NL, TERMS_EN
+NL["terms"] = TERMS_NL
+EN["terms"] = TERMS_EN
+NL["slugs"]["terms"] = "voorwaarden"
+EN["slugs"]["terms"] = "terms"
 from articles_nl import ARTICLES_NL
 from articles_en import ARTICLES_EN
 
@@ -141,6 +146,7 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None, noindex=F
     <li><a href="{url(lang, 'cases')}">{c['nav']['cases']}</a></li>
     {f'<li><a href="{url(lang, "articles")}">{c["nav"]["articles"]}</a></li>' if "articles" in c["slugs"] else ""}
     <li><a href="{url(lang, 'about')}">{c['nav']['about']}</a></li>
+    <li><a href="{url(lang, 'terms')}">{c['terms']['eyebrow']}</a></li>
     <li><a href="https://andaluma.com">{c['footer']['holding']}</a></li>
     <li><a href="{LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a></li>
     <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
@@ -607,7 +613,7 @@ def main():
         written.append(write(url(lang, "home"), build_home(lang)))
         for p in c["packages"]:
             written.append(write(url(lang, p["key"]), build_package(lang, p)))
-        for key in ("about", "cases"):
+        for key in ("about", "cases", "terms"):
             written.append(write(url(lang, key), build_prose(lang, key)))
         for cs in PRAKTIJK.get(lang, []):
             written.append(write(case_url(lang, cs), build_case(lang, cs)))

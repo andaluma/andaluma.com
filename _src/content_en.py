@@ -28,7 +28,7 @@ EN = {
               "text": "Tell me in a 30-minute intro call. Always free, and you're not committing to anything."},
     "labels": {"price": "Price", "time": "Time", "where": "Where", "where_v": "Remote, by video",
                "langs": "Language", "langs_v": "English, Dutch or Spanish",
-               "vat": "Fixed price, excluding VAT. The intro call before is always free.",
+               "vat": "Fixed price, excluding VAT. The intro call before is always free. <a href=\"/en/terms/\">Terms</a>.",
                "for": "Who it's for", "get": "What you get", "how": "How it goes", "outcome": "What you end up with",
                "faq": "Questions people ask"},
 
@@ -102,7 +102,7 @@ EN = {
         "pkg_eyebrow": "Services",
         "pkg_title": "Start small, or do it all at once",
         "pkg_lead": "Fixed project prices, remote. You know what it costs and what you get before you start.",
-        "pricing_note": "Fixed project prices, excluding VAT. I work on my own schedule. The only fixed moments are the meetings with you and your team: the kick-off, short check-ins, the training and the wrap-up. The intro call is always free.",
+        "pricing_note": "Fixed project prices, excluding VAT. I work on my own schedule. The only fixed moments are the meetings with you and your team: the kick-off, short check-ins, the training and the wrap-up. The intro call is always free. <a href=\"/en/terms/\">Read the terms in plain language</a>.",
         "about_eyebrow": "About me",
         "about_title": "Not a programmer. A people person.",
         "about": ["I come from hospitality. There I trained teams in excellent service: warm and relaxed, never stiff. That's how we grew sales.",
