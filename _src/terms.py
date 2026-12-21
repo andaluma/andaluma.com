@@ -12,8 +12,9 @@ TERMS_NL = {
 <ul>
 <li>Elk project heeft een vaste projectprijs. Die staat in de offerte, en daar komt niets bij zonder dat je het vooraf weet.</li>
 <li>Bij de pilot en de complete opzet hangt een deel van de prijs af van het resultaat. Het doel, de nulmeting en hoe we meten, leggen we vóór de start op papier vast.</li>
-<li>Pilot: de helft bij de start, de helft bij de afronding. De resultaatvergoeding 30 dagen na de afronding. Complete opzet: in 3 mijlpalen.</li>
-<li>Facturen betaal je binnen 14 dagen.</li>
+<li>Je betaalt vooraf, per mijlpaal. Ik begin aan een deel zodra de factuur ervan betaald is.</li>
+<li>AI Quick Scan en training: in één keer vooraf. Pilot: de helft vóór de kick-off, de helft vóór de tweede week. Complete opzet: 3 mijlpalen, elke mijlpaal vooraf. Nazorg: per maand vooraf.</li>
+<li>De resultaatvergoeding factureer ik na de afronding, alleen als het doel gehaald is. Die betaal je binnen 14 dagen.</li>
 </ul>
 
 <h2>2. Software en abonnementen betaal je zelf</h2>
@@ -78,7 +79,7 @@ TERMS_NL = {
 
 <h2>10. Stoppen</h2>
 <ul>
-<li>Wil je tussentijds stoppen, dan kan dat. Je betaalt het deel of de mijlpaal waaraan we al begonnen zijn. De resultaatvergoeding vervalt.</li>
+<li>Wil je tussentijds stoppen, dan kan dat. Een mijlpaal die al begonnen is, wordt niet terugbetaald. Volgende mijlpalen betaal je niet. De resultaatvergoeding vervalt.</li>
 <li>Nazorg is maandelijks opzegbaar, tegen het einde van de maand.</li>
 </ul>
 
@@ -104,8 +105,9 @@ TERMS_EN = {
 <ul>
 <li>Every project has a fixed project price. It's in the quote, and nothing is added without you knowing beforehand.</li>
 <li>For the pilot and the full set-up, part of the price depends on the result. We put the goal, the baseline and how we measure in writing before we start.</li>
-<li>Pilot: half at the start, half at the wrap-up. The result fee 30 days after the wrap-up. Full set-up: in 3 milestones.</li>
-<li>Invoices are due within 14 days.</li>
+<li>You pay upfront, per milestone. I start on a part once its invoice is paid.</li>
+<li>AI Quick Scan and training: in full upfront. Pilot: half before the kick-off, half before the second week. Full set-up: 3 milestones, each one upfront. Aftercare: monthly in advance.</li>
+<li>The result fee is invoiced after the wrap-up, only if the goal is reached. It's due within 14 days.</li>
 </ul>
 
 <h2>2. You pay for software and subscriptions</h2>
@@ -170,7 +172,7 @@ TERMS_EN = {
 
 <h2>10. Stopping</h2>
 <ul>
-<li>You can stop midway. You pay for the part or milestone we already started. The result fee lapses.</li>
+<li>You can stop midway. A milestone that has already started isn't refunded. You don't pay for the next milestones. The result fee lapses.</li>
 <li>Aftercare can be cancelled monthly, at the end of the month.</li>
 </ul>
 
