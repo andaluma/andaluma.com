@@ -107,7 +107,7 @@ NL = {
         "about_eyebrow": "Over mij",
         "about_title": "Geen programmeur. Wel een mensenmens.",
         "about": ["Ik kom uit de horeca. Daar leerde ik teams uitstekende service geven: warm en ontspannen, nooit stijf. Zo groeide de omzet.",
-                  "Later bouwde ik in Peru een retailbedrijf uit naar 35 mensen, vijf winkels en een webshop. Nu breng ik diezelfde servicehouding naar AI. Ik begrijp je medewerkers én je klanten, en zoek de AI-aanpak die bij allebei past.",
+                  "Later bouwden Daniella en ik in Lima <a href=\"https://dulcecompaniaperu.com\" target=\"_blank\" rel=\"noopener\">Dulce Compañía</a> op: een papierwarenmerk met 35 mensen, vijf winkels en een webshop. Nu breng ik diezelfde servicehouding naar AI. Ik begrijp je medewerkers én je klanten, en zoek de AI-aanpak die bij allebei past.",
                   "Ik werk in het Nederlands, Engels en Spaans."],
         "about_link": "Meer over mij",
         "anda_eyebrow": "Onderdeel van Andaluma",
@@ -241,8 +241,7 @@ NL = {
 <ul class="tl">
 <li><strong>Horeca, in verschillende landen</strong>Teams trainen in warme, ontspannen service.</li>
 <li><strong>Samsung Nieuw-Zeeland</strong>De operatie geregeld tijdens een landelijke terugroepactie.</li>
-<li><strong>Retail in Peru</strong>Een retailbedrijf uitgebouwd naar 35 mensen, vijf winkels en een webshop. Met de verkoopgeschiedenis voorspelden we de vraag, zodat de inkoop klopte.</li>
-<li><strong>Papierwaren en cadeaus</strong>Twee bedrijven die samen meer dan $2 miljoen omzet draaiden.</li>
+<li><strong>Dulce Compañía, Lima (2014–2024)</strong>Samen met Daniella een papierwarenmerk opgebouwd tot 35 mensen, vijf winkels en een webshop. Ik deed de operatie, de verkoop en het team. Met de verkoopgeschiedenis voorspelden we de vraag, zodat de inkoop klopte. Daarnaast The Foil Lab, een personalisatiestudio voor merken als Porsche, Samsung en Logitech. Samen meer dan $2 miljoen omzet. <a href="https://dulcecompaniaperu.com" target="_blank" rel="noopener">Het verhaal (Spaans) ↗</a></li>
 <li><strong>AI-agents bij een Nederlands thuisbatterijbedrijf</strong>Een klein team van AI-agents, live in ongeveer vier weken. De gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten.</li>
 </ul>
 <h2>Hoe ik denk</h2>

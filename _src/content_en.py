@@ -106,7 +106,7 @@ EN = {
         "about_eyebrow": "About me",
         "about_title": "Not a programmer. A people person.",
         "about": ["I come from hospitality. There I trained teams in excellent service: warm and relaxed, never stiff. That's how we grew sales.",
-                  "Later I grew a retail business in Peru to 35 staff, five stores and an online shop. Now I bring that same service mindset to AI. I understand your employees and your customers, and find the AI approach that suits both.",
+                  "Later Daniella and I built <a href=\"https://dulcecompaniaperu.com\" target=\"_blank\" rel=\"noopener\">Dulce Compañía</a> in Lima: a stationery brand with 35 staff, five stores and an online shop. Now I bring that same service mindset to AI. I understand your employees and your customers, and find the AI approach that suits both.",
                   "I work in English, Dutch and Spanish."],
         "about_link": "More about me",
         "anda_eyebrow": "Part of Andaluma",
@@ -240,8 +240,7 @@ EN = {
 <ul class="tl">
 <li><strong>Hospitality, in several countries</strong>Training teams in warm, relaxed service.</li>
 <li><strong>Samsung New Zealand</strong>Ran operations during a nationwide recall.</li>
-<li><strong>Retail in Peru</strong>Grew a retail business to 35 staff, five stores and an online shop. We used our sales history to forecast demand, so purchasing was right.</li>
-<li><strong>Stationery and gifts</strong>Two businesses that together did over $2M in sales.</li>
+<li><strong>Dulce Compañía, Lima (2014–2024)</strong>Built a stationery brand with Daniella, to 35 staff, five stores and an online shop. I ran operations, sales and the team. We used our sales history to forecast demand, so purchasing was right. Plus The Foil Lab, a personalisation studio for brands like Porsche, Samsung and Logitech. Together over $2M in sales. <a href="https://dulcecompaniaperu.com" target="_blank" rel="noopener">The story (Spanish) ↗</a></li>
 <li><strong>AI agents at a Dutch home battery company</strong>A small team of AI agents, live in about four weeks. The typical first reply went from hours to about five minutes.</li>
 </ul>
 <h2>How I think</h2>
