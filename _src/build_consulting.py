@@ -15,6 +15,11 @@ sys.path.insert(0, os.path.dirname(__file__))
 from content_nl import NL
 from content_en import EN
 from terms import TERMS_NL, TERMS_EN
+from privacy import PRIVACY_NL, PRIVACY_EN
+NL["privacy"] = PRIVACY_NL
+EN["privacy"] = PRIVACY_EN
+NL["slugs"]["privacy"] = "privacy"
+EN["slugs"]["privacy"] = "privacy"
 NL["terms"] = TERMS_NL
 EN["terms"] = TERMS_EN
 NL["slugs"]["terms"] = "voorwaarden"
@@ -113,7 +118,7 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None, noindex=F
 {f'<link rel="alternate" hreflang="{other}" href="{SITE}{there}" />' if has_alt else ""}
 <link rel="alternate" hreflang="x-default" href="{SITE}{xdef}" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Andaluma" />
+<meta property="og:site_name" content="André van Wijngaarden" />
 <meta property="og:title" content="{escape(title)}" />
 <meta property="og:description" content="{escape(desc)}" />
 <meta property="og:url" content="{SITE}{here}" />
@@ -131,7 +136,8 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None, noindex=F
 <body>
 <header class="nav"><div class="wrap">
   <a class="brand" href="{url(lang, 'home')}"><span class="me-name">André van Wijngaarden</span><span class="brand-sub">{c['brand_sub']} {WORDMARK}</span></a>
-  <ul class="nav-links">{nav}
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="{c['menu_label']}"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="site-menu">{nav}
     <li><a class="lang" href="{there}" hreflang="{other}" lang="{other}">{other.upper()}</a></li>
     <li><a class="btn btn-small" href="{mailto(lang)}">{c['cta_short']}</a></li>
   </ul>
@@ -143,17 +149,27 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None, noindex=F
   <div class="foot-brand"><a class="brand" href="https://andaluma.com">{WORDMARK}</a><p>{c['footer']['part']}</p></div>
   <ul>
     <li><a href="{url(lang, 'home')}">{c['footer']['home']}</a></li>
+    <li><a href="{url(lang, 'home')}#{c['anchor_services']}">{c['nav']['services']}</a></li>
     <li><a href="{url(lang, 'cases')}">{c['nav']['cases']}</a></li>
     {f'<li><a href="{url(lang, "articles")}">{c["nav"]["articles"]}</a></li>' if "articles" in c["slugs"] else ""}
     <li><a href="{url(lang, 'about')}">{c['nav']['about']}</a></li>
     <li><a href="{url(lang, 'terms')}">{c['terms']['eyebrow']}</a></li>
+    <li><a href="{url(lang, 'privacy')}">{c['privacy']['eyebrow']}</a></li>
     <li><a href="https://andaluma.com">{c['footer']['holding']}</a></li>
     <li><a href="{LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a></li>
     <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
   </ul>
 </div></footer>
 <div class="mobile-cta"><a class="btn" href="{mailto(lang)}">{c['cta']}</a></div>
-<script>(function(){{var b=document.querySelector('.mobile-cta');function f(){{b.classList.toggle('show',scrollY>Math.min(600,innerHeight*0.8));}}addEventListener('scroll',f,{{passive:true}});f();}})();</script>
+<script>(function(){{
+var h=document.querySelector('header.nav'),t=h.querySelector('.menu-toggle');
+t.addEventListener('click',function(){{var o=h.classList.toggle('open');t.setAttribute('aria-expanded',o);u();}});
+h.querySelectorAll('.nav-links a').forEach(function(a){{a.addEventListener('click',function(){{h.classList.remove('open');t.setAttribute('aria-expanded',false);}});}});
+var b=document.querySelector('.mobile-cta'),vis=new Set();
+function u(){{b.classList.toggle('show',scrollY>300&&vis.size===0&&!h.classList.contains('open'));}}
+if('IntersectionObserver' in window){{var io=new IntersectionObserver(function(es){{es.forEach(function(e){{e.isIntersecting?vis.add(e.target):vis.delete(e.target);}});u();}});document.querySelectorAll('main .btn').forEach(function(x){{io.observe(x);}});}}
+addEventListener('scroll',u,{{passive:true}});u();
+}})();</script>
 </body>
 </html>
 """
@@ -186,13 +202,14 @@ def build_home(lang):
     c = LANGS[lang]
     h = c["home"]
     quotes = "".join(f'<div class="quote">{q}</div>' for q in h["pains"])
-    stats = "".join(f'<div class="stat"><div class="stat-big">{a}</div><div class="stat-text">{b}</div></div>'
-                    for a, b in h["stats"])
+    stats = "".join(f'<div class="stat{" stat-promise" if i == 1 else ""}"><span class="stat-kind">{k}</span><div class="stat-big">{a}</div><div class="stat-text">{b}</div></div>'
+                    for i, (k, a, b) in enumerate(h["stats"]))
     control = "".join(f'<div class="ctrl"><h3>{a}</h3><p>{b}</p></div>' for a, b in h["control"])
     about = "".join(f"<p>{p}</p>" for p in h["about"])
-    anda = "".join(f"<p>{p}</p>" for p in h["anda_text"])
     body = f"""<section class="hero hero-dark">
-  <div class="hero-bg" aria-hidden="true"><img src="/img/andre-hero.jpg" width="900" height="1020" alt="" fetchpriority="high" /></div>
+  <!-- PHOTO SWAP: replace /img/andre-hero.jpg (studio mic) and /img/andre-island.jpg (cliff, used below and on the About page)
+       with one consistent portrait once André supplies it. Hero needs a wide/half-turned shot with room on the left for text. -->
+  <div class="hero-bg"><img src="/img/andre-hero.jpg" width="900" height="1020" alt="{h['hero_alt']}" fetchpriority="high" /></div>
   <div class="wrap"><div class="hero-text">
     <div class="hi"><div><p class="hi-1">{h['hi']}</p><p class="hi-2">{h['hi_sub']}</p></div></div>
     <h1>{h['h1']}</h1>
@@ -252,15 +269,9 @@ def build_home(lang):
   </div>
 </div></section>
 
-{latest_articles(lang)}
-<section class="block sand"><div class="wrap anda">
-  <div class="anda-mark"><span class="cell cell-an">An</span><span class="cell cell-da">Da</span><span class="cell cell-lu">Lu</span><span class="cell cell-ma">Ma</span><span class="anda-names">{h['anda_names']}</span></div>
-  <div>
-    <p class="eyebrow">{h['anda_eyebrow']}</p>
-    <h2>{h['anda_title']}</h2>
-    {anda}
-    <a class="link-arrow" href="https://andaluma.com">{h['anda_link']} →</a>
-  </div>
+<section class="anda-short"><div class="wrap">
+  <h2>{h['anda_title']}</h2>
+  <p>{h['anda_text'][0]} <a class="link-arrow" href="https://andaluma.com">{h['anda_link']} →</a></p>
 </div></section>
 {final_cta(lang)}"""
     ld = [{
@@ -310,14 +321,14 @@ def build_package(lang, p):
   <div><h2>{L['how']}</h2><ol class="timeline">{tl}</ol></div>
 </div></section>
 
-<section class="block sand"><div class="wrap narrow">
+<section class="block sand"><div class="wrap narrow-l">
   <p class="eyebrow">{L['outcome']}</p>
   <p class="outcome">{p['outcome']}</p>
   {extra}
 </div></section>
 
 {pkg_articles(lang, p)}
-<section class="block"><div class="wrap narrow faq">
+<section class="block"><div class="wrap narrow-l faq">
   <h2>{L['faq']}</h2>
   {faqs}
 </div></section>
@@ -370,15 +381,25 @@ def case_list(lang, exclude=None):
     title = "Meer uit de praktijk" if exclude else "Uit de praktijk"
     return f"""<section class="block sand"><div class="wrap">
   <h2>{title}</h2>
-  <p class="lead" style="margin-bottom:1.75rem">Echte momenten uit mijn AI-chat, privacy-geblurd. Snel, persoonlijk, en altijd met een mens aan het stuur.</p>
+  <p class="lead" style="margin-bottom:1.75rem">Echte momenten uit mijn AI-chat, met klantgegevens onscherp gemaakt. Snel, persoonlijk, en altijd met een mens aan het stuur.</p>
   <div class="grid-2">{cards}</div>
 </div></section>"""
+
+
+def img_size(src):
+    """Real pixel size of an image under andre/, for width/height attributes."""
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(ROOT, src.lstrip("/"))) as im:
+            return im.size
+    except Exception:
+        return (1080, 1350)
 
 
 def real_case_block(lang, h):
     v = h["voice_case"]
     return f"""<div class="real-case">
-    <img src="{v['img']}" alt="{v['alt']}" loading="lazy" width="1080" height="1350" />
+    <img src="{v['img']}" alt="{v['alt']}" loading="lazy" width="{img_size(v['img'])[0]}" height="{img_size(v['img'])[1]}" />
     <div>
       <span class="art-date">{v['label']}</span>
       <p class="real-case-text">{v['text']}</p>
@@ -390,7 +411,7 @@ def real_case_block(lang, h):
 def build_case(lang, cs):
     c = LANGS[lang]
     steps = "".join(f"""<figure class="case-step">
-  <img src="{img}" alt="{t}" loading="lazy" width="1080" height="1350" />
+  <img src="{img}" alt="{t}" loading="lazy" width="{img_size(img)[0]}" height="{img_size(img)[1]}" />
   <figcaption><span class="step-n">{i}</span><strong>{t}</strong>{d}</figcaption>
 </figure>""" for i, (img, t, d) in enumerate(cs["steps"], 1))
     by_slug = {a["slug"]: a for a in ARTICLES.get(lang, [])}
@@ -538,7 +559,7 @@ def build_article_index(lang):
     c = LANGS[lang]
     A = c["articles_page"]
     cards = "".join(f"""<a class="art-card" href="{article_url(lang, a)}">
-  <span class="art-date">{a['date_label']} · {a['minutes']} min</span>
+  <span class="art-date">{a['minutes']} min</span>
   <h2>{a['h1']}</h2>
   <p>{a['teaser']}</p>
   <span class="link-arrow">{A['read']} →</span>
@@ -568,7 +589,7 @@ def build_article(lang, a):
 <section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
   <p class="crumbs"><a href="{url(lang, 'home')}">{c['footer']['home']}</a> / <a href="{url(lang, 'articles')}">{c['nav']['articles']}</a></p>
   <h1>{a['h1']}</h1>
-  <p class="art-meta"><img src="/img/andre.jpg" width="36" height="36" alt="" />André van Wijngaarden · {a['date_label']} · {a['minutes']} min</p>
+  <p class="art-meta"><img src="/img/andre.jpg" width="36" height="36" alt="" />André van Wijngaarden · {a['minutes']} min</p>
   <div class="short-answer"><span>{A['short']}</span>{a['short']}</div>
 </div></section>
 <section class="block" style="padding-top:1.5rem"><div class="wrap narrow prose">
@@ -613,7 +634,7 @@ def main():
         written.append(write(url(lang, "home"), build_home(lang)))
         for p in c["packages"]:
             written.append(write(url(lang, p["key"]), build_package(lang, p)))
-        for key in ("about", "cases", "terms"):
+        for key in ("about", "cases", "terms", "privacy"):
             written.append(write(url(lang, key), build_prose(lang, key)))
         for cs in PRAKTIJK.get(lang, []):
             written.append(write(case_url(lang, cs), build_case(lang, cs)))

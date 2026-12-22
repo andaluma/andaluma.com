@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="nl" href="https://andrevanwijngaarden.com/diensten/ai-training-team/" />
 <link rel="alternate" hreflang="x-default" href="https://andrevanwijngaarden.com/diensten/ai-training-team/" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Andaluma" />
+<meta property="og:site_name" content="André van Wijngaarden" />
 <meta property="og:title" content="AI training for your team, practical and in plain language" />
 <meta property="og:description" content="A practical AI workshop on your own work: customer questions, follow-up, summaries. For less technical teams too. EN, NL or ES." />
 <meta property="og:url" content="https://andrevanwijngaarden.com/en/services/ai-team-training/" />
@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/site.css?v=25adc96c" />
+<link rel="stylesheet" href="/site.css?v=9e06ed16" />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -134,7 +134,8 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="brand" href="/en/"><span class="me-name">André van Wijngaarden</span><span class="brand-sub">part of <span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span><span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span><span class="dot">·</span><span class="seg seg-ma">Ma</span></span></span></a>
-  <ul class="nav-links"><li class="hide-m"><a href="/en/#services">Services</a></li><li class="hide-m"><a href="/en/cases/">Cases</a></li><li class="hide-m"><a href="/en/articles/">Articles</a></li><li class="hide-m"><a href="/en/about/">About</a></li>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="site-menu"><li class="hide-m"><a href="/en/#services">Services</a></li><li class="hide-m"><a href="/en/cases/">Cases</a></li><li class="hide-m"><a href="/en/articles/">Articles</a></li><li class="hide-m"><a href="/en/about/">About</a></li>
     <li><a class="lang" href="/diensten/ai-training-team/" hreflang="nl" lang="nl">NL</a></li>
     <li><a class="btn btn-small" href="https://calendar.app.google/gJpJjEDVz61Afmy78">Free intro call</a></li>
   </ul>
@@ -169,7 +170,7 @@
   <div><h2>How it goes</h2><ol class="timeline"><li><div><strong>Free intro call</strong><span>Which tools do you have, and where's the doubt?</span></div></li><li><div><strong>Workshop</strong><span>With your own examples, not the tool as the starting point.</span></div></li><li><div><strong>Follow-up after 2 weeks</strong><span>What works, what doesn't, and what we adjust.</span></div></li></ol></div>
 </div></section>
 
-<section class="block sand"><div class="wrap narrow">
+<section class="block sand"><div class="wrap narrow-l">
   <p class="eyebrow">What you end up with</p>
   <p class="outcome">A team that saves time on customer messages, and feels comfortable with AI instead of nervous about it.</p>
   
@@ -184,7 +185,7 @@
   <span class="link-arrow">Read more →</span>
 </a></div>
 </div></section>
-<section class="block"><div class="wrap narrow faq">
+<section class="block"><div class="wrap narrow-l faq">
   <h2>Questions people ask</h2>
   <details><summary>Which tools do you work with?</summary><p>Whatever you already have. ChatGPT, Claude, Copilot or the AI in your CRM. It's about the way of working, not the tool.</p></details><details><summary>Is this for older or less technical teams too?</summary><p>Especially. We start from your own work, not the technology. No jargon.</p></details><details><summary>Which language is the training in?</summary><p>English, Dutch or Spanish.</p></details><details><summary>Is our customer data safe?</summary><p>I explain in plain language where your data goes and which tools touch it. We decide together what the AI actually needs, and the rest stays out. Your team approves messages before they reach customers.</p></details>
 </div></section>
@@ -198,16 +199,26 @@
   <div class="foot-brand"><a class="brand" href="https://andaluma.com"><span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span><span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span><span class="dot">·</span><span class="seg seg-ma">Ma</span></span></a><p>André van Wijngaarden is part of Andaluma OÜ, the family holding of André &amp; Daniella.</p></div>
   <ul>
     <li><a href="/en/">Home</a></li>
+    <li><a href="/en/#services">Services</a></li>
     <li><a href="/en/cases/">Cases</a></li>
     <li><a href="/en/articles/">Articles</a></li>
     <li><a href="/en/about/">About</a></li>
     <li><a href="/en/terms/">Terms</a></li>
+    <li><a href="/en/privacy/">Privacy</a></li>
     <li><a href="https://andaluma.com">Andaluma family holding</a></li>
     <li><a href="https://www.linkedin.com/in/adriaanvanwijngaarden" rel="me noopener" target="_blank">LinkedIn</a></li>
     <li><a href="mailto:andre@andaluma.com">andre@andaluma.com</a></li>
   </ul>
 </div></footer>
 <div class="mobile-cta"><a class="btn" href="https://calendar.app.google/gJpJjEDVz61Afmy78">Book a free intro call</a></div>
-<script>(function(){var b=document.querySelector('.mobile-cta');function f(){b.classList.toggle('show',scrollY>Math.min(600,innerHeight*0.8));}addEventListener('scroll',f,{passive:true});f();})();</script>
+<script>(function(){
+var h=document.querySelector('header.nav'),t=h.querySelector('.menu-toggle');
+t.addEventListener('click',function(){var o=h.classList.toggle('open');t.setAttribute('aria-expanded',o);u();});
+h.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');t.setAttribute('aria-expanded',false);});});
+var b=document.querySelector('.mobile-cta'),vis=new Set();
+function u(){b.classList.toggle('show',scrollY>300&&vis.size===0&&!h.classList.contains('open'));}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target);});u();});document.querySelectorAll('main .btn').forEach(function(x){io.observe(x);});}
+addEventListener('scroll',u,{passive:true});u();
+})();</script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="en" href="https://andrevanwijngaarden.com/en/articles/ai-customer-data-privacy/" />
 <link rel="alternate" hreflang="x-default" href="https://andrevanwijngaarden.com/artikelen/ai-privacy-klantgegevens/" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Andaluma" />
+<meta property="og:site_name" content="André van Wijngaarden" />
 <meta property="og:title" content="Is AI veilig voor je klantgegevens? | André van Wijngaarden" />
 <meta property="og:description" content="Kun je AI gebruiken in je klantenservice zonder risico voor klantgegevens? Drie dingen die je regelt, in gewone taal uitgelegd." />
 <meta property="og:url" content="https://andrevanwijngaarden.com/artikelen/ai-privacy-klantgegevens/" />
@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/site.css?v=25adc96c" />
+<link rel="stylesheet" href="/site.css?v=9e06ed16" />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -95,7 +95,8 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="brand" href="/"><span class="me-name">André van Wijngaarden</span><span class="brand-sub">onderdeel van <span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span><span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span><span class="dot">·</span><span class="seg seg-ma">Ma</span></span></span></a>
-  <ul class="nav-links"><li class="hide-m"><a href="/#diensten">Diensten</a></li><li class="hide-m"><a href="/cases/">Cases</a></li><li class="hide-m"><a href="/artikelen/">Artikelen</a></li><li class="hide-m"><a href="/over-mij/">Over mij</a></li>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="site-menu"><li class="hide-m"><a href="/#diensten">Diensten</a></li><li class="hide-m"><a href="/cases/">Cases</a></li><li class="hide-m"><a href="/artikelen/">Artikelen</a></li><li class="hide-m"><a href="/over-mij/">Over mij</a></li>
     <li><a class="lang" href="/en/articles/ai-customer-data-privacy/" hreflang="en" lang="en">EN</a></li>
     <li><a class="btn btn-small" href="https://calendar.app.google/gJpJjEDVz61Afmy78">Gratis kennismaking</a></li>
   </ul>
@@ -105,7 +106,7 @@
 <section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
   <p class="crumbs"><a href="/">Home</a> / <a href="/artikelen/">Artikelen</a></p>
   <h1>Is AI veilig voor je klantgegevens?</h1>
-  <p class="art-meta"><img src="/img/andre.jpg" width="36" height="36" alt="" />André van Wijngaarden · 17 december 2026 · 4 min</p>
+  <p class="art-meta"><img src="/img/andre.jpg" width="36" height="36" alt="" />André van Wijngaarden · 4 min</p>
   <div class="short-answer"><span>Kort antwoord</span>Het kan veilig, als je drie dingen regelt: welke gegevens de AI te zien krijgt, waar die gegevens heen gaan, en wie er op verstuur drukt. Het grootste risico zit meestal niet in de AI, maar in losse gewoontes.</div>
 </div></section>
 <section class="block" style="padding-top:1.5rem"><div class="wrap narrow prose">
@@ -152,16 +153,26 @@
   <div class="foot-brand"><a class="brand" href="https://andaluma.com"><span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span><span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span><span class="dot">·</span><span class="seg seg-ma">Ma</span></span></a><p>André van Wijngaarden is onderdeel van Andaluma OÜ, de familieholding van André &amp; Daniella.</p></div>
   <ul>
     <li><a href="/">Home</a></li>
+    <li><a href="/#diensten">Diensten</a></li>
     <li><a href="/cases/">Cases</a></li>
     <li><a href="/artikelen/">Artikelen</a></li>
     <li><a href="/over-mij/">Over mij</a></li>
     <li><a href="/voorwaarden/">Voorwaarden</a></li>
+    <li><a href="/privacy/">Privacy</a></li>
     <li><a href="https://andaluma.com">Andaluma familieholding</a></li>
     <li><a href="https://www.linkedin.com/in/adriaanvanwijngaarden" rel="me noopener" target="_blank">LinkedIn</a></li>
     <li><a href="mailto:andre@andaluma.com">andre@andaluma.com</a></li>
   </ul>
 </div></footer>
 <div class="mobile-cta"><a class="btn" href="https://calendar.app.google/gJpJjEDVz61Afmy78">Plan een gratis kennismaking</a></div>
-<script>(function(){var b=document.querySelector('.mobile-cta');function f(){b.classList.toggle('show',scrollY>Math.min(600,innerHeight*0.8));}addEventListener('scroll',f,{passive:true});f();})();</script>
+<script>(function(){
+var h=document.querySelector('header.nav'),t=h.querySelector('.menu-toggle');
+t.addEventListener('click',function(){var o=h.classList.toggle('open');t.setAttribute('aria-expanded',o);u();});
+h.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');t.setAttribute('aria-expanded',false);});});
+var b=document.querySelector('.mobile-cta'),vis=new Set();
+function u(){b.classList.toggle('show',scrollY>300&&vis.size===0&&!h.classList.contains('open'));}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target);});u();});document.querySelectorAll('main .btn').forEach(function(x){io.observe(x);});}
+addEventListener('scroll',u,{passive:true});u();
+})();</script>
 </body>
 </html>

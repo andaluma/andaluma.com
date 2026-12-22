@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="nl" href="https://andrevanwijngaarden.com/artikelen/chatbot-of-ai-assistent/" />
 <link rel="alternate" hreflang="x-default" href="https://andrevanwijngaarden.com/artikelen/chatbot-of-ai-assistent/" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Andaluma" />
+<meta property="og:site_name" content="André van Wijngaarden" />
 <meta property="og:title" content="Chatbot or AI assistant for your team: which fits your business?" />
 <meta property="og:description" content="A chatbot on your website, or AI that helps your team reply? The difference, when each one fits, and what to avoid." />
 <meta property="og:url" content="https://andrevanwijngaarden.com/en/articles/chatbot-or-ai-assistant/" />
@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/site.css?v=25adc96c" />
+<link rel="stylesheet" href="/site.css?v=9e06ed16" />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -95,7 +95,8 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="brand" href="/en/"><span class="me-name">André van Wijngaarden</span><span class="brand-sub">part of <span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span><span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span><span class="dot">·</span><span class="seg seg-ma">Ma</span></span></span></a>
-  <ul class="nav-links"><li class="hide-m"><a href="/en/#services">Services</a></li><li class="hide-m"><a href="/en/cases/">Cases</a></li><li class="hide-m"><a href="/en/articles/">Articles</a></li><li class="hide-m"><a href="/en/about/">About</a></li>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="site-menu"><li class="hide-m"><a href="/en/#services">Services</a></li><li class="hide-m"><a href="/en/cases/">Cases</a></li><li class="hide-m"><a href="/en/articles/">Articles</a></li><li class="hide-m"><a href="/en/about/">About</a></li>
     <li><a class="lang" href="/artikelen/chatbot-of-ai-assistent/" hreflang="nl" lang="nl">NL</a></li>
     <li><a class="btn btn-small" href="https://calendar.app.google/gJpJjEDVz61Afmy78">Free intro call</a></li>
   </ul>
@@ -105,7 +106,7 @@
 <section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
   <p class="crumbs"><a href="/en/">Home</a> / <a href="/en/articles/">Articles</a></p>
   <h1>Chatbot or AI assistant for your team: which fits your business?</h1>
-  <p class="art-meta"><img src="/img/andre.jpg" width="36" height="36" alt="" />André van Wijngaarden · 19 December 2026 · 4 min</p>
+  <p class="art-meta"><img src="/img/andre.jpg" width="36" height="36" alt="" />André van Wijngaarden · 4 min</p>
   <div class="short-answer"><span>Short answer</span>A chatbot talks to your customer by itself. An AI assistant helps your team reply faster and better. If you get lots of identical, simple questions, a chatbot can work. If you sell something that needs explanation and trust, an assistant for your team usually fits better.</div>
 </div></section>
 <section class="block" style="padding-top:1.5rem"><div class="wrap narrow prose">
@@ -164,16 +165,26 @@
   <div class="foot-brand"><a class="brand" href="https://andaluma.com"><span class="wordmark"><span class="seg seg-an">An</span><span class="dot">·</span><span class="seg seg-da">Da</span><span class="dot">·</span><span class="seg seg-lu">Lu</span><span class="dot">·</span><span class="seg seg-ma">Ma</span></span></a><p>André van Wijngaarden is part of Andaluma OÜ, the family holding of André &amp; Daniella.</p></div>
   <ul>
     <li><a href="/en/">Home</a></li>
+    <li><a href="/en/#services">Services</a></li>
     <li><a href="/en/cases/">Cases</a></li>
     <li><a href="/en/articles/">Articles</a></li>
     <li><a href="/en/about/">About</a></li>
     <li><a href="/en/terms/">Terms</a></li>
+    <li><a href="/en/privacy/">Privacy</a></li>
     <li><a href="https://andaluma.com">Andaluma family holding</a></li>
     <li><a href="https://www.linkedin.com/in/adriaanvanwijngaarden" rel="me noopener" target="_blank">LinkedIn</a></li>
     <li><a href="mailto:andre@andaluma.com">andre@andaluma.com</a></li>
   </ul>
 </div></footer>
 <div class="mobile-cta"><a class="btn" href="https://calendar.app.google/gJpJjEDVz61Afmy78">Book a free intro call</a></div>
-<script>(function(){var b=document.querySelector('.mobile-cta');function f(){b.classList.toggle('show',scrollY>Math.min(600,innerHeight*0.8));}addEventListener('scroll',f,{passive:true});f();})();</script>
+<script>(function(){
+var h=document.querySelector('header.nav'),t=h.querySelector('.menu-toggle');
+t.addEventListener('click',function(){var o=h.classList.toggle('open');t.setAttribute('aria-expanded',o);u();});
+h.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');t.setAttribute('aria-expanded',false);});});
+var b=document.querySelector('.mobile-cta'),vis=new Set();
+function u(){b.classList.toggle('show',scrollY>300&&vis.size===0&&!h.classList.contains('open'));}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target);});u();});document.querySelectorAll('main .btn').forEach(function(x){io.observe(x);});}
+addEventListener('scroll',u,{passive:true});u();
+})();</script>
 </body>
 </html>

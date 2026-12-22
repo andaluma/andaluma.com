@@ -102,7 +102,7 @@ ARTICLES_NL = [
         "cta_text": "Ik zet AI op in je klantcontact, gekoppeld aan je mailbox, CRM of WhatsApp. Met je team aan het stuur, en een meting voor en na.",
         "html": """<p>Twee onderzoeken uit 2026, en ze zeggen eigenlijk hetzelfde.</p>
 <p>Volgens <a href="https://www.aimetawi.nl/blog/ai-nieuws-week-32-2026-mkb-ai-gebruik-qwen-meta-muse-code" rel="noopener" target="_blank">onderzoek van Exact en Markteffect</a> gebruikt 70% van het Nederlandse mkb AI. Maar vooral als los hulpmiddel, en nog niet in kernwerk zoals offertes en klantcontact.</p>
-<p>En in <a href="https://customerfirst.nl/nieuws/2026/09/kpn-introduceert-ai-voor-zakelijke-klantgesprekken/index.xml" rel="noopener" target="_blank">onderzoek van KPN en Motivaction</a> onder 819 mkb-ondernemers zegt 82% dat ze AI nog niet gestructureerd inzetten. Terwijl 61% stress ervaart omdat klanten verwachten dat ze direct geholpen worden.</p>
+<p>En in onderzoek van KPN en Motivaction onder 819 mkb-ondernemers zegt 82% dat ze AI nog niet gestructureerd inzetten. Terwijl 61% stress ervaart omdat klanten verwachten dat ze direct geholpen worden.</p>
 <p>Dus: AI is er wel. Alleen niet waar het telt.</p>
 
 <h2>Hoe dat er in de praktijk uitziet</h2>
@@ -310,7 +310,7 @@ ARTICLES_NL = [
         "desc": "Je team heeft AI-tools, maar niemand gebruikt ze echt. Zo train je medewerkers die niet technisch zijn: vanuit hun eigen werk, niet vanuit de tool.",
         "h1": "AI-training voor medewerkers die niet technisch zijn",
         "teaser": "Je team heeft AI-tools, maar niemand gebruikt ze echt. Zo train je medewerkers vanuit hun eigen werk.",
-        "short": "Begin bij hun werk, niet bij de tool. Neem echte klantvragen en echte follow-ups, en laat zien hoe AI daarbij helpt. Geef ze een blad met voorbeelden in de toon van je bedrijf, en kom na twee weken terug.",
+        "short": "Begin bij hun werk, niet bij de tool. Neem echte klantvragen en echte opvolgmails, en laat zien hoe AI daarbij helpt. Geef ze een blad met voorbeelden in de toon van je bedrijf, en kom na twee weken terug.",
         "cta_pkg": "training",
         "related": ["ai-klantenservice-mkb-waar-begin-je", "klantvragen-automatisch-beantwoorden"],
         "cta_title": "Heeft je team AI, maar gebruikt niemand het?",

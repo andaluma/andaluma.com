@@ -421,3 +421,46 @@ body:has(.hero-dark) .nav .dot { color:rgba(247,242,232,0.4); }
 .tw p { color:var(--muted); font-size:0.95rem; }
 .akkoord { margin-top:2.25rem; background:var(--dark); color:rgba(247,242,232,0.85); border-radius:8px; padding:1.5rem 1.75rem; border-left:5px solid var(--coral); }
 .akkoord strong { color:#fff; }
+
+/* ---- Brief Dec 2026: header, menu, stats, layout ---- */
+.me-name, .nav-links a, .nav .btn-small { white-space:nowrap; }
+.menu-toggle { display:none; background:none; border:0; cursor:pointer; padding:0.6rem 0.4rem; margin-right:-0.4rem; }
+.menu-toggle span { display:block; width:24px; height:2px; background:var(--dark); margin:5px 0; border-radius:2px; transition:transform 0.2s, opacity 0.2s; }
+body:has(.hero-dark) .menu-toggle span { background:#F7F2E8; }
+@media(min-width:961px) and (max-width:1180px){
+  .brand-sub { display:none; }
+  .nav-links { gap:1.1rem; }
+  .nav-links a { letter-spacing:0.08em; }
+}
+@media(max-width:960px){
+  .menu-toggle { display:block; }
+  .nav .wrap { flex-wrap:wrap; row-gap:0; }
+  .nav-links { display:none; width:100%; flex-direction:column; align-items:stretch; gap:0; padding:0.5rem 0 1rem; }
+  .nav.open .nav-links { display:flex; }
+  .nav-links li, .nav-links li.hide-m { display:block; border-top:1px solid var(--border); }
+  body:has(.hero-dark) .nav-links li { border-top-color:rgba(255,255,255,0.1); }
+  .nav-links a { display:block; padding:0.95rem 0.25rem; font-size:0.85rem; }
+  .nav-links li:last-child { border-top:0; padding-top:0.75rem; }
+  .nav .btn-small, .nav.open .btn-small { display:flex; justify-content:center; padding:0.9rem 1rem; font-size:0.78rem; }
+  .nav.open .menu-toggle span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+  .nav.open .menu-toggle span:nth-child(2) { opacity:0; }
+  .nav.open .menu-toggle span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+  body { padding-bottom:5.5rem; }
+}
+/* stats: label what is measured vs agreed */
+.stat-kind { display:inline-block; font-size:0.66rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin-bottom:0.35rem; }
+.stats-band .stat.stat-promise { border-left-style:dashed; }
+.stats-band .stat.stat-promise .stat-kind { color:var(--teal); font-weight:600; }
+/* no quote marks on "voor wie" cards */
+.quote::before { content:none; }
+.quote { font-style:normal; font-family:'DM Sans',sans-serif; font-size:1rem; }
+/* narrow sections aligned with the page grid on service pages */
+.wrap.narrow-l > * { max-width:760px; }
+/* short Andaluma block */
+.anda-short { background:var(--sand); padding:2.75rem 0; border-top:1.5px solid var(--border); }
+.anda-short h2 { font-size:1.35rem; margin-bottom:0.5rem; }
+.anda-short p { color:var(--muted); max-width:70ch; }
+.anda-short .link-arrow { white-space:nowrap; }
+.real-case { grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); }
+.real-case img { max-width:560px; }
+@media(max-width:960px){ .real-case { grid-template-columns:1fr; } .real-case img { max-width:100%; } }

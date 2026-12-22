@@ -5,9 +5,9 @@ FAQ_SOFTWARE = ("Hebben we nieuwe software nodig?",
 FAQ_DATA = ("Zijn onze klantgegevens veilig?",
             "Ik leg in gewone taal uit waar je gegevens heen gaan en welke tools ermee werken. We kijken samen welke informatie de AI echt nodig heeft, en de rest blijft erbuiten. Je team keurt berichten goed voordat ze naar klanten gaan.")
 FAQ_TIME = ("Hoeveel tijd kost het mijn team?",
-            "Weinig. Een paar gesprekken en wat voorbeelden van klantberichten. De vaste momenten plannen we samen. De rest doe ik op mijn eigen planning, zodat jij en je team gewoon door kunnen werken.")
+            "Weinig. Een paar gesprekken en wat voorbeelden van klantberichten. De vaste momenten plannen we samen, zodat het je team zo min mogelijk tijd kost.")
 FAQ_HOURS = ("Hoeveel uur werk je aan mijn project?",
-             "Dat ligt niet vast, en dat hoeft ook niet. Je betaalt een vaste projectprijs, niet voor uren. Ik werk op mijn eigen planning. Vaste momenten zijn alleen de afspraken met jou en je team: de start, korte check-ins, de training en de afronding.")
+             "Je betaalt een vaste projectprijs, niet per uur. Zo weet je vooraf wat het kost en hoef je geen uren bij te houden. De start, korte check-ins, de training en de afronding plannen we samen. Het werk daartussen doe ik op afstand.")
 FAQ_DEV = ("Ben je een programmeur?",
            "Nee, en dat is juist het punt. Ik kom uit de service en de verkoop. Ik zet AI op met bestaande tools en vertaal het naar hoe jouw team werkt. Als er echt een ontwikkelaar nodig is, zeg ik dat eerlijk.")
 
@@ -15,6 +15,7 @@ NL = {
     "base": "/",
     "slugs": {"quickscan": "diensten/ai-quick-scan", "pilot": "diensten/ai-pilot", "audit": "diensten/klantcontact-audit", "setup": "diensten/ai-klantenservice-opzetten",
               "training": "diensten/ai-training-team", "articles": "artikelen", "about": "over-mij", "cases": "cases"},
+    "menu_label": "Menu",
     "brand_sub": "onderdeel van",
     "service_name": "André van Wijngaarden · AI voor klantenservice en lead-opvolging",
     "nav": {"services": "Diensten", "cases": "Cases", "articles": "Artikelen", "about": "Over mij"},
@@ -44,23 +45,24 @@ NL = {
         "home_title": "Laatste artikelen", "all": "Alle artikelen", "pkg_eyebrow": "Lees meer over dit onderwerp",
     },
     "home": {
-        "title": "AI voor klantenservice en lead-opvolging | André van Wijngaarden",
+        "hero_alt": "André van Wijngaarden aan tafel met een microfoon, klaar voor een gesprek",
+        "title": "AI voor klantenservice en opvolging | André van Wijngaarden",
         "desc": "Ik help mkb-bedrijven klanten sneller te antwoorden en elke lead op te volgen, met AI die klinkt als je team. Plan een gratis kennismaking.",
-        "hi": "Hoi, ik ben André.", "hi_sub": "Business development &amp; AI · vanuit Andaluma",
-        "h1": "De brug tussen technologie <em>en mensen.</em>",
-        "lead": "Ik help mkb-bedrijven om klanten sneller te antwoorden en elke lead op te volgen. Met AI die klinkt als je eigen team, en een team dat er echt mee kan werken.",
+        "hi": "Hoi, ik ben André.", "hi_sub": "Business development &amp; praktische AI",
+        "h1": "Sneller antwoorden. <em>Geen lead meer laten liggen.</em>",
+        "lead": "Ik help ondernemers en mkb-teams hun klantcontact en opvolging goed te organiseren. Met AI die klinkt als je eigen team, en mensen die er graag mee werken.",
         "cta2": "Bekijk de diensten",
-        "cta_note": "30 minuten, gratis. In het Nederlands, Engels of Spaans.",
-        "cta_small": "Liever eerst klein beginnen? <a href=\"/diensten/ai-quick-scan/\">AI Quick Scan, €350 →</a>",
+        "cta_note": "30 minuten, vrijblijvend (NL, EN of ES).",
+        "cta_small": "Liever klein beginnen? <a href=\"/diensten/ai-quick-scan/\">AI Quick Scan, €350 →</a>",
         "proof_label": "Eerste antwoord aan klanten",
         "proof_big": "uren <span>→</span> ±5 min",
         "proof_text": "Bij een Nederlands thuisbatterijbedrijf, live in ongeveer vier weken.",
         "proof_eyebrow": "Een echt voorbeeld",
         "proof_title": "Wat het opleverde",
-        "stats": [("±5 minuten", "tot het eerste antwoord, meestal. Eerst was dat 4 tot 11 uur."),
-                  ("15 minuten", "de afspraak: iedereen krijgt binnen een kwartier een persoonlijk antwoord"),
-                  ("Live in 4 weken", "van de start tot een werkend systeem, met het team aan het stuur")],
-        "proof_fine": "Bij een Nederlands thuisbatterijbedrijf, najaar 2026. In die periode kwamen er ook minder leads binnen; de volledige context staat bij de cases.",
+        "stats": [("Gemeten", "±5 minuten", "tot het eerste antwoord, meestal. Eerst was dat 4 tot 11 uur."),
+                  ("Afspraak", "15 minuten", "de servicestandaard die het team afsprak: iedereen krijgt binnen een kwartier een persoonlijk antwoord"),
+                  ("Doorlooptijd", "Live in 4 weken", "van de start tot een werkend systeem, met het team aan het stuur")],
+        "proof_fine": "Bij een Nederlands thuisbatterijbedrijf, najaar 2026. De volledige context, met kanttekeningen, staat bij de cases.",
         "proof_link": "Lees de cases",
         "pains_eyebrow": "Herken je dit?",
         "pains_title": "Sterk in klantcontact. Minder thuis in software?",
@@ -78,7 +80,7 @@ NL = {
         "voice_bad": "Beste klant, hartelijk dank voor uw bericht. Wij begrijpen uw zorgen volledig en streven ernaar al onze klanten zo snel mogelijk van dienst te zijn. Helaas zijn wij gebonden aan onze planning. Wij danken u voor uw begrip en geduld. Met vriendelijke groet, het team",
         "voice_good_label": "In je eigen stem",
         "voice_good": "Hoi Sanne, goede vraag. Maart is nu de eerste vrije plek, maar er valt soms iets vrij. Zal ik je op de lijst voor februari zetten? Dan bel ik je zodra er ruimte is. Groet, Mark",
-        "voice_case": {"img": "/img/praktijk/kerst-1.jpg", "alt": "Echte AI-chat: een warm concept-antwoord op de mail van een klant",
+        "voice_case": {"img": "/img/praktijk/kerst-1-msg.jpg", "alt": "Echte AI-chat: een warm concept-antwoord op de mail van een klant",
                        "label": "Echt voorbeeld · december",
                        "text": "Een vaste klant mailt 's avonds blij terug over een kerstpakketje: <em>\"we zijn actieve reclamemakers hoor!\"</em> De AI zet direct een warm antwoord klaar in de toon van het bedrijf, en herinnert het team aan de beloofde cadeaubon. Ik lees mee, en pas na mijn akkoord gaat het weg.",
                        "link": "/praktijk/kerstpakketje-ambassadeurs/", "link_text": "Bekijk het hele voorbeeld"},
@@ -102,18 +104,17 @@ NL = {
         "pkg_eyebrow": "Diensten",
         "pkg_title": "Begin klein, of pak het in één keer aan",
         "pkg_lead": "Vaste projectprijzen, op afstand. Je weet vooraf wat het kost en wat je krijgt.",
-        "pricing_note": "Vaste projectprijzen, exclusief btw. Ik werk op mijn eigen planning. Vaste momenten zijn alleen de afspraken met jou en je team: de start, korte check-ins, de training en de afronding. De kennismaking is altijd gratis. <a href=\"/voorwaarden/\">Lees de voorwaarden in gewone taal</a>.",
+        "pricing_note": "Vaste projectprijzen, exclusief btw, volledig op afstand. De start, korte check-ins, training en afronding plannen we samen, zodat het je team zo min mogelijk tijd kost. De kennismaking is altijd gratis. <a href=\"/voorwaarden/\">Lees de voorwaarden in gewone taal</a>.",
         "sector_note": "Installatiebedrijf? <a href=\"/ai-voor-installatiebedrijven/\">Zo werkt het voor zonnepanelen, warmtepompen en thuisbatterijen →</a>",
         "about_eyebrow": "Over mij",
         "about_title": "Geen programmeur. Wel een mensenmens.",
         "about": ["Ik kom uit de horeca. Daar leerde ik teams uitstekende service geven: warm en ontspannen, nooit stijf. Zo groeide de omzet.",
-                  "Later bouwden Daniella en ik in Lima <a href=\"https://dulcecompaniaperu.com\" target=\"_blank\" rel=\"noopener\">Dulce Compañía</a> op: een papierwarenmerk met 35 mensen, vijf winkels en een webshop. Nu breng ik diezelfde servicehouding naar AI. Ik begrijp je medewerkers én je klanten, en zoek de AI-aanpak die bij allebei past.",
+                  "Later bouwden Daniella en ik in Lima <a href=\"https://dulcecompaniaperu.com\" target=\"_blank\" rel=\"noopener\">Dulce Compañía</a> op: een papierwarenmerk: 10 jaar, 5 winkels, 4,7★ uit 1.200 reviews. Nu breng ik diezelfde servicehouding naar AI. Ik begrijp je medewerkers én je klanten, en zoek de AI-aanpak die bij allebei past.",
                   "Ik werk in het Nederlands, Engels en Spaans."],
         "about_link": "Meer over mij",
         "anda_eyebrow": "Onderdeel van Andaluma",
-        "anda_title": "Een familiebedrijf, geen bureau",
-        "anda_text": ["Andaluma is de familieholding van Daniella en mij. De naam komt van ons vieren: <strong>An</strong>dré, <strong>Da</strong>niella, <strong>Lu</strong>ka en <strong>Ma</strong>ia. Eén bedrijf dat onze projecten draagt en factureert, terwijl we met onze twee kinderen de wereld rondreizen.",
-                      "Daniella is grafisch en redactioneel ontwerper. Heb je naast AI ook een gids, catalogus of handboek nodig? Dan doen we het samen. Eén aanspreekpunt, één factuur."],
+        "anda_title": "Onderdeel van Andaluma",
+        "anda_text": ["Ik werk vanuit Andaluma, het familiebedrijf van mijn vrouw Daniella en mij. Je hebt één vast aanspreekpunt en één heldere factuur."],
         "anda_names": "André · Daniella · Luka · Maia",
         "anda_link": "Bekijk Andaluma",
     },
@@ -136,7 +137,7 @@ NL = {
                       "Een korte samenvatting op papier: de 3 nuttigste eerste stappen, wat ze kosten, en wat je beter kunt overslaan."],
          "how": [("Gratis kennismaking", "30 minuten om te kijken of de scan bij je past."),
                  ("Videogesprek van 60 minuten", "Je laat zien hoe het nu gaat. Ik stel vooral vragen."),
-                 ("Analyse en advies", "Ik bekijk je berichten op mijn eigen planning en zet het advies op papier, in gewone taal.")],
+                 ("Analyse en advies", "Ik bekijk je berichten en zet het advies op papier, in gewone taal.")],
          "outcome": "Een helder antwoord op de vraag ‘waar beginnen we?’. En een eerlijk ja of nee op de vraag of een pilot of groter project zin heeft.",
          "notes": ["Boek je binnen 30 dagen de pilot of de complete opzet? Dan trek ik de €350 daarvan af."],
          "faq": [FAQ_TIME, FAQ_SOFTWARE, FAQ_DATA,
@@ -173,11 +174,11 @@ NL = {
         {"key": "setup", "accent": "var(--coral)", "price": "vanaf €4.950", "price_from": 4950, "price_to": 4950,
          "time": "6–10 weken", "time_long": "6 tot 10 weken, met vaste afspraakmomenten",
          "name": "AI voor klantenservice en lead-opvolging",
-         "card": "De complete opzet: AI-agents die antwoorden voorbereiden en leads opvolgen, en een team dat ermee werkt.",
+         "card": "De complete opzet: AI-assistenten die antwoorden voorbereiden en leads opvolgen, en een team dat ermee werkt.",
          "title": "AI klantenservice en lead-opvolging laten opzetten",
-         "desc": "AI-agents die antwoorden voorbereiden en leads opvolgen, gekoppeld aan je eigen tools, en een team dat ermee kan werken. Vaste prijs.",
+         "desc": "AI-assistenten die antwoorden voorbereiden en leads opvolgen, gekoppeld aan je eigen tools, en een team dat ermee kan werken. Vaste prijs.",
          "h1": "AI voor klantenservice en lead-opvolging, opgezet en ingewerkt",
-         "lead": "Een klein team van AI-agents dat antwoorden voorbereidt en je eraan herinnert om leads op te volgen. Gekoppeld aan je eigen tools, in de toon van je eigen team.",
+         "lead": "Een paar AI-assistenten die antwoorden voorbereiden en je eraan herinnert om leads op te volgen. Gekoppeld aan je eigen tools, in de toon van je eigen team.",
          "for_title": "Voor bedrijven die het echt anders willen doen",
          "quotes": ["Offertes gaan de deur uit, en daarna hoort de klant niets meer.",
                     "We hebben ChatGPT geprobeerd, maar het klonk niet als wij.",
@@ -212,9 +213,9 @@ NL = {
          "quotes": ["We hebben de tools, maar niemand gebruikt ze echt.",
                     "Mijn team is goed met klanten, niet met software.",
                     "Ik heb iemand nodig die het in normale taal uitlegt."],
-         "includes": ["Een praktische workshop op het echte werk van je team: klanten antwoorden, follow-ups schrijven, samenvatten.",
+         "includes": ["Een praktische workshop op het echte werk van je team: klanten antwoorden, opvolgmails schrijven, samenvatten.",
                       "Een blad met prompts en sjablonen in de toon van je bedrijf.",
-                      "Een vervolgsessie na twee weken, om te fixen wat nog niet bleef hangen."],
+                      "Een vervolgsessie na twee weken, om op te lossen wat nog niet bleef hangen."],
          "how": [("Gratis kennismaking", "Welke tools gebruik je al, en waar zit de twijfel?"),
                  ("Workshop", "Met voorbeelden uit je eigen bedrijf, niet met de tool als startpunt."),
                  ("Vervolgsessie na 2 weken", "Wat werkt, wat niet, en wat we bijstellen.")],
@@ -241,8 +242,8 @@ NL = {
 <ul class="tl">
 <li><strong>Horeca, in verschillende landen</strong>Teams trainen in warme, ontspannen service.</li>
 <li><strong>Samsung Nieuw-Zeeland</strong>De operatie geregeld tijdens een landelijke terugroepactie.</li>
-<li><strong>Dulce Compañía, Lima (2014–2024)</strong>Samen met Daniella een papierwarenmerk opgebouwd tot 35 mensen, vijf winkels en een webshop. Ik deed de operatie, de verkoop en het team. Met de verkoopgeschiedenis voorspelden we de vraag, zodat de inkoop klopte. Daarnaast The Foil Lab, een personalisatiestudio voor merken als Porsche, Samsung en Logitech. Samen meer dan $2 miljoen omzet. <a href="https://dulcecompaniaperu.com" target="_blank" rel="noopener">Het verhaal (Spaans) ↗</a></li>
-<li><strong>AI-agents bij een Nederlands thuisbatterijbedrijf</strong>Een klein team van AI-agents, live in ongeveer vier weken. De gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten.</li>
+<li><strong>Dulce Compañía, Lima (2014–2024)</strong>10 jaar, 5 winkels, 4,7★ uit 1.200 reviews. Samen met Daniella een papierwarenmerk opgebouwd tot 35 mensen, vijf winkels en een webshop. Ik deed de operatie, de verkoop en het team. Met de verkoopgeschiedenis voorspelden we de vraag, zodat de inkoop klopte. Daarnaast The Foil Lab, een personalisatiestudio voor merken als Porsche, Samsung en Logitech. Samen meer dan $2 miljoen omzet. <a href="https://dulcecompaniaperu.com" target="_blank" rel="noopener">Het verhaal (Spaans) ↗</a></li>
+<li><strong>AI bij een Nederlands thuisbatterijbedrijf</strong>Een paar AI-assistenten met elk een eigen taak, live in ongeveer vier weken. De gebruikelijke eerste reactie ging van uren naar ongeveer vijf minuten.</li>
 </ul>
 <h2>Hoe ik denk</h2>
 <p><strong>Nooit korting op wat je kunt uitleggen.</strong> Een korting verkleint je marge zonder vertrouwen op te bouwen. Neem liever vijf minuten om twee offertes in gewone taal naast elkaar te leggen.</p>
@@ -251,7 +252,7 @@ NL = {
 <p><strong>Goed advies maakt de eerste stap lichter, niet zwaarder.</strong> Daarom begin ik altijd klein.</p>
 <p>Tools instellen en prompts schrijven wordt elk jaar makkelijker. Wat niet makkelijk wordt: een bedrijf binnenlopen, snappen waarom klanten twijfelen, de marge bewaken, en een echt team helpen rustiger en slimmer te werken. Dat is het deel dat ik het leukst vind.</p>
 <h2>Hoe ik werk</h2>
-<p>Op afstand, op mijn eigen planning, nooit fulltime. Korte projecten met een vaste prijs, deels op resultaat. Gewone taal. En ik ben geen programmeur. Ik werk met bestaande tools als Claude, Grok en Cloudflare, en als er echt een ontwikkelaar nodig is, zeg ik dat.</p>
+<p>Op afstand, in korte projecten met een vaste prijs, deels op resultaat. Gewone taal. En ik ben geen programmeur. Ik werk met bestaande tools als Claude, Grok en Cloudflare, en als er echt een ontwikkelaar nodig is, zeg ik dat.</p>
 <p>Ik spreek Nederlands als moedertaal, en Engels en Spaans vloeiend.</p>
 <p>Naast het AI-werk denk ik graag mee over het bedrijf zelf: het aanbod, de klantreis, partners en nieuwe manieren om klanten te winnen.</p>
 <p>Ik werk vanuit <a href="https://andaluma.com">Andaluma</a>, de familieholding van Daniella en mij. Zij is grafisch en redactioneel ontwerper. Soms vraagt een project om ons allebei.</p>""",

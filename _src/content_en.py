@@ -5,9 +5,9 @@ FAQ_SOFTWARE = ("Do we need new software?",
 FAQ_DATA = ("Is our customer data safe?",
             "I explain in plain language where your data goes and which tools touch it. We decide together what the AI actually needs, and the rest stays out. Your team approves messages before they reach customers.")
 FAQ_TIME = ("How much time does my team need?",
-            "Not much. A few conversations and some examples of customer messages. We plan the fixed moments together. The rest I do on my own schedule, so you and your team can keep working.")
+            "Not much. A few conversations and some examples of customer messages. We plan the fixed moments together, so it takes your team as little time as possible.")
 FAQ_HOURS = ("How many hours will you work on my project?",
-             "That isn't fixed, and it doesn't need to be. You pay a fixed project price, not for hours. I work on my own schedule. The only fixed moments are the meetings with you and your team: the kick-off, short check-ins, the training and the wrap-up.")
+             "You pay a fixed project price, not by the hour. So you know the cost upfront and don't have to track hours. We plan the kick-off, short check-ins, the training and the wrap-up together. The work in between I do remotely.")
 FAQ_DEV = ("Are you a developer?",
            "No, and that's the point. I come from service and sales. I set up AI with existing tools and translate it to how your team works. If you really need a developer, I'll tell you.")
 
@@ -15,6 +15,7 @@ EN = {
     "base": "/en/",
     "slugs": {"quickscan": "services/ai-quick-scan", "pilot": "services/ai-pilot", "audit": "services/customer-response-audit", "setup": "services/ai-customer-service-setup",
               "training": "services/ai-team-training", "articles": "articles", "about": "about", "cases": "cases"},
+    "menu_label": "Menu",
     "brand_sub": "part of",
     "service_name": "André van Wijngaarden · AI for customer service and lead follow-up",
     "nav": {"services": "Services", "cases": "Cases", "articles": "Articles", "about": "About"},
@@ -44,23 +45,24 @@ EN = {
         "home_title": "Latest articles", "all": "All articles", "pkg_eyebrow": "Read more on this topic",
     },
     "home": {
-        "title": "AI for customer service and lead follow-up | André van Wijngaarden",
+        "hero_alt": "André van Wijngaarden at a table with a microphone, ready for a conversation",
+        "title": "AI for customer service and follow-up | André van Wijngaarden",
         "desc": "I help small and medium-sized companies answer customers faster and follow up on every lead, with AI that sounds like your team. Book a free intro call.",
-        "hi": "Hi, I'm André.", "hi_sub": "Business development &amp; AI · part of Andaluma",
-        "h1": "The bridge between technology <em>and people.</em>",
-        "lead": "I help small and medium-sized companies answer customers faster and follow up on every lead. With AI that sounds like your own team, and a team that knows how to use it.",
+        "hi": "Hi, I'm André.", "hi_sub": "Business development &amp; practical AI",
+        "h1": "Reply faster. <em>Never let a lead slip again.</em>",
+        "lead": "I help business owners and small teams organise their customer contact and follow-up properly. With AI that sounds like your own team, and people who enjoy working with it.",
         "cta2": "See the services",
-        "cta_note": "30 minutes, free. In English, Dutch or Spanish.",
+        "cta_note": "30 minutes, no strings attached (EN, NL or ES).",
         "cta_small": "Rather start small? <a href=\"/en/services/ai-quick-scan/\">AI Quick Scan, €350 →</a>",
         "proof_label": "First reply to customers",
         "proof_big": "hours <span>→</span> ~5 min",
         "proof_text": "At a Dutch home battery company, live in about four weeks.",
         "proof_eyebrow": "A real example",
         "proof_title": "What it delivered",
-        "stats": [("~5 minutes", "to the first reply, typically. It used to be 4 to 11 hours."),
-                  ("15 minutes", "the agreement: everyone gets a personal reply within a quarter of an hour"),
-                  ("Live in 4 weeks", "from start to a working system, with the team in charge")],
-        "proof_fine": "At a Dutch home battery company, autumn 2026. Fewer leads came in over that period too; the full context is in the cases.",
+        "stats": [("Measured", "~5 minutes", "to the first reply, typically. It used to be 4 to 11 hours."),
+                  ("Agreement", "15 minutes", "the service standard the team agreed on: everyone gets a personal reply within a quarter of an hour"),
+                  ("Timeline", "Live in 4 weeks", "from start to a working system, with the team in charge")],
+        "proof_fine": "At a Dutch home battery company, autumn 2026. The full context, with caveats, is in the cases.",
         "proof_link": "Read the cases",
         "pains_eyebrow": "Sound familiar?",
         "pains_title": "Strong with customers. Less at home with software?",
@@ -88,7 +90,7 @@ EN = {
                    ("For the team", "Less boring searching and typing at the end of the day, and more time for the real conversation with the customer.")],
         "akkoord_title": "Why always with an approve button?",
         "akkoord_text": "Many business owners hesitate about AI because they're afraid a system will send something odd to a customer. So I build around one simple rule: the assistant prepares, checks the agreements and puts the draft ready. A person reads along and decides what goes out.",
-        "voice_case": {"img": "/img/praktijk/kerst-1.jpg", "alt": "Real AI chat: a warm draft reply to a customer email",
+        "voice_case": {"img": "/img/praktijk/kerst-1-msg.jpg", "alt": "Real AI chat: a warm draft reply to a customer email",
                        "label": "Real example · December",
                        "text": "A regular customer emails back one evening, delighted with a small Christmas parcel: <em>\"we're spreading the word!\"</em> The AI prepares a warm reply in the company's own tone right away, and reminds the team about the promised gift voucher. I read along, and only after my approval does it go out.",
                        "link": "/praktijk/kerstpakketje-ambassadeurs/", "link_text": "See the full example (in Dutch)"},
@@ -102,17 +104,16 @@ EN = {
         "pkg_eyebrow": "Services",
         "pkg_title": "Start small, or do it all at once",
         "pkg_lead": "Fixed project prices, remote. You know what it costs and what you get before you start.",
-        "pricing_note": "Fixed project prices, excluding VAT. I work on my own schedule. The only fixed moments are the meetings with you and your team: the kick-off, short check-ins, the training and the wrap-up. The intro call is always free. <a href=\"/en/terms/\">Read the terms in plain language</a>.",
+        "pricing_note": "Fixed project prices, excluding VAT, fully remote. We plan the kick-off, short check-ins, training and wrap-up together, so it takes your team as little time as possible. The intro call is always free. <a href=\"/en/terms/\">Read the terms in plain language</a>.",
         "about_eyebrow": "About me",
         "about_title": "Not a programmer. A people person.",
         "about": ["I come from hospitality. There I trained teams in excellent service: warm and relaxed, never stiff. That's how we grew sales.",
-                  "Later Daniella and I built <a href=\"https://dulcecompaniaperu.com\" target=\"_blank\" rel=\"noopener\">Dulce Compañía</a> in Lima: a stationery brand with 35 staff, five stores and an online shop. Now I bring that same service mindset to AI. I understand your employees and your customers, and find the AI approach that suits both.",
+                  "Later Daniella and I built <a href=\"https://dulcecompaniaperu.com\" target=\"_blank\" rel=\"noopener\">Dulce Compañía</a> in Lima: a stationery brand: 10 years, 5 stores, 4.7★ from 1,200 reviews. Now I bring that same service mindset to AI. I understand your employees and your customers, and find the AI approach that suits both.",
                   "I work in English, Dutch and Spanish."],
         "about_link": "More about me",
         "anda_eyebrow": "Part of Andaluma",
-        "anda_title": "A family business, not an agency",
-        "anda_text": ["Andaluma is the family holding of Daniella and me. The name comes from the four of us: <strong>An</strong>dré, <strong>Da</strong>niella, <strong>Lu</strong>ka and <strong>Ma</strong>ia. One company that carries and invoices our projects, while we travel the world with our two kids.",
-                      "Daniella is a graphic and editorial designer. Need a guide, catalogue or handbook next to the AI work? Then we do it together. One contact, one invoice."],
+        "anda_title": "Part of Andaluma",
+        "anda_text": ["I work from Andaluma, the family business of my wife Daniella and me. You get one fixed point of contact and one clear invoice."],
         "anda_names": "André · Daniella · Luka · Maia",
         "anda_link": "Visit Andaluma",
     },
@@ -135,7 +136,7 @@ EN = {
                       "A short written summary: the 3 most useful first steps, what they cost, and what to skip."],
          "how": [("Free intro call", "30 minutes to see if the scan fits."),
                  ("60-minute video call", "You show me how it works today. I mostly ask questions."),
-                 ("Analysis and advice", "I go through your messages on my own schedule and put the advice in writing, in plain language.")],
+                 ("Analysis and advice", "I go through your messages and put the advice in writing, in plain language.")],
          "outcome": "A clear answer to “where do we start?”. And an honest yes or no on whether a pilot or bigger project makes sense.",
          "notes": ["Book the pilot or the full set-up within 30 days and the €350 comes off the price."],
          "faq": [FAQ_TIME, FAQ_SOFTWARE, FAQ_DATA,
@@ -172,11 +173,11 @@ EN = {
         {"key": "setup", "accent": "var(--coral)", "price": "from €4,950", "price_from": 4950, "price_to": 4950,
          "time": "6–10 weeks", "time_long": "6 to 10 weeks, with fixed meeting moments",
          "name": "AI customer service and follow-up set-up",
-         "card": "The full set-up: AI agents that draft replies and follow up on leads, and a team that uses them.",
+         "card": "The full set-up: AI assistants that draft replies and follow up on leads, and a team that uses them.",
          "title": "AI customer service and lead follow-up, set up for you",
-         "desc": "AI agents that draft replies and follow up on leads, connected to your own tools, and a team that knows how to use them. Fixed price.",
+         "desc": "AI assistants that draft replies and follow up on leads, connected to your own tools, and a team that knows how to use them. Fixed price.",
          "h1": "AI for customer service and lead follow-up, set up and trained",
-         "lead": "A small team of AI agents that drafts replies and reminds people who to follow up with. Connected to your own tools, in your own team's voice.",
+         "lead": "A few AI assistants that draft replies and reminds people who to follow up with. Connected to your own tools, in your own team's voice.",
          "for_title": "For companies ready to change how they work",
          "quotes": ["Quotes go out, and then the customer never hears from you again.",
                     "We tried ChatGPT, but it sounded nothing like us.",
@@ -240,8 +241,8 @@ EN = {
 <ul class="tl">
 <li><strong>Hospitality, in several countries</strong>Training teams in warm, relaxed service.</li>
 <li><strong>Samsung New Zealand</strong>Ran operations during a nationwide recall.</li>
-<li><strong>Dulce Compañía, Lima (2014–2024)</strong>Built a stationery brand with Daniella, to 35 staff, five stores and an online shop. I ran operations, sales and the team. We used our sales history to forecast demand, so purchasing was right. Plus The Foil Lab, a personalisation studio for brands like Porsche, Samsung and Logitech. Together over $2M in sales. <a href="https://dulcecompaniaperu.com" target="_blank" rel="noopener">The story (Spanish) ↗</a></li>
-<li><strong>AI agents at a Dutch home battery company</strong>A small team of AI agents, live in about four weeks. The typical first reply went from hours to about five minutes.</li>
+<li><strong>Dulce Compañía, Lima (2014–2024)</strong>10 years, 5 stores, 4.7★ from 1,200 reviews. Built a stationery brand with Daniella, to 35 staff, five stores and an online shop. I ran operations, sales and the team. We used our sales history to forecast demand, so purchasing was right. Plus The Foil Lab, a personalisation studio for brands like Porsche, Samsung and Logitech. Together over $2M in sales. <a href="https://dulcecompaniaperu.com" target="_blank" rel="noopener">The story (Spanish) ↗</a></li>
+<li><strong>AI at a Dutch home battery company</strong>A few AI assistants, each with its own job, live in about four weeks. The typical first reply went from hours to about five minutes.</li>
 </ul>
 <h2>How I think</h2>
 <p><strong>Never discount what you can explain.</strong> A discount shrinks your margin without building trust. Better to take five minutes to compare two offers side by side in plain language.</p>
@@ -250,7 +251,7 @@ EN = {
 <p><strong>Good advice makes the first step lighter, not heavier.</strong> That's why I always start small.</p>
 <p>Setting up tools and writing prompts gets easier every year. What won't get easy: walking into a business, understanding why customers hesitate, protecting the margin, and helping a real team work calmer and smarter. That's the part I enjoy most.</p>
 <h2>How I work</h2>
-<p>Remote, on my own schedule, never full-time. Short projects at a fixed price, partly result-based. Plain language. And I'm not a programmer. I work with existing tools like Claude, Grok and Cloudflare, and if you really need a developer, I'll say so.</p>
+<p>Remote, in short projects at a fixed price, partly result-based. Plain language. And I'm not a programmer. I work with existing tools like Claude, Grok and Cloudflare, and if you really need a developer, I'll say so.</p>
 <p>Native Dutch, fluent in English and Spanish.</p>
 <p>Next to the AI work, I enjoy thinking along on the business itself: the offer, the customer journey, partners and new ways to win customers.</p>
 <p>I work from <a href="https://andaluma.com">Andaluma</a>, the family holding of Daniella and me. She's a graphic and editorial designer. Sometimes a project needs both of us.</p>""",
