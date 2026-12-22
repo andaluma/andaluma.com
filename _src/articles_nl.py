@@ -236,7 +236,7 @@ ARTICLES_NL = [
         "cta_pkg": "setup",
         "related": ["klantvragen-automatisch-beantwoorden", "leads-opvolgen-automatiseren"],
         "cta_title": "Een klein AI-team voor jouw klantcontact?",
-        "cta_text": "Ik zet AI-agents op met duidelijke taken, gekoppeld aan de tools die je al gebruikt. Je team keurt alles goed tot ze het vertrouwen.",
+        "cta_text": "Ik zet AI-agents op met duidelijke taken, gekoppeld aan de tools die je al gebruikt. Je team keurt standaard alles goed, en jij bepaalt wanneer er meer vanzelf mag.",
         "html": """<p>"AI-agents." Het woord valt overal. En de meeste ondernemers knikken beleefd en denken: geen idee wat dat is.</p>
 <p>Ik leg het uit zoals ik het een klant aan de keukentafel zou uitleggen.</p>
 
@@ -397,7 +397,7 @@ ARTICLES_NL = [
         "cta_pkg": "setup",
         "related": ["ai-agents-voor-bedrijven", "leads-opvolgen-automatiseren"],
         "cta_title": "Wil je AI die klinkt als jouw team?",
-        "cta_text": "Ik zet AI op die antwoorden voorbereidt in de toon van je bedrijf, gekoppeld aan de tools die je al gebruikt. Je team keurt alles goed tot ze het vertrouwen.",
+        "cta_text": "Ik zet AI op die antwoorden voorbereidt in de toon van je bedrijf, gekoppeld aan de tools die je al gebruikt. Je team keurt standaard alles goed, en jij bepaalt wanneer er meer vanzelf mag.",
         "html": """<p>De eerste concepten waren correct. Prijzen klopten, de planning klopte. En toch zei het team: dit klinkt niet als wij.</p>
 <p>Te zoetsappig. Te Amerikaans. Te veel "wij begrijpen uw zorgen volledig".</p>
 <p>Ik denk dat dit de grootste reden is dat mkb-bedrijven afhaken bij AI. Niet omdat het fout is, maar omdat het niet klinkt als hen.</p>
