@@ -45,7 +45,7 @@ EN = {
         "home_title": "Latest articles", "all": "All articles", "pkg_eyebrow": "Read more on this topic",
     },
     "home": {
-        "hero_alt": "André van Wijngaarden at a table with a microphone, ready for a conversation",
+        "hero_alt": "Portrait of André van Wijngaarden",
         "title": "AI for customer service and follow-up | André van Wijngaarden",
         "desc": "I help small and medium-sized companies answer customers faster and follow up on every lead, with AI that sounds like your team. Book a free intro call.",
         "hi": "Hi, I'm André.", "hi_sub": "Business development &amp; practical AI",
@@ -231,7 +231,7 @@ EN = {
         "eyebrow": "About me",
         "h1": "People first, then the technology.",
         "lead": "A lot of AI is clever on paper but feels cold to customers. Or it gets explained in a way nobody on the team understands. That's where I come in.",
-        "html": """<figure class="side-photo"><img src="/img/andre-island.jpg" width="566" height="710" alt="André on a hill above the sea" loading="lazy" /><figcaption>Somewhere on the road, with the family.</figcaption></figure>
+        "html": """<figure class="side-photo"><img src="/img/andre-portrait-2026.jpg" width="566" height="710" alt="Portrait of André van Wijngaarden" loading="lazy" /></figure>
 <p>I'm André van Wijngaarden. I help small and medium-sized companies with AI for customer service and sales follow-up. Often these are teams that are great at their work, but not very technical.</p>
 <p>I look at where customers wait and where leads go cold. I set up AI that drafts replies and reminds people who to follow up with. I connect it to the tools you already use, and I train your team in plain language until it runs smoothly. Short projects at a fixed price, that fit around your business.</p>
 <h2>Why hospitality matters</h2>

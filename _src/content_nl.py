@@ -45,7 +45,7 @@ NL = {
         "home_title": "Laatste artikelen", "all": "Alle artikelen", "pkg_eyebrow": "Lees meer over dit onderwerp",
     },
     "home": {
-        "hero_alt": "André van Wijngaarden aan tafel met een microfoon, klaar voor een gesprek",
+        "hero_alt": "Portret van André van Wijngaarden",
         "title": "AI voor klantenservice en opvolging | André van Wijngaarden",
         "desc": "Ik help mkb-bedrijven klanten sneller te antwoorden en elke lead op te volgen, met AI die klinkt als je team. Plan een gratis kennismaking.",
         "hi": "Hoi, ik ben André.", "hi_sub": "Business development &amp; praktische AI",
@@ -232,7 +232,7 @@ NL = {
         "eyebrow": "Over mij",
         "h1": "Eerst de mensen, dan de techniek.",
         "lead": "Veel AI is slim op papier, maar voelt koud voor klanten. Of het wordt zo uitgelegd dat niemand in het team het snapt. Daar kom ik in beeld.",
-        "html": """<figure class="side-photo"><img src="/img/andre-island.jpg" width="566" height="710" alt="André op een heuvel boven de zee" loading="lazy" /><figcaption>Ergens onderweg, met de familie.</figcaption></figure>
+        "html": """<figure class="side-photo"><img src="/img/andre-portrait-2026.jpg" width="566" height="710" alt="Portret van André van Wijngaarden" loading="lazy" /></figure>
 <p>Ik ben André van Wijngaarden. Ik help mkb-bedrijven met AI voor klantenservice en lead-opvolging. Vaak zijn dat teams die heel goed zijn in hun vak, maar niet zo technisch.</p>
 <p>Ik kijk waar klanten wachten en waar leads afkoelen. Ik zet AI op die antwoorden voorbereidt en herinnert wie opgevolgd moet worden. Ik koppel het aan de tools die je al gebruikt, en ik train je team in gewone taal tot het soepel loopt. Korte projecten met een vaste prijs, die om je bedrijf heen passen.</p>
 <h2>Waarom de horeca ertoe doet</h2>

@@ -73,7 +73,7 @@ def person_ld():
         "description": "The bridge between technology and people: AI for customer service and sales follow-up for small and medium-sized companies.",
         "knowsLanguage": ["nl", "en", "es"],
         "worksFor": {"@type": "Organization", "name": "Andaluma OÜ", "url": "https://andaluma.com/"},
-        "url": SITE + "/", "image": SITE + "/img/andre.jpg",
+        "url": SITE + "/", "image": SITE + "/img/andre-2026.jpg",
         "sameAs": [LINKEDIN],
     }
 
@@ -122,7 +122,7 @@ def page(lang, key, title, desc, body, ld=None, here=None, there=None, noindex=F
 <meta property="og:title" content="{escape(title)}" />
 <meta property="og:description" content="{escape(desc)}" />
 <meta property="og:url" content="{SITE}{here}" />
-<meta property="og:image" content="{SITE}/img/andre.jpg" />
+<meta property="og:image" content="{SITE}/img/andre-2026.jpg" />
 <meta property="og:locale" content="{'nl_NL' if lang == 'nl' else 'en_US'}" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -207,9 +207,7 @@ def build_home(lang):
     control = "".join(f'<div class="ctrl"><h3>{a}</h3><p>{b}</p></div>' for a, b in h["control"])
     about = "".join(f"<p>{p}</p>" for p in h["about"])
     body = f"""<section class="hero hero-dark">
-  <!-- PHOTO SWAP: replace /img/andre-hero.jpg (studio mic) and /img/andre-island.jpg (cliff, used below and on the About page)
-       with one consistent portrait once André supplies it. Hero needs a wide/half-turned shot with room on the left for text. -->
-  <div class="hero-bg"><img src="/img/andre-hero.jpg" width="900" height="1020" alt="{h['hero_alt']}" fetchpriority="high" /></div>
+  <div class="hero-bg"><img src="/img/andre-hero-2026.jpg" width="900" height="1255" alt="{h['hero_alt']}" fetchpriority="high" /></div>
   <div class="wrap"><div class="hero-text">
     <div class="hi"><div><p class="hi-1">{h['hi']}</p><p class="hi-2">{h['hi_sub']}</p></div></div>
     <h1>{h['h1']}</h1>
@@ -260,7 +258,7 @@ def build_home(lang):
 
 <section class="block sand"><div class="wrap">
   <div class="about-row">
-    <img class="portrait-island" src="/img/andre-island.jpg" width="566" height="710" alt="André van Wijngaarden" loading="lazy" />
+    <img class="portrait-island" src="/img/andre-portrait-2026.jpg" width="566" height="710" alt="André van Wijngaarden" loading="lazy" />
     <div>
       <h2>{h['about_title']}</h2>
       {about}
@@ -589,7 +587,7 @@ def build_article(lang, a):
 <section class="pkg-hero" style="padding-bottom:1rem"><div class="wrap narrow">
   <p class="crumbs"><a href="{url(lang, 'home')}">{c['footer']['home']}</a> / <a href="{url(lang, 'articles')}">{c['nav']['articles']}</a></p>
   <h1>{a['h1']}</h1>
-  <p class="art-meta"><img src="/img/andre.jpg" width="36" height="36" alt="" />André van Wijngaarden · {a['minutes']} min</p>
+  <p class="art-meta"><img src="/img/andre-2026.jpg" width="36" height="36" alt="" />André van Wijngaarden · {a['minutes']} min</p>
   <div class="short-answer"><span>{A['short']}</span>{a['short']}</div>
 </div></section>
 <section class="block" style="padding-top:1.5rem"><div class="wrap narrow prose">
@@ -601,7 +599,7 @@ def build_article(lang, a):
   <div class="cta-row"><a class="btn" href="{mailto(lang)}">{c['cta']} →</a><a class="btn btn-ghost" href="{url(lang, pk['key'])}">{pk['name']} · {pk['price']}</a></div>
 </aside>
 <aside class="author-box">
-  <img src="/img/andre.jpg" width="88" height="88" alt="André van Wijngaarden" loading="lazy" />
+  <img src="/img/andre-2026.jpg" width="88" height="88" alt="André van Wijngaarden" loading="lazy" />
   <div><strong>André van Wijngaarden</strong><p>{A['author']}</p><a class="link-arrow" href="{url(lang, 'about')}">{c['nav']['about']} →</a></div>
 </aside>
 {f'<div class="related"><h3>{A["related"]}</h3><ul>{rel}</ul></div>' if rel else ''}
@@ -611,7 +609,7 @@ def build_article(lang, a):
     here = article_url(lang, a)
     ld = [{"@type": "Article", "headline": a["h1"], "description": a["desc"], "inLanguage": lang,
            "datePublished": a["date"], "dateModified": a["date"], "author": {"@id": SITE + "/#andre"},
-           "image": SITE + "/img/andre.jpg", "mainEntityOfPage": SITE + here,
+           "image": SITE + "/img/andre-2026.jpg", "mainEntityOfPage": SITE + here,
            "publisher": {"@type": "Organization", "name": "Andaluma OÜ", "url": "https://andaluma.com/"}},
           {"@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + url(lang, "home")},
