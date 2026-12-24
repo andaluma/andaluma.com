@@ -468,3 +468,9 @@ body:has(.hero-dark) .menu-toggle span { background:#F7F2E8; }
 @media(max-width:960px){ .hero-bg img { object-position:center 14%; } }
 @media(min-width:961px){ .hero-bg img { object-fit:contain; object-position:right bottom; background:var(--studio); } }
 @media(max-width:960px){ .hero-bg { height:440px; } .hero-bg img { object-fit:contain; object-position:right bottom; background:var(--studio); } }
+/* hero portrait: smaller, floating on the navy */
+@media(min-width:961px){
+  .hero-bg { width:46%; }
+  .hero-bg img { position:absolute; right:3%; bottom:0; width:auto; height:84%; max-width:100%; object-fit:contain; object-position:right bottom; background:none; }
+}
+@media(max-width:960px){ .hero-bg img { object-position:center bottom; } }

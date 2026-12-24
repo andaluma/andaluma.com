@@ -207,7 +207,7 @@ def build_home(lang):
     control = "".join(f'<div class="ctrl"><h3>{a}</h3><p>{b}</p></div>' for a, b in h["control"])
     about = "".join(f"<p>{p}</p>" for p in h["about"])
     body = f"""<section class="hero hero-dark">
-  <div class="hero-bg"><img src="/img/andre-hero-2026.jpg" width="900" height="1255" alt="{h['hero_alt']}" fetchpriority="high" /></div>
+  <div class="hero-bg"><img src="/img/andre-hero-2026.jpg" width="900" height="1182" alt="{h['hero_alt']}" fetchpriority="high" /></div>
   <div class="wrap"><div class="hero-text">
     <div class="hi"><div><p class="hi-1">{h['hi']}</p><p class="hi-2">{h['hi_sub']}</p></div></div>
     <h1>{h['h1']}</h1>
